@@ -1,2 +1,98 @@
 # GenEpi-BioTrain-2026-workshop
-Workshop for the ECDC 2026 at Institut Pasteur
+
+## Phylodynamic methods for infectious diseases
+
+Face-to-face course, **7-9 December 2026**, Institut Pasteur, Paris, in collaboration with ECDC (GenEpi-BioTrain).
+
+### Summary
+
+A three-day, hands-on course on Bayesian phylodynamic analysis of viral and bacterial genomic data, for public health microbiologists, epidemiologists and bioinformaticians involved in genomic surveillance. Two datasets, one viral and one bacterial, are introduced on the first morning and used throughout the course. All Bayesian practicals use BEAST2.
+
+Topics:
+
+- Sequence alignment and quality, for viruses and for bacteria
+- Metadata and the evolutionary processes that shape a dataset: sampling times, geography, recombination
+- Maximum likelihood, substitution models and tree estimation
+- The Bayesian paradigm and the full Bayesian phylodynamic model
+- The molecular clock, temporal signal and diagnosing an MCMC run
+- Epidemiological, phylogeographic and structured models
+- Recombination and mobile elements: to remove or to model?
+- Using agentic AI tools from the command line to set up phylodynamic models
+- Interpreting results for public health, for viral and for bacterial analyses
+
+Software:
+
+| Tool | Used for | Link |
+|---|---|---|
+| RAxML-NG v2.0.4 | Maximum-likelihood trees (Tutorial 1) | <https://github.com/amkozlov/raxml-ng/releases/tag/2.0.4> |
+| BEAST2 (with BEAUti and TreeAnnotator) | Bayesian phylodynamic analyses (Tutorials 2, 3, 4, 6) | <https://www.beast2.org> |
+| Clockor2 (browser) | Root-to-tip regression for temporal signal (Tutorial 3) | <https://clockor2.github.io> |
+| Beastiary (browser) | Inspecting MCMC log files (Tutorial 3 onwards) | <https://beastiary.wytamma.com> |
+| Phyloplate (browser) | Viewing a BEAST2 XML as a plate diagram | <https://edidpasteur.github.io/phyloplate/> |
+| OpenCode | Agentic coding tool (Tutorial 5) | <https://opencode.ai> |
+| Gubbins | Recombination detection and removal (Tutorial 7) | <https://github.com/nickjcroucher/gubbins> |
+
+A unix-style command line is needed: WSL on Windows, Terminal on macOS, or a Linux terminal. The BEAST2 packages needed for Tutorials 4 and 6 will be listed before the course.
+
+Lecturers: Sebastian Duchene, Etienne Simon-Loriere, Julia Kende, John H Tay, Jordi Sevilla-Fortuny, Anastasios Togkousidis.
+
+### Repository contents
+
+| Path | Contents |
+|---|---|
+| [`tutorial_data/`](tutorial_data/) | Data and pre-cooked BEAST2 runs for Tutorials [2](tutorial_data/2_a_tour_of_beast/), [3](tutorial_data/3_setting_up_a_molecular_clock_in_beast/) and [6](tutorial_data/6_phylogeography_in_beast/) |
+| [`workshop_docker.zip`](workshop_docker.zip) | Dockerfile and start-up scripts for the course software environment |
+
+### Detailed program overview
+
+Tutorials are in bold.
+
+#### Monday 7 December
+
+| Time | Activity | Lecturer |
+|---|---|---|
+| 09h00-09h30 | Welcome by ECDC | Priyanka Nannapaneni |
+| 09h30-09h50 | 1. Introduction: topics, tools to install, pathogens we will work on | Sebastian Duchene |
+| 09h50-10h20 | 2. Sequence alignment and quality in viruses | Etienne Simon-Loriere |
+| 10h20-10h50 | 3. Sequence alignment and quality in bacteria | Jordi Sevilla-Fortuny |
+| 10h50-11h05 | Coffee break | |
+| 11h05-11h35 | 4. Metadata and other evolutionary processes | Sebastian Duchene |
+| 11h35-12h00 | 5. Software overview | John H Tay |
+| 12h00-13h00 | Lunch | |
+| 13h00-13h35 | 6. Maximum likelihood and substitution models | Anastasios Togkousidis |
+| 13h35-15h05 | **Tutorial 1**: estimating a tree with RAxML-NG | Anastasios Togkousidis |
+| 15h05-15h20 | Coffee break | |
+| 15h20-16h00 | 7. The Bayesian paradigm | Julia Kende |
+| 16h00-17h00 | **Tutorial 2**: [a tour of BEAST2](tutorial_data/2_a_tour_of_beast/) | Julia Kende, Sebastian Duchene |
+
+#### Tuesday 8 December
+
+| Time | Activity | Lecturer |
+|---|---|---|
+| 09h00-09h45 | 8. The molecular clock, including temporal signal, ESS and diagnosing the MCMC | Sebastian Duchene |
+| 09h45-10h00 | Coffee break | |
+| 10h00-11h30 | **Tutorial 3**: [setting up a molecular clock in BEAST2](tutorial_data/3_setting_up_a_molecular_clock_in_beast/) | Sebastian Duchene, Etienne Simon-Loriere |
+| 11h30-12h05 | 9. Epidemiological models | Jordi Sevilla-Fortuny |
+| 12h05-13h00 | Lunch | |
+| 13h00-14h30 | **Tutorial 4**: comparing coalescent and birth-death tree priors in BEAST2 | Jordi Sevilla-Fortuny, Julia Kende |
+| 14h30-14h45 | Coffee break | |
+| 14h45-15h20 | 10. Recombination and mobile elements | Sebastian Duchene, Jordi Sevilla-Fortuny |
+| 15h20-15h50 | 11. Agentic tools (lecture and demo) | John H Tay |
+| 15h50-16h50 | **Tutorial 5**: setting up the CLI for agentic tools, and setting up a BEAST2 XML | John H Tay |
+
+#### Wednesday 9 December
+
+| Time | Activity | Lecturer |
+|---|---|---|
+| 09h00-09h15 | 12. Scalability (short lecture) | Sebastian Duchene |
+| 09h15-09h50 | 13. Discrete and continuous phylogeography | Anastasios Togkousidis |
+| 09h50-10h30 | 14. Structured models | Julia Kende, Jordi Sevilla-Fortuny |
+| 10h30-10h45 | Coffee break | |
+| 10h45-12h15 | **Tutorial 6**: [phylogeography in BEAST2](tutorial_data/6_phylogeography_in_beast/) | Sebastian Duchene, Etienne Simon-Loriere |
+| 12h15-13h00 | Lunch | |
+| 13h00-14h00 | Epipulse data sharing | Priyanka Nannapaneni |
+| 14h00-15h30 | **Tutorial 7**: recombination removal with Gubbins | Jordi Sevilla-Fortuny |
+| 15h30-15h45 | Coffee break | |
+| 15h45-16h10 | 15. Public health interpretations: virus analyses | Etienne Simon-Loriere |
+| 16h10-16h35 | 16. Public health interpretations: bacterial analyses | Sebastian Duchene |
+| 16h35-17h00 | Wrap-up, evaluation and Q&A | All |

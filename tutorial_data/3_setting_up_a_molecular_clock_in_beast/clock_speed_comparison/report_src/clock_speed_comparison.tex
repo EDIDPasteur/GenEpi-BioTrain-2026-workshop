@@ -1,0 +1,268 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=2.1cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ucln}{HTML}{257de0}
+\definecolor{orc}{HTML}{f47230}
+\newcommand{\orc}{\textsuperscript{\textsf{ORC}}}
+\newcommand{\tb}{\textsuperscript{\textsf{TB}}}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.12}
+\title{\vspace{-1.2cm}Relaxed clock in BEAST\,2: BEAUti's UCLN against ORC + TargetedBeast\\
+\large Zika dataset (100 genomes), ECDC phylodynamics workshop, Tutorial 3}
+\author{}
+\date{Runs of 1 December 2026, report of 2 December 2026}
+\begin{document}
+\maketitle
+\vspace{-1cm}
+
+\section*{Summary}
+The same data and model were run with two operator sets. One used BEAUti's default operators for an uncorrelated lognormal (UCLN) relaxed clock; the other used ORC's rate operators with TargetedBeast's tree operators. Each run was 10M states on one Maestro node.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \textbf{Speed per state.} ORC + TargetedBeast ran 6.08M states per hour against 5.36M for UCLN, about 13\% faster.
+\item \textbf{Burn-in.} UCLN needed 600{,}000 states (6.7 min) to reach the stationary likelihood range. ORC + TargetedBeast needed 18{,}000 states from its UPGMA starting tree (0.2 min), and 89{,}000 states from a random tree like BEAUti's (0.9 min).
+\item \textbf{Efficiency.} The effective sample size (ESS) per hour was 2.2$\times$ higher for the root height and 2.6$\times$ higher for the mean clock rate. These two parameters are the slowest to mix, because they trade off against each other.
+\item \textbf{Estimates.} The two runs agree with each other and with a 100M-state UCLN reference run. Root height 67.4 against 68.9 years, and mean rate 1.11 against 1.13 $\times10^{-3}$ substitutions/site/year.
+\item \textbf{Neither run reaches ESS 200 for the root height in 10M states} (60 and 117). By linear extrapolation, ORC + TargetedBeast needs about 17M states (2.8 h on Maestro) and UCLN about 33M (6.2 h).
+\end{itemize}
+
+\section{What was compared}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+& \textcolor{ucln}{\textbf{UCLN (BEAUti)}} \texttt{standard\_ucln.xml} & \textcolor{orc}{\textbf{ORC + TargetedBeast}} \texttt{standard\_ucln\_orc\_target.xml} \\
+\midrule
+Data & \multicolumn{2}{l}{100 Zika genomes, 10{,}811 sites, tip dates 1966--2024.7 (identical sequences and dates)} \\
+Substitution & \multicolumn{2}{l}{HKY + $\Gamma_6$, empirical base frequencies} \\
+Tree prior & \multicolumn{2}{l}{constant-size coalescent} \\
+Priors & \multicolumn{2}{p{0.78\textwidth}}{$\kappa\sim$ LogN(1, 1.25); $\alpha\sim$ Exp(1); mean rate $\sim$ Gamma(0.01, 100); $\sigma\sim$ Gamma(0.5396, 0.3819); population size $\sim 1/x$} \\
+Clock & one rate \emph{category} per branch (198), from a discretised lognormal & one continuous \emph{rate} per branch (198), each with a LogN(mean 1, $\sigma$) prior \\
+Rate moves & BEAUti: category random walk, swap and uniform moves; up--down & ORC: constant-distance moves, joint $\sigma$ scaler, narrow exchange with rates \\
+Tree moves & BEAUti: BICEPS, subtree slide, exchanges, Wilson--Balding & TargetedBeast: moves chosen by parsimony edge weights \\
+Starting tree & random & UPGMA \\
+\bottomrule
+\end{tabularx}
+
+The two clocks are the same model written in two ways. In ORC, the prior includes the density of the 198 branch rates, so the \emph{posterior} values of the two runs are not comparable. The \emph{likelihood} and the parameter estimates are comparable. A third run, identical to the ORC + TargetedBeast file except for a random starting tree, separates the effect of the operators from that of the better start.
+
+\textbf{Runs.} Maestro, partition \texttt{edid}, all three pinned to node \texttt{maestro-1343} and started within 6 seconds of each other, 4 CPUs each. BEAST 2.7.7 with ORC 1.2.1, TargetedBeast 2.0.0 and BEASTLabs 2.0.3. 10M states, logged every 1{,}000 states, seed 42. Jobs 50845411, 50845412 and 50845413; all finished with exit code 0. The ORC + TargetedBeast XML was generated with the \texttt{targeted-relaxed-clock-beast2} skill and checked against the BEAUti file prior by prior.
+
+\textbf{Method.} Burn-in ends at the first sample whose log-likelihood reaches the 2.5\% quantile of a 100M-state UCLN run (-36126). The larger of the burn-in and 10\% of the chain is discarded, leaving 9,001 samples per run. ESS is computed with the initial positive sequence estimator, as in coda and ArviZ. ESS per hour uses the run time after burn-in. Intervals are 95\% highest posterior density (HPD).
+
+\section{Speed}
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+& \textcolor{ucln}{UCLN (BEAUti)} & \textcolor{orc}{ORC + TB} & ORC + TB, random start \\
+\midrule
+Wall time for 10M states (min) & 111.9 & 98.7 & 98.7 \\
+Speed (min per million states) & 11 min 11 s & 9 min 51 s & 9 min 51 s \\
+Million states per hour & 5.36 & 6.08 & 6.08 \\
+Burn-in ends at state & 600{,}000 & 18{,}000 & 89{,}000 \\
+Burn-in time (min) & 6.7 & 0.2 & 0.9 \\
+\bottomrule
+\end{tabular}
+
+\vspace{6pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{\textcolor{ucln}{UCLN (BEAUti)}} & \multicolumn{2}{c}{\textcolor{orc}{ORC + TB}} & \multicolumn{2}{c}{ORC + TB, random start} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+& ESS & ESS/h & ESS & ESS/h & ESS & ESS/h \\
+\midrule
+Root height & 60 & 36 & 117 & 79 & 143 & 97 \\
+Mean rate & 62 & 37 & 143 & 97 & 154 & 104 \\
+$\sigma$ & 145 & 86 & 395 & 267 & 233 & 158 \\
+Rate CoV & 103 & 62 & 312 & 211 & 256 & 173 \\
+Log-likelihood & 689 & 411 & 866 & 585 & 945 & 638 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/burnin.pdf}
+\caption{Burn-in: log-likelihood over the first 1.2M states. The dots mark where each run first reaches the stationary range (dashed line). UCLN starts from a random tree, ORC + TB from a UPGMA tree, and the control from a random tree. The control shows that most of the gain comes from the operators. The y-axis is cut at the bottom; all runs start far below it.}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.88\textwidth]{figures/ess_per_hour.pdf}
+\caption{ESS per hour of run time after burn-in. Each bar comes from a single chain.}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/traces.pdf}
+\caption{Traces of the root height and the mean rate after burn-in, with the same y-axis for both runs. In the UCLN run both parameters drift slowly together, which is the rate--time trade-off; in the ORC + TB run they move back and forth faster.}
+\end{figure}
+
+\clearpage
+\section{Parameter estimates}
+The root height is in years before the most recent tip (2024.694). The time to the most recent common ancestor (tMRCA) is the same quantity converted to a calendar year. The mean rate is in $10^{-3}$ substitutions/site/year. Each estimate is given as the median and the 95\% HPD interval.
+
+\begin{center}
+\begin{tabular}{@{}lrcrcrc@{}}
+\toprule
+& \multicolumn{2}{c}{Root height (years)} & \multicolumn{2}{c}{tMRCA (year)} & \multicolumn{2}{c}{Mean rate} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Run & median & 95\% HPD & median & 95\% HPD & median & 95\% HPD \\
+\midrule
+UCLN (BEAUti), 10M & 68.9 & [58.2, 92.7] & 1955.8 & [1932.0, 1966.5] & 1.129 & [0.876, 1.408] \\
+ORC + TargetedBeast, 10M & 67.4 & [58.2, 88.6] & 1957.3 & [1936.1, 1966.5] & 1.110 & [0.839, 1.412] \\
+ORC + TB random start, 10M & 67.5 & [58.2, 90.7] & 1957.2 & [1934.0, 1966.5] & 1.137 & [0.862, 1.462] \\
+UCLN, 100M (reference) & 68.8 & [58.2, 91.3] & 1955.9 & [1933.4, 1966.5] & 1.126 & [0.854, 1.447] \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/densities.pdf}
+\caption{Marginal posterior densities of the tMRCA and the mean rate for the two 10M runs, with the 100M-state UCLN run as reference (dashed). The densities overlap: both operator sets target the same posterior.}
+\end{figure}
+
+The estimates agree across runs within the Monte Carlo error expected at these ESS values. The tMRCA has a median of 1956 (UCLN run), and its 95\% HPD runs from 1932 up to 1966.5. That upper end is the date of the oldest sample, the P6-740 Malaysia isolate: the root cannot be younger than a tip, so the densities stop sharply there (the smoothed curves round this edge off). The long right tail of the root height mirrors the left tail of the mean rate. This is the rate--time trade-off that makes these two parameters the slowest to mix.
+
+\clearpage
+\section{How the operators differ}
+\textbf{Why BEAUti's UCLN mixes slowly.} In BEAUti's parameterisation, each branch carries a rate \emph{category}, and the tree moves change node heights while every rate stays fixed. Changing a node height therefore changes the number of substitutions expected on the three adjacent branches. With 10{,}811 sites, the sequence likelihood penalises such changes sharply, so most height moves are rejected or must be tiny. Moves on $\sigma$ have a similar problem: changing $\sigma$ changes the rate of every branch at once.
+
+\textbf{What ORC changes} (Douglas, Zhang \& Bouckaert 2021, \emph{PLoS Comput Biol} 17: e1008322). Rates are real numbers, not categories, and the key moves keep the genetic distances fixed:
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \textbf{Constant-distance moves} (\texttt{InConstantDistanceOperator} for internal nodes, \texttt{SimpleDistance} for the root). They propose a new node height and adjust the rates of the adjacent branches so that rate $\times$ time, the branch length in substitutions, is unchanged. The sequence likelihood barely moves, so large height moves are accepted. This is what breaks the rate--time trade-off.
+\item \textbf{Small pulley} shifts substitutions between the two branches below the root while their sum stays fixed.
+\item \textbf{Joint $\sigma$ scaler} (\texttt{UcldScalerOperator}) changes $\sigma$ and moves every branch rate to the same quantile of the new lognormal, so the rate prior stays balanced.
+\item \textbf{Narrow exchange with rates} (NER) swaps two subtrees and recomputes the rates so the genetic distances are kept.
+\item These moves sit inside \texttt{AdaptableOperatorSampler}s, which learn during the run which sub-move works best.
+\end{itemize}
+
+\textbf{What TargetedBeast changes} (Bouckaert, Weidem\"uller, Esquivel Gomez \& M\"uller 2025, bioRxiv \path{10.1101/2025.06.18.660471}). Standard tree moves pick nodes at random. TargetedBeast computes \emph{edge weights}, here the number of parsimony mutations along each branch (\texttt{ParsimonyWeights} on the parsimony-informative sites). It then concentrates proposals where the data leave the tree poorly resolved:
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \textbf{Topology moves:} wide exchange and Wilson--Balding regrafting with partners chosen by edge weights (\texttt{TargetedWide}, \texttt{TargetedWilsonBalding}), plus narrow rearrangements among nodes close in mutations or in height (node randomizers). An untargeted wide exchange is kept, so the chain can still leave regions where the weights mislead it.
+\item \textbf{Height moves:} \texttt{RangeSlide} slides node heights, with nodes chosen by edge weights. The interval scalers stretch the intervals between nodes, and \texttt{IntervalRateCoScaler} scales them while counter-scaling the branch rates, which gives the same constant-distance idea for the whole tree.
+\end{itemize}
+
+Proposal effort by part of the model, from BEAST's operator report. The share of proposals is Pr(m), the chance that an operator is chosen at a given state; acceptance is pooled over the operators in each group.
+
+\begin{center}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{\textcolor{ucln}{UCLN (BEAUti)}} & \multicolumn{3}{c}{\textcolor{orc}{ORC + TargetedBeast}} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Group & operators & \% proposals & \% accepted & operators & \% proposals & \% accepted \\
+\midrule
+Substitution model & 2 & 0 & 17.7 & 2 & 0 & 27.6 \\
+Clock & 6 & 32 & 41.7 & 5 & 19 & 25.7 \\
+Clock + heights & -- & -- & -- & 4 & 18 & 33.7 \\
+Tree: node heights & 5 & 34 & 35.8 & 5 & 35 & 25.8 \\
+Tree: topology & 4 & 31 & 15.5 & 7 & 25 & 8.1 \\
+Tree prior & 1 & 3 & 29.2 & 1 & 2 & 29.6 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+In the BEAUti file, 26\% of proposals go to rate \emph{categories}, and 34\% to node-height moves that leave every rate fixed. In the ORC + TargetedBeast file, 18\% go to moves that change heights and rates together, so that genetic distances are kept.
+
+\subsection*{Operators in each file}
+Weight as in the XML; \% prop.\ = Pr(m); \% acc.\ = Pr(acc$|$m) from BEAST's end-of-run report. \orc\ = ORC package, \tb\ = TargetedBeast.
+
+\clearpage
+\small
+\textcolor{ucln}{\textbf{UCLN (BEAUti)}}\\[2pt]
+\begin{tabularx}{\textwidth}{@{}lrrr>{\raggedright\arraybackslash}X@{}}
+\toprule
+Operator & weight & \% prop. & \% acc. & what it does \\
+\midrule
+\multicolumn{5}{l}{\textit{Substitution model}} \\
+\texttt{\small gammaShapeScaler}  & 0.05 & 0.0 & 10.6 & $\alpha$: the same adaptive sampler \\
+\texttt{\small KappaScaler}  & 0.05 & 0.0 & 24.9 & $\kappa$: adaptive choice between a Bactrian scale move and a joint multivariate (AVMN) move on $\kappa$ and $\alpha$ \\
+\multicolumn{5}{l}{\textit{Clock}} \\
+\texttt{\small CategoriesRandomWalk}  & 10 & 8.7 & 64.6 & moves one branch's rate category up or down \\
+\texttt{\small CategoriesSwapOperator}  & 10 & 8.7 & 32.9 & swaps the rate categories of two branches \\
+\texttt{\small CategoriesUniform}  & 10 & 8.7 & 46.3 & draws a new rate category for one branch \\
+\texttt{\small ucldStdevScaler}  & 3 & 2.6 & 27.9 & scales $\sigma$ on its own \\
+\texttt{\small relaxedUpDownOperator}  & 3 & 2.6 & 1.8 & mean rate up, all node heights down \\
+\texttt{\small ucldMeanScaler}  & 1 & 0.9 & 15.2 & scales the mean rate on its own \\
+\multicolumn{5}{l}{\textit{Tree: node heights}} \\
+\texttt{\small CoalescentConstantUniformOperator}  & 30 & 26.1 & 34.0 & moves one node between its parent and children \\
+\texttt{\small CoalescentConstantTreeRootScaler}  & 3 & 2.6 & 23.0 & scales the root height \\
+\texttt{\small CoalescentConstantBICEPSEpochTop}  & 2 & 1.7 & 57.1 & EpochFlex: stretches node heights above a random time (from the oldest tip) \\
+\texttt{\small CoalescentConstantBICEPSEpochAll}  & 2 & 1.7 & 54.9 & EpochFlex from any tip \\
+\texttt{\small CoalescentConstantBICEPSTreeFlex}  & 2 & 1.7 & 41.5 & stretches the whole tree, tip dates fixed \\
+\multicolumn{5}{l}{\textit{Tree: topology}} \\
+\texttt{\small CoalescentConstantSubtreeSlide}  & 15 & 13.0 & 12.5 & subtree slide \\
+\texttt{\small CoalescentConstantNarrow}  & 15 & 13.0 & 24.6 & narrow exchange (node and its uncle) \\
+\texttt{\small CoalescentConstantWide}  & 3 & 2.6 & 0.5 & wide exchange (two random nodes) \\
+\texttt{\small CoalescentConstantWilsonBalding}  & 3 & 2.6 & 0.7 & prune a subtree and regraft it at random \\
+\multicolumn{5}{l}{\textit{Tree prior}} \\
+\texttt{\small PopSizeScaler}  & 3 & 2.6 & 29.2 & scales the population size \\
+\bottomrule
+\end{tabularx}
+
+\clearpage
+\textcolor{orc}{\textbf{ORC + TargetedBeast}}\\[2pt]
+\begin{tabularx}{\textwidth}{@{}lrrr>{\raggedright\arraybackslash}X@{}}
+\toprule
+Operator & weight & \% prop. & \% acc. & what it does \\
+\midrule
+\multicolumn{5}{l}{\textit{Substitution model}} \\
+\texttt{\small KappaScaler}  & 0.25 & 0.2 & 29.7 & $\kappa$: adaptive choice between a Bactrian scale move and a joint multivariate (AVMN) move on $\kappa$ and $\alpha$ \\
+\texttt{\small gammaShapeScaler}  & 0.25 & 0.2 & 25.6 & $\alpha$: the same adaptive sampler \\
+\multicolumn{5}{l}{\textit{Clock}} \\
+\texttt{\small RatesRandomWalk}  & 20 & 13.7 & 27.4 & Bactrian random walk on the branch rates \\
+\texttt{\small ucldStdevScaler}  & 3 & 2.0 & 19.6 & scales $\sigma$ on its own \\
+\texttt{\small UcldScalerOperator} \orc & 3 & 2.0 & 26.4 & scales $\sigma$ and moves every branch rate to the same quantile of the new lognormal \\
+\texttt{\small ucldMeanScaler}  & 1 & 0.7 & 16.1 & scales the mean rate on its own \\
+\texttt{\small RatesClockUpDown}  & 1 & 0.7 & 16.6 & mean rate up, all branch rates down \\
+\multicolumn{5}{l}{\textit{Clock + heights}} \\
+\texttt{\small ORCSamplerRatesInternal} \orc & 20 & 13.7 & 36.0 & internal nodes: new node height with the three adjacent rates adjusted so branch lengths in substitutions stay constant; plus rate random-walk, scale and draw-from-prior moves \\
+\texttt{\small ScaleIntervalsWithRates} \tb & 3 & 2.0 & 18.6 & scales intervals and counter-scales branch rates (substitutions kept) \\
+\texttt{\small ScaleIntervalsWithRatesAndStdev} \tb & 3 & 2.0 & 19.0 & the same, also scaling $\sigma$ with rates kept at their quantiles \\
+\texttt{\small ORCSamplerRatesRoot} \orc & 1 & 0.7 & 77.1 & root: new root height with constant genetic distances (SimpleDistance); shift substitutions between the two root branches (SmallPulley) \\
+\multicolumn{5}{l}{\textit{Tree: node heights}} \\
+\texttt{\small Range} \tb & 30 & 20.5 & 24.7 & RangeSlide; nodes chosen by square-root edge weights \\
+\texttt{\small RangeByLength} \tb & 10 & 6.8 & 29.6 & RangeSlide of a node height; nodes chosen by edge weight × branch length \\
+\texttt{\small RangeUniform} \tb & 10 & 6.8 & 25.4 & RangeSlide; nodes chosen uniformly \\
+\texttt{\small ScaleAll} \tb & 0.5 & 0.3 & 26.3 & scales all intervals; mean rate down, population size up \\
+\texttt{\small ScaleIntervalsRandomly} \tb & 0.5 & 0.3 & 22.4 & scales each interval independently \\
+\multicolumn{5}{l}{\textit{Tree: topology}} \\
+\texttt{\small TargetedWide} \tb & 15 & 10.2 & 2.8 & wide exchange among coexisting lineages, partner chosen by edge weights \\
+\texttt{\small ORCSamplerNER} \orc & 10 & 6.8 & 23.4 & narrow exchange that recomputes the branch rates so genetic distances are kept (NER) \\
+\texttt{\small UnTargetedWide} \tb & 5 & 3.4 & 1.4 & wide exchange among coexisting lineages, untargeted \\
+\texttt{\small TargetedWilsonBalding} \tb & 5 & 3.4 & 0.9 & prune and regraft guided by edge weights, branch rates carried along \\
+\texttt{\small TargetedWilsonBalding2} \tb & 1 & 0.7 & 1.2 & the same, using edge lengths \\
+\texttt{\small WeightBasedNodeRandomizer} \tb & 0.5 & 0.3 & 3.4 & narrow rearrangement among nodes close in number of mutations \\
+\texttt{\small HeightBasedNodeRandomizer} \tb & 0.5 & 0.3 & 23.5 & narrow rearrangement among nodes close in height \\
+\multicolumn{5}{l}{\textit{Tree prior}} \\
+\texttt{\small PopSizeScaler}  & 3 & 2.0 & 29.6 & scales the population size \\
+\bottomrule
+\end{tabularx}
+\normalsize
+
+Low acceptance is not a problem in itself. The targeted wide and Wilson--Balding moves propose large rearrangements and are accepted in only 1--3\% of cases, by design. What matters is ESS per hour.
+
+\section{Caveats}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \textbf{One chain per setup.} The two ORC + TB runs differ by up to 2$\times$ in single-parameter ESS ($\kappa$: 2647 against 1244). So differences smaller than about 1.5$\times$ are noise. The 2.2$\times$ and 2.6$\times$ gains for root height and mean rate are seen in both ORC runs, but run 3--5 seeds of each before quoting a precise factor.
+\item \textbf{A seed does not reproduce these chains.} \texttt{AdaptableOperatorSampler} weights its sub-moves by measured run time, which depends on machine load.
+\item \textbf{Speed depends on the machine.} A local test with three chains competing for 12 cores made ORC + TB look 35\% \emph{slower} per state. These Maestro runs shared one node under the same conditions, but the absolute times depend on what else was running there.
+\item \textbf{The two files also differ in their starting tree} (UPGMA against random). The random-start control shows that this explains only a small part of the shorter burn-in.
+\end{itemize}
+
+\section*{Files}
+Folder: \path{Zika_dataset/downsampled/clock_speed_comparison/}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item the two XMLs, \path{standard_ucln.xml} and \path{standard_ucln_orc_target.xml};
+\item the two logs, \path{standard_ucln_10M.log} and \path{standard_ucln_orc_target_10M.log};
+\item this report, and \path{report_src/} with the script that rebuilds it: \texttt{python3 report\_src/make\_report.py}.
+\end{itemize}
+The random-start control and the BEAST screen outputs are in \path{../maestro_runs/orc_speed_test/}. The 100M reference log is \path{../maestro_runs/standard_ucln_100M.log}.
+\end{document}
