@@ -40,7 +40,7 @@ Lecturers: Sebastian Duchene, Etienne Simon-Loriere, Julia Kende, John H Tay, Jo
 
 | Path | Contents |
 |---|---|
-| [`tutorial_data/`](tutorial_data/) | Data and pre-cooked BEAST2 runs for Tutorials [2](tutorial_data/2_a_tour_of_beast/), [3](tutorial_data/3_setting_up_a_molecular_clock_in_beast/) and [6](tutorial_data/6_phylogeography_in_beast/) |
+| [`tutorial_data/`](tutorial_data/) | Data and pre-cooked BEAST2 runs for Tutorials [2](tutorial_data/2_a_tour_of_beast/), [3](tutorial_data/3_setting_up_a_molecular_clock_in_beast/), [4](tutorial_data/4_comparing_coal_bd/),  [6](tutorial_data/6_phylogeography_in_beast/) and [7](tutorial_data/7_recomb_gubbins/) |
 | [`workshop_docker.zip`](workshop_docker.zip) | Dockerfile and start-up scripts for the course software environment |
 
 ### Detailed program overview
@@ -74,7 +74,7 @@ Tutorials are in bold.
 | 10h00-11h30 | **Tutorial 3**: [setting up a molecular clock in BEAST2](tutorial_data/3_setting_up_a_molecular_clock_in_beast/) | Sebastian Duchene, Etienne Simon-Loriere |
 | 11h30-12h05 | 9. Epidemiological models | Jordi Sevilla-Fortuny |
 | 12h05-13h00 | Lunch | |
-| 13h00-14h30 | **Tutorial 4**: comparing coalescent and birth-death tree priors in BEAST2 | Jordi Sevilla-Fortuny, Julia Kende |
+| 13h00-14h30 | **Tutorial 4**: [comparing coalescent and birth-death tree priors in BEAST2](tutorial_data/4_comparing_coal_bd/) | Jordi Sevilla-Fortuny, Julia Kende |
 | 14h30-14h45 | Coffee break | |
 | 14h45-15h20 | 10. Recombination and mobile elements | Sebastian Duchene, Jordi Sevilla-Fortuny |
 | 15h20-15h50 | 11. Agentic tools (lecture and demo) | John H Tay |
@@ -91,7 +91,7 @@ Tutorials are in bold.
 | 10h45-12h15 | **Tutorial 6**: [phylogeography in BEAST2](tutorial_data/6_phylogeography_in_beast/) | Sebastian Duchene, Etienne Simon-Loriere |
 | 12h15-13h00 | Lunch | |
 | 13h00-14h00 | Epipulse data sharing | Priyanka Nannapaneni |
-| 14h00-15h30 | **Tutorial 7**: recombination removal with Gubbins | Jordi Sevilla-Fortuny |
+| 14h00-15h30 | **Tutorial 7**: [recombination removal with Gubbins](tutorial_data/7_recomb_gubbins/) | Jordi Sevilla-Fortuny |
 | 15h30-15h45 | Coffee break | |
 | 15h45-16h10 | 15. Public health interpretations: virus analyses | Etienne Simon-Loriere |
 | 16h10-16h35 | 16. Public health interpretations: bacterial analyses | Sebastian Duchene |
