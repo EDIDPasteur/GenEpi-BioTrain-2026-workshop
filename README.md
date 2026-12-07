@@ -16,7 +16,7 @@ Topics:
 - The Bayesian paradigm and the full Bayesian phylodynamic model
 - The molecular clock, temporal signal and diagnosing an MCMC run
 - Epidemiological, phylogeographic and structured models
-- Recombination and mobile elements: to remove or to model?
+- Recombination and extrachromosomal elements: to remove or to model?
 - Using agentic AI tools from the command line to set up phylodynamic models
 - Interpreting results for public health, for viral and for bacterial analyses
 
@@ -77,7 +77,7 @@ Tutorials are in bold.
 | 12h05-13h00 | Lunch | |
 | 13h00-14h30 | **Tutorial 4**: [comparing coalescent and birth-death tree priors in BEAST2](tutorial_data/4_comparing_coal_bd/) | Jordi Sevilla-Fortuny, Julia Kende |
 | 14h30-14h45 | Coffee break | |
-| 14h45-15h20 | 10. Recombination and mobile elements | Sebastian Duchene, Jordi Sevilla-Fortuny |
+| 14h45-15h20 | 10. Recombination and extrachromosomal elements | Sebastian Duchene, Jordi Sevilla-Fortuny |
 | 15h20-15h50 | 11. Agentic tools (lecture and demo) | John H Tay |
 | 15h50-16h50 | **Tutorial 5**: setting up the CLI for agentic tools, and setting up a BEAST2 XML | John H Tay |
 
