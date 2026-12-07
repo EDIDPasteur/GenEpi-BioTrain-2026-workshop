@@ -41,7 +41,7 @@ Lecturers: Sebastian Duchene, Etienne Simon-Loriere, Julia Kende, John H Tay, Jo
 | Path | Contents |
 |---|---|
 | [`tutorial_data/`](tutorial_data/) | Data and pre-cooked BEAST2 runs for Tutorials [2](tutorial_data/2_a_tour_of_beast/), [3](tutorial_data/3_setting_up_a_molecular_clock_in_beast/), [4](tutorial_data/4_comparing_coal_bd/),  [6](tutorial_data/6_phylogeography_in_beast/) and [7](tutorial_data/7_recomb_gubbins/) |
-| [`lectures/`](lectures/) | Lecture slides as self-contained HTML (download and open in a browser): Lectures [1](lectures/phyloworkshop_lecture_1.html), [3](lectures/phyloworkshop_lecture_3_JSF.html) and [4](lectures/phyloworkshop_lecture_4.html) |
+| [`lectures/`](lectures/) | Lecture slides as self-contained HTML (download and open in a browser): Lectures [1](lectures/phyloworkshop_lecture_1.html), [3](lectures/phyloworkshop_lecture_3_JSF.html), [4](lectures/phyloworkshop_lecture_4.html) and [12](lectures/phyloworkshop_lecture_12.html) |
 | [`workshop_docker.zip`](workshop_docker.zip) | Dockerfile and start-up scripts for the course software environment |
 
 ### Detailed program overview
@@ -85,7 +85,7 @@ Tutorials are in bold.
 
 | Time | Activity | Lecturer |
 |---|---|---|
-| 09h00-09h15 | 12. Scalability (short lecture) | Sebastian Duchene |
+| 09h00-09h15 | 12. [Scalability (short lecture)](lectures/phyloworkshop_lecture_12.html) | Sebastian Duchene |
 | 09h15-09h50 | 13. Discrete and continuous phylogeography | Anastasios Togkousidis |
 | 09h50-10h30 | 14. Structured models | Julia Kende, Jordi Sevilla-Fortuny |
 | 10h30-10h45 | Coffee break | |
