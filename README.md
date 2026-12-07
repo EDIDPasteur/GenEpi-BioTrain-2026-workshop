@@ -41,7 +41,7 @@ Lecturers: Sebastian Duchene, Etienne Simon-Loriere, Julia Kende, John H Tay, Jo
 | Path | Contents |
 |---|---|
 | [`tutorial_data/`](tutorial_data/) | Data and pre-cooked BEAST2 runs for Tutorials [2](tutorial_data/2_a_tour_of_beast/), [3](tutorial_data/3_setting_up_a_molecular_clock_in_beast/), [4](tutorial_data/4_comparing_coal_bd/),  [6](tutorial_data/6_phylogeography_in_beast/) and [7](tutorial_data/7_recomb_gubbins/) |
-| [`lectures/`](lectures/) | Lecture slides as self-contained HTML (download and open in a browser): Lectures [1](lectures/phyloworkshop_lecture_1.html) and [3](lectures/phyloworkshop_lecture_3_JSF.html) |
+| [`lectures/`](lectures/) | Lecture slides as self-contained HTML (download and open in a browser): Lectures [1](lectures/phyloworkshop_lecture_1.html), [3](lectures/phyloworkshop_lecture_3_JSF.html) and [4](lectures/phyloworkshop_lecture_4.html) |
 | [`workshop_docker.zip`](workshop_docker.zip) | Dockerfile and start-up scripts for the course software environment |
 
 ### Detailed program overview
@@ -57,7 +57,7 @@ Tutorials are in bold.
 | 09h50-10h20 | 2. Sequence alignment and quality in viruses | Etienne Simon-Loriere |
 | 10h20-10h50 | 3. [Sequence alignment and quality in bacteria](lectures/phyloworkshop_lecture_3_JSF.html) | Jordi Sevilla-Fortuny |
 | 10h50-11h05 | Coffee break | |
-| 11h05-11h35 | 4. Metadata and other evolutionary processes | Sebastian Duchene |
+| 11h05-11h35 | 4. [Metadata and other evolutionary processes](lectures/phyloworkshop_lecture_4.html) | Sebastian Duchene |
 | 11h35-12h00 | 5. Software overview | John H Tay |
 | 12h00-13h00 | Lunch | |
 | 13h00-13h35 | 6. Maximum likelihood and substitution models | Anastasios Togkousidis |
