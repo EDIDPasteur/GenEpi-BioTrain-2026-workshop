@@ -1,5 +1,14 @@
 # RAxML-NG v2.0.4: hands-on tutorial
 
+> ## ❓ Questions? Get in touch!
+>
+> **If you have any question about this tutorial or about RAxML-NG, during or after the workshop, do not hesitate to ask:**
+>
+> - 📧 **Email me directly:** [anastasios.togkousidis@pasteur.fr](mailto:anastasios.togkousidis@pasteur.fr)
+> - 💬 **Or post your question in the RAxML Google group:** <https://groups.google.com/g/raxml>
+
+---
+
 ## 1. Intro
 
 This is a hands-on session of about 1h30 on maximum-likelihood phylogenetic inference with **RAxML-NG v2.0.4**. We use two real datasets: a bacterial one (*Neisseria gonorrhoeae*, few long genomes), and a viral one (Zika virus, many short genomes).
