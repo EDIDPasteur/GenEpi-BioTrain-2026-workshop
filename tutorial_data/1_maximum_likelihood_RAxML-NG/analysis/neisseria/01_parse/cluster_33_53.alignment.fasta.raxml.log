@@ -1,0 +1,73 @@
+
+RAxML-NG v. 2.0.4 released on 28.10.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Core(TM) Ultra 9 285H, 16 cores, 30 GB RAM (allocated: 8 physical cores)
+
+RAxML-NG was called at 03-Dec-2026 16:14:31 as follows:
+
+./raxml-ng/bin/raxml-ng --parse --msa cluster_33_53.alignment.fasta --model DNA --redo
+
+Analysis options:
+  run mode: Model selection + Alignment parsing and compression
+  start tree(s): 
+  random seed: 1796310871
+  tip-inner: OFF
+  pattern compression: ON
+  per-rate scalers: OFF
+  site repeats: ON
+  logLH epsilon: general: 0.100000, brlen-triplet: 1000.000000
+  branch lengths: proportional (ML estimate, algorithm: NR-FAST)
+  FreeRate optimization method: AUTO
+  model selection information criterion: BIC
+  model selection heuristics: RHAS(ic-delta=10.000000, mode=all significant) FreeRate 
+  model selection RHAS: R I+R E I G I+G  (FreeRate categories: 2-10)
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (auto)
+
+WARNING: Running in REDO mode: existing checkpoints are ignored, and all result files will be overwritten!
+
+[00:00:00] Reading alignment from file: cluster_33_53.alignment.fasta
+[00:00:00] Loaded alignment with 53 taxa and 2232025 sites
+
+WARNING: Fully undetermined columns found: 154409
+
+NOTE: Reduced alignment (with duplicates and gap-only sites/taxa removed) 
+NOTE: was saved to: /home/togkousa/pasteur/workshop/tutorial/cluster_33_53.alignment.fasta.raxml.reduced.phy
+
+Alignment comprises 1 partitions and 45591 patterns
+
+Partition 0: noname
+Model: GTR+FO+G4m
+Alignment sites / patterns: 2077616 / 45591
+Gaps: 1.19 %
+Invariant sites: 99.95 %
+
+
+[00:00:01] Adaptive mode: Predicting difficulty of the MSA ...
+[00:00:01] Parallel parsimony: 24 trees with 8 threads
+[00:00:02] Predicted difficulty: 0.50
+
+NOTE: Binary MSA file updated: cluster_33_53.alignment.fasta.raxml.rba
+
+
+* Estimated memory requirements                : 579 MB
+
+* Recommended number of threads / MPI processes: 18
+
+Please note that numbers given above are rough estimates only. 
+Actual memory consumption and parallel performance on your system may differ!
+
+Alignment can be successfully read by RAxML-NG.
+
+
+Execution log saved to: /home/togkousa/pasteur/workshop/tutorial/cluster_33_53.alignment.fasta.raxml.log
+
+Analysis started: 03-Dec-2026 16:14:31 / finished: 03-Dec-2026 16:14:33
+
+Elapsed time: 2.088 seconds
+

@@ -1,0 +1,77 @@
+
+RAxML-NG v. 2.0.4 released on 28.10.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Core(TM) Ultra 9 285H, 16 cores, 30 GB RAM (allocated: 8 physical cores)
+
+RAxML-NG was called at 05-Dec-2026 18:23:49 as follows:
+
+./raxml-ng/bin/raxml-ng --threads 4 --parse --msa ZIKA/alignment_downsampled.fasta --model GTR+G+I --seed 0 --prefix zika_results/parse_downsampled
+
+Analysis options:
+  run mode: Alignment parsing and compression
+  start tree(s): 
+  random seed: 0
+  tip-inner: OFF
+  pattern compression: ON
+  per-rate scalers: OFF
+  site repeats: ON
+  logLH epsilon: general: 0.100000, brlen-triplet: 1000.000000
+  branch lengths: proportional (ML estimate, algorithm: NR-FAST)
+  FreeRate optimization method: AUTO
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+[00:00:00] Reading alignment from file: ZIKA/alignment_downsampled.fasta
+[00:00:00] Loaded alignment with 150 taxa and 10820 sites
+
+WARNING: Fully undetermined columns found: 5
+
+WARNING: Sequences SG_032 and SG_040 are exactly identical!
+WARNING: Sequences Haiti/0029/2014 and Haiti/0033/2014 are exactly identical!
+WARNING: Sequences COL/FLR_00019/2015 and COL/FLR_00020/2015 are exactly identical!
+WARNING: Sequences BRA/2016/ZKV17Auri_2016_04_26 and BRA/2016/ZKV17Bsem_2016_05_03 are exactly identical!
+WARNING: Sequences Homo_Sapiens/NIC/5604_CZB227/2016 and Homo_Sapiens/NIC/9261_CZB214/2016 are exactly identical!
+WARNING: Duplicate sequences found: 5
+
+NOTE: Duplicate sequences were removed, but will be regrafted into the final tree.
+
+NOTE: Reduced alignment (with duplicates and gap-only sites/taxa removed) 
+NOTE: was saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/parse_downsampled.raxml.reduced.phy
+
+Alignment comprises 1 partitions and 2195 patterns
+
+Partition 0: noname
+Model: GTR+FO+I+G4m
+Alignment sites / patterns: 10815 / 2195
+Gaps: 1.03 %
+Invariant sites: 74.75 %
+
+
+[00:00:00] Adaptive mode: Predicting difficulty of the MSA ...
+[00:00:00] Parallel parsimony: 24 trees with 4 threads
+[00:00:00] Predicted difficulty: 0.38
+
+NOTE: Binary MSA file created: zika_results/parse_downsampled.raxml.rba
+
+
+* Estimated memory requirements                : 78 MB
+
+* Recommended number of threads / MPI processes: 7
+
+Please note that numbers given above are rough estimates only. 
+Actual memory consumption and parallel performance on your system may differ!
+
+Alignment can be successfully read by RAxML-NG.
+
+
+Execution log saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/parse_downsampled.raxml.log
+
+Analysis started: 05-Dec-2026 18:23:49 / finished: 05-Dec-2026 18:23:49
+
+Elapsed time: 0.058 seconds
+

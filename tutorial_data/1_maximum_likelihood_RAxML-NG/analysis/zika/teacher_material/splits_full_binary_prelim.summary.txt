@@ -1,0 +1,534 @@
+Taxa compared: 650 (outgroup for clade definition: p6740)
+
+Number of clades (non-trivial splits) per tree, after restriction:
+  fast_orig                    647
+  search1                      647
+  search2                      647
+  search3                      647
+  search4                      647
+
+Pairwise RF distance (absolute / relative to the max = 2*(n-3)):
+  fast_orig                    vs search1                       388  0.30
+  fast_orig                    vs search2                       406  0.31
+  fast_orig                    vs search3                       414  0.32
+  fast_orig                    vs search4                       382  0.30
+  search1                      vs search2                       348  0.27
+  search1                      vs search3                       318  0.25
+  search1                      vs search4                       312  0.24
+  search2                      vs search3                       354  0.27
+  search2                      vs search4                       326  0.25
+  search3                      vs search4                       342  0.26
+
+Clades per size class: number in each tree (% of them present in ALL trees)
+clade size |          fast_orig |            search1 |            search2 |            search3 |            search4 | in all trees
+----------------------------------------------------------------------------------------------------------------------------------
+         2 |       190 ( 79.5%) |       184 ( 82.1%) |       193 ( 78.2%) |       189 ( 79.9%) |       190 ( 79.5%) | 151
+       3-5 |       187 ( 64.7%) |       187 ( 64.7%) |       171 ( 70.8%) |       187 ( 64.7%) |       184 ( 65.8%) | 121
+      6-10 |        87 ( 58.6%) |        96 ( 53.1%) |        96 ( 53.1%) |        96 ( 53.1%) |        94 ( 54.3%) | 51
+     11-30 |        95 ( 46.3%) |        91 ( 48.4%) |       100 ( 44.0%) |        88 ( 50.0%) |        92 ( 47.8%) | 44
+       >30 |        88 ( 47.7%) |        89 ( 47.2%) |        87 ( 48.3%) |        87 ( 48.3%) |        87 ( 48.3%) | 42
+     total |       647 ( 63.2%) |       647 ( 63.2%) |       647 ( 63.2%) |       647 ( 63.2%) |       647 ( 63.2%) | 409
+
+Clades per diameter class (largest SNP distance inside the clade): number in each tree (% present in ALL trees)
+  diameter |          fast_orig |            search1 |            search2 |            search3 |            search4 | in all trees
+----------------------------------------------------------------------------------------------------------------------------------
+  0-5 SNPs |       154 ( 66.9%) |       150 ( 68.7%) |       151 ( 68.2%) |       155 ( 66.5%) |       150 ( 68.7%) | 103
+ 6-10 SNPs |        70 ( 72.9%) |        85 ( 60.0%) |        78 ( 65.4%) |        82 ( 62.2%) |        69 ( 73.9%) | 51
+11-20 SNPs |       123 ( 57.7%) |       122 ( 58.2%) |       119 ( 59.7%) |       120 ( 59.2%) |       130 ( 54.6%) | 71
+21-50 SNPs |       165 ( 59.4%) |       152 ( 64.5%) |       170 ( 57.6%) |       167 ( 58.7%) |       169 ( 58.0%) | 98
+51-100 SNPs |        87 ( 49.4%) |        89 ( 48.3%) |        80 ( 53.8%) |        73 ( 58.9%) |        78 ( 55.1%) | 43
+ >100 SNPs |        48 ( 89.6%) |        49 ( 87.8%) |        49 ( 87.8%) |        50 ( 86.0%) |        51 ( 84.3%) | 43
+
+Clades with >= 10 taxa (from any tree): presence in each tree
+  size 648  diam 534  [x x x x x]  1966-2024; Nicaragua 113, Singapore 81, Colombia 77
+  size 647  diam 340  [x x x x x]  2006-2024; Nicaragua 113, Singapore 81, Colombia 77
+  size 645  diam 310  [x x x x x]  2006-2024; Nicaragua 113, Singapore 81, Colombia 77
+  size 637  diam 310  [x x x x x]  2013-2024; Nicaragua 113, Singapore 81, Colombia 77
+  size 626  diam 310  [x x x x x]  2013-2024; Nicaragua 113, Singapore 81, Colombia 77
+  size 625  diam 310  [x x x x x]  2013-2024; Nicaragua 113, Singapore 81, Colombia 77
+  size 624  diam 310  [x x x x x]  2013-2024; Nicaragua 113, Singapore 81, Colombia 77
+  size 618  diam 239  [x x x x x]  2013-2024; Nicaragua 113, Singapore 81, Colombia 77
+  size 616  diam 239  [x x x x x]  2013-2024; Nicaragua 113, Singapore 81, Colombia 77
+  size 486  diam 177  [x x x x x]  2013-2023; Nicaragua 113, Colombia 77, Brazil 66
+  size 472  diam 129  [x x x x x]  2013-2021; Nicaragua 113, Colombia 77, Brazil 66
+  size 471  diam 129  [x x x x x]  2013-2021; Nicaragua 113, Colombia 77, Brazil 66
+  size 469  diam 129  [. x . x x]  2013-2021; Nicaragua 113, Colombia 77, Brazil 66
+  size 466  diam 129  [. x . x x]  2013-2021; Nicaragua 113, Colombia 77, Brazil 66
+  size 457  diam 129  [x . . . .]  2013-2021; Nicaragua 113, Colombia 77, Brazil 66
+  size 452  diam 129  [x x x x x]  2013-2021; Nicaragua 113, Colombia 77, Brazil 66
+  size 448  diam 129  [x x x x x]  2013-2021; Nicaragua 113, Colombia 77, Brazil 66
+  size 447  diam 129  [x x x x x]  2014-2021; Nicaragua 113, Colombia 77, Brazil 66
+  size 441  diam 129  [. . . x .]  2014-2021; Nicaragua 113, Colombia 77, Brazil 62
+  size 360  diam 129  [x x . . x]  2014-2021; Nicaragua 113, Brazil 61, Mexico 36
+  size 347  diam 129  [. . x . .]  2014-2021; Nicaragua 113, Colombia 65, Brazil 41
+  size 341  diam 106  [. . . . x]  2014-2021; Nicaragua 113, Brazil 49, Mexico 36
+  size 334  diam 106  [. x . . x]  2014-2021; Nicaragua 113, Brazil 44, Mexico 36
+  size 326  diam 106  [. . . x .]  2014-2021; Nicaragua 113, Brazil 41, Mexico 36
+  size 251  diam 101  [. . x . .]  2015-2021; Nicaragua 113, Mexico 36, Brazil 33
+  size 234  diam 101  [. . x . x]  2015-2021; Nicaragua 113, Mexico 36, Brazil 19
+  size 227  diam 101  [x . . . .]  2015-2021; Nicaragua 113, Mexico 36, Brazil 17
+  size 226  diam 101  [. x x x x]  2015-2021; Nicaragua 113, Mexico 36, Brazil 16
+  size 178  diam  89  [x x x x x]  2015-2021; Nicaragua 113, Mexico 36, Honduras 12
+  size 176  diam  89  [x x x x x]  2015-2021; Nicaragua 113, Mexico 36, Honduras 12
+  size 175  diam  89  [x x x x x]  2015-2021; Nicaragua 112, Mexico 36, Honduras 12
+  size 171  diam  89  [. . x x .]  2015-2021; Nicaragua 111, Mexico 36, Honduras 9
+  size 143  diam  64  [. . x . .]  2016-2020; Nicaragua 111, Honduras 9, Mexico 9
+  size 135  diam  89  [. x . . .]  2015-2021; Nicaragua 78, Mexico 36, Honduras 8
+  size 133  diam 110  [x . . . .]  2014-2021; Brazil 44, USA 28, Haiti 15
+  size 130  diam 188  [x x x x x]  2016-2024; Singapore 80, Thailand 43, Bangladesh 5
+  size 128  diam  89  [. . . x .]  2015-2021; Nicaragua 74, Mexico 36, Cuba 5
+  size 122  diam 188  [x x x x x]  2016-2024; Singapore 79, Thailand 36, Bangladesh 5
+  size 120  diam 188  [x . . . x]  2016-2024; Singapore 79, Thailand 34, Bangladesh 5
+  size 115  diam 120  [. . . x .]  2014-2021; Colombia 63, Brazil 21, Haiti 7
+  size 108  diam  74  [. x . . .]  2014-2018; USA 28, Brazil 28, Colombia 12
+  size 108  diam  70  [x . . . .]  2014-2018; Brazil 32, USA 27, Colombia 12
+  size 103  diam  64  [. x x . x]  2016-2020; Nicaragua 77, Mexico 9, Cuba 5
+  size 101  diam  64  [x . . . .]  2016-2020; Nicaragua 75, Mexico 9, Cuba 5
+  size 100  diam  70  [x x x x x]  2014-2018; USA 27, Brazil 25, Colombia 12
+  size 100  diam  64  [. . . x .]  2016-2020; Nicaragua 74, Mexico 9, Cuba 5
+  size  97  diam  64  [. x x . x]  2016-2020; Nicaragua 76, Mexico 6, Cuba 5
+  size  96  diam 120  [. . x . .]  2014-2021; Colombia 63, Brazil 8, Haiti 7
+  size  96  diam  64  [. . x . .]  2016-2020; Nicaragua 75, Mexico 6, Cuba 5
+  size  95  diam  78  [. . . x .]  2014-2018; Colombia 63, Brazil 8, Panama 6
+  size  95  diam  64  [. x . . .]  2016-2020; Nicaragua 76, Mexico 6, Cuba 5
+  size  95  diam  64  [x . . . .]  2016-2020; Nicaragua 74, Mexico 6, Cuba 5
+  size  94  diam  64  [. . . . x]  2016-2020; Nicaragua 75, Mexico 6, Cuba 5
+  size  94  diam  64  [. . . x .]  2016-2020; Nicaragua 73, Mexico 6, Cuba 5
+  size  94  diam  64  [. . x . .]  2016-2020; Nicaragua 75, Mexico 6, Cuba 5
+  size  93  diam  64  [. . x . .]  2016-2020; Nicaragua 74, Mexico 6, Cuba 5
+  size  92  diam  64  [x . . . .]  2016-2020; Nicaragua 73, Mexico 6, Cuba 5
+  size  92  diam  64  [. x . . .]  2016-2020; Nicaragua 73, Mexico 6, Cuba 5
+  size  92  diam  64  [. . . . x]  2016-2020; Nicaragua 73, Mexico 6, Cuba 5
+  size  91  diam  64  [. . . x .]  2016-2020; Nicaragua 72, Mexico 6, Cuba 5
+  size  90  diam  64  [. . x . .]  2016-2020; Nicaragua 71, Mexico 6, Cuba 5
+  size  89  diam  64  [. . . x .]  2016-2020; Nicaragua 70, Mexico 6, Cuba 5
+  size  89  diam  64  [. x . . .]  2016-2020; Nicaragua 70, Mexico 6, Cuba 5
+  size  89  diam  64  [. . x . .]  2016-2020; Nicaragua 71, Mexico 6, Cuba 5
+  size  88  diam  64  [x . . . .]  2016-2020; Nicaragua 73, Cuba 5, Honduras 4
+  size  87  diam  70  [x x x x x]  2014-2018; Colombia 63, Panama 6, Brazil 5
+  size  87  diam  64  [. . . x .]  2016-2020; Nicaragua 68, Mexico 6, Cuba 5
+  size  86  diam  64  [. . . x .]  2016-2020; Nicaragua 67, Mexico 6, Cuba 5
+  size  85  diam  67  [x x x x x]  2014-2018; Colombia 63, Panama 6, Brazil 3
+  size  85  diam  64  [. . . x .]  2016-2020; Nicaragua 66, Mexico 6, Cuba 5
+  size  85  diam  64  [. x . . .]  2016-2020; Nicaragua 66, Mexico 6, Cuba 5
+  size  84  diam  64  [x . . . .]  2016-2020; Nicaragua 70, Cuba 5, Honduras 4
+  size  83  diam 101  [. x x x .]  2016-2018; Singapore 79, Thailand 4
+  size  82  diam  66  [x x x x x]  2014-2018; Colombia 63, Panama 6, Haiti 3
+  size  82  diam  64  [. x . . .]  2016-2020; Nicaragua 63, Mexico 6, Cuba 5
+  size  82  diam  64  [x . . . .]  2016-2020; Nicaragua 68, Cuba 5, Honduras 4
+  size  81  diam  66  [x x x x x]  2014-2018; Colombia 63, Panama 6, Haiti 3
+  size  81  diam 101  [x x x x x]  2016-2018; Singapore 79, Thailand 2
+  size  80  diam  66  [x x x x x]  2014-2018; Colombia 62, Panama 6, Haiti 3
+  size  80  diam  70  [x x x x x]  2014-2018; USA 27, Brazil 20, Haiti 11
+  size  80  diam  64  [x . . . .]  2016-2020; Nicaragua 66, Cuba 5, Honduras 4
+  size  80  diam  96  [x x x x x]  2016-2016; Singapore 79, Thailand 1
+  size  79  diam  64  [x . . . .]  2016-2020; Nicaragua 66, Cuba 5, Honduras 4
+  size  79  diam  48  [. . . x .]  2016-2016; Nicaragua 66, Mexico 6, Honduras 4
+  size  79  diam  96  [x x x x x]  2016-2016; Singapore 79
+  size  78  diam  70  [x x x x x]  2014-2018; USA 27, Brazil 18, Haiti 11
+  size  78  diam  96  [. x x . .]  2016-2016; Singapore 78
+  size  78  diam  96  [x . . . .]  2016-2016; Singapore 78
+  size  77  diam  64  [. x . . .]  2016-2020; Nicaragua 60, Cuba 5, Mexico 5
+  size  77  diam  96  [x . . . .]  2016-2016; Singapore 77
+  size  76  diam  64  [. x . . .]  2016-2020; Nicaragua 60, Cuba 5, Mexico 4
+  size  76  diam  96  [. . . . x]  2016-2016; Singapore 76
+  size  76  diam  96  [x . . . .]  2016-2016; Singapore 76
+  size  74  diam  75  [x . . . .]  2015-2021; Nicaragua 37, Mexico 27, Honduras 7
+  size  74  diam  58  [. . . . x]  2016-2020; Nicaragua 55, Mexico 6, Cuba 5
+  size  74  diam  64  [x . . . .]  2016-2020; Nicaragua 63, Cuba 5, Honduras 3
+  size  74  diam  48  [. . . x .]  2016-2016; Nicaragua 63, Mexico 5, Honduras 3
+  size  73  diam  64  [x . . . .]  2016-2020; Nicaragua 63, Cuba 5, Honduras 3
+  size  73  diam  96  [. x . . .]  2016-2016; Singapore 73
+  size  72  diam  75  [. . . . x]  2015-2021; Nicaragua 35, Mexico 27, Honduras 7
+  size  71  diam  58  [. . x . .]  2016-2020; Nicaragua 53, Mexico 6, Cuba 5
+  size  70  diam  64  [x . . . .]  2016-2020; Nicaragua 60, Cuba 5, Honduras 3
+  size  70  diam  48  [. . . x .]  2016-2016; Nicaragua 60, Mexico 5, Honduras 3
+  size  69  diam  70  [x . . . .]  2016-2016; Singapore 69
+  size  68  diam  41  [. . . . x]  2016-2016; Nicaragua 55, Mexico 6, Honduras 4
+  size  67  diam  75  [. . . . x]  2015-2021; Nicaragua 33, Mexico 27, Honduras 4
+  size  67  diam  58  [. . x . .]  2016-2020; Nicaragua 53, Cuba 5, Honduras 3
+  size  67  diam  64  [x . . . .]  2016-2020; Nicaragua 57, Cuba 5, Honduras 3
+  size  67  diam  41  [. . . . x]  2016-2016; Nicaragua 54, Mexico 6, Honduras 4
+  size  66  diam  41  [. . . . x]  2016-2016; Nicaragua 54, Mexico 6, Honduras 3
+  size  66  diam  48  [. . . x .]  2016-2016; Nicaragua 60, Honduras 3, USA 1
+  size  66  diam  70  [x . . . .]  2016-2016; Singapore 66
+  size  65  diam  59  [x x x x x]  2014-2018; Colombia 53, Panama 6, Haiti 3
+  size  65  diam  41  [. . . . x]  2016-2016; Nicaragua 54, Mexico 5, Honduras 3
+  size  64  diam  59  [x x x x x]  2014-2018; Colombia 52, Panama 6, Haiti 3
+  size  64  diam  64  [x . . . .]  2016-2020; Nicaragua 54, Cuba 5, Honduras 3
+  size  64  diam  76  [. . . x .]  2016-2016; Singapore 64
+  size  63  diam  64  [x . . . .]  2016-2020; Nicaragua 53, Cuba 5, Honduras 3
+  size  62  diam  59  [x x x x x]  2014-2018; Colombia 50, Panama 6, Haiti 3
+  size  62  diam  56  [. x x x .]  2014-2018; USA 27, Haiti 11, Dominican Republic 9
+  size  62  diam  58  [. . x . .]  2016-2020; Nicaragua 50, Cuba 5, Honduras 2
+  size  62  diam  64  [x . . . .]  2016-2020; Nicaragua 52, Cuba 5, Honduras 3
+  size  62  diam  70  [. x . . .]  2016-2016; Singapore 62
+  size  61  diam  41  [. . . . x]  2016-2016; Nicaragua 51, Mexico 5, Honduras 3
+  size  60  diam  47  [x x x x x]  2014-2018; USA 27, Haiti 11, Dominican Republic 9
+  size  60  diam  70  [x . . . .]  2016-2016; Singapore 60
+  size  59  diam  59  [x . . . x]  2014-2018; Colombia 47, Panama 6, Haiti 3
+  size  58  diam  58  [. x . . .]  2016-2020; Nicaragua 42, Cuba 5, Mexico 4
+  size  58  diam  58  [. . x . .]  2016-2020; Nicaragua 46, Cuba 5, Honduras 2
+  size  58  diam  41  [. . . . x]  2016-2016; Nicaragua 48, Mexico 5, Honduras 3
+  size  58  diam  70  [x . . . .]  2016-2016; Singapore 58
+  size  57  diam  58  [. . x . .]  2016-2020; Nicaragua 46, Cuba 5, Honduras 2
+  size  56  diam  48  [x . . . .]  2016-2016; Nicaragua 52, Honduras 3, USA 1
+  size  55  diam  41  [. . . . x]  2016-2016; Nicaragua 45, Mexico 5, Honduras 3
+  size  55  diam  48  [x . . . .]  2016-2016; Nicaragua 52, Honduras 2, USA 1
+  size  54  diam  58  [. x . . .]  2016-2020; Nicaragua 39, Cuba 5, Mexico 4
+  size  54  diam  70  [x . . . .]  2016-2016; Singapore 54
+  size  53  diam  59  [. x x x .]  2014-2016; Colombia 41, Panama 6, Haiti 3
+  size  53  diam  58  [. . x . .]  2016-2020; Nicaragua 43, Cuba 5, Honduras 2
+  size  52  diam  58  [. x . . .]  2016-2020; Nicaragua 37, Cuba 5, Mexico 4
+  size  52  diam  76  [. . . . x]  2016-2016; Singapore 52
+  size  51  diam  58  [. x . . .]  2016-2020; Nicaragua 37, Cuba 5, Mexico 4
+  size  51  diam  70  [x . . . .]  2016-2016; Singapore 51
+  size  50  diam  59  [x x x x x]  2014-2016; Colombia 38, Panama 6, Haiti 3
+  size  50  diam  58  [. x . . .]  2016-2020; Nicaragua 36, Cuba 5, Mexico 4
+  size  50  diam  41  [. . . . x]  2016-2016; Nicaragua 42, Mexico 4, Honduras 2
+  size  49  diam  69  [x . . . .]  2015-2017; Brazil 15, Puerto Rico 14, Cuba 4
+  size  49  diam  57  [. x . . .]  2016-2020; Nicaragua 36, Cuba 5, Mexico 4
+  size  49  diam  31  [. . x . .]  2016-2016; Singapore 49
+  size  48  diam  69  [. x x x x]  2015-2017; Brazil 14, Puerto Rico 14, Cuba 4
+  size  48  diam  47  [x x x x x]  2016-2018; USA 27, Dominican Republic 9, Guadeloupe 5
+  size  48  diam  41  [. . . x .]  2016-2016; Nicaragua 42, Honduras 3, USA 1
+  size  47  diam  47  [. x . . .]  2016-2018; USA 27, Dominican Republic 9, Guadeloupe 5
+  size  47  diam  41  [. . x . .]  2016-2016; Nicaragua 43, Honduras 2, USA 1
+  size  47  diam  41  [. . . . x]  2016-2016; Nicaragua 39, Mexico 4, Honduras 2
+  size  47  diam  76  [. . . . x]  2016-2016; Singapore 47
+  size  46  diam  41  [. . . . x]  2016-2016; Nicaragua 39, Mexico 4, Honduras 2
+  size  46  diam  76  [. . . . x]  2016-2016; Singapore 46
+  size  45  diam  37  [x . . . .]  2015-2016; Nicaragua 36, Honduras 7, Puerto Rico 1
+  size  45  diam  47  [x . . . x]  2016-2018; USA 27, Dominican Republic 7, Guadeloupe 5
+  size  45  diam  57  [. x . . .]  2016-2020; Nicaragua 36, Cuba 5, Honduras 2
+  size  45  diam  41  [. . . x .]  2016-2016; Nicaragua 39, Honduras 3, USA 1
+  size  44  diam  54  [x x x x x]  2014-2016; Colombia 34, Panama 5, Haiti 3
+  size  44  diam  64  [x . . . .]  2015-2017; Puerto Rico 14, Brazil 11, Cuba 4
+  size  44  diam  57  [. x . . .]  2016-2020; Nicaragua 35, Cuba 5, Honduras 2
+  size  44  diam  41  [. . x . .]  2016-2016; Nicaragua 40, Honduras 2, USA 1
+  size  44  diam  37  [. . . . x]  2016-2016; Nicaragua 37, Mexico 4, Honduras 2
+  size  43  diam  64  [. x x x x]  2015-2017; Puerto Rico 14, Brazil 10, Cuba 4
+  size  43  diam  57  [. x . . .]  2016-2020; Nicaragua 34, Cuba 5, Honduras 2
+  size  43  diam  37  [. . . . x]  2016-2016; Nicaragua 36, Mexico 4, Honduras 2
+  size  43  diam  38  [. . . x .]  2016-2016; Nicaragua 37, Honduras 4, Puerto Rico 1
+  size  42  diam  41  [. . . x .]  2016-2016; Nicaragua 36, Honduras 3, USA 1
+  size  42  diam  41  [. . x . .]  2016-2016; Nicaragua 38, Honduras 2, USA 1
+  size  42  diam  38  [. . . x .]  2016-2016; Nicaragua 36, Honduras 4, Puerto Rico 1
+  size  41  diam  41  [. . x . .]  2016-2016; Nicaragua 38, Honduras 2, USA 1
+  size  41  diam  36  [x . . . .]  2016-2016; Nicaragua 35, Honduras 4, Puerto Rico 1
+  size  41  diam  60  [. x . . .]  2016-2016; Singapore 41
+  size  40  diam  32  [. x x . .]  2016-2016; Nicaragua 34, Honduras 4, Puerto Rico 1
+  size  40  diam  60  [. x . . .]  2016-2016; Singapore 40
+  size  39  diam 188  [x x x x x]  2016-2024; Thailand 32, Bangladesh 5, Cambodia 2
+  size  39  diam  64  [x . . . .]  2015-2017; Puerto Rico 14, Brazil 6, Cuba 4
+  size  39  diam  41  [. . . x .]  2016-2016; Nicaragua 33, Honduras 3, USA 1
+  size  39  diam  37  [. . . . x]  2016-2016; Nicaragua 32, Mexico 4, Honduras 2
+  size  39  diam  29  [. x x . x]  2016-2016; Nicaragua 33, Honduras 4, Puerto Rico 1
+  size  39  diam  76  [. . . . x]  2016-2016; Singapore 39
+  size  39  diam  31  [. . x . .]  2016-2016; Singapore 39
+  size  38  diam 188  [x x x x x]  2016-2024; Thailand 31, Bangladesh 5, Cambodia 2
+  size  38  diam  64  [x . . . .]  2015-2017; Puerto Rico 14, Brazil 5, Cuba 4
+  size  38  diam  64  [. x x x x]  2015-2017; Puerto Rico 14, Brazil 5, Cuba 4
+  size  38  diam  41  [. . . x .]  2016-2016; Nicaragua 33, Honduras 3, USA 1
+  size  38  diam  41  [. . x . .]  2016-2016; Nicaragua 35, Honduras 2, USA 1
+  size  37  diam  64  [. x x x x]  2015-2017; Puerto Rico 14, Brazil 4, Cuba 4
+  size  37  diam  41  [x x . . .]  2016-2016; Nicaragua 34, Honduras 2, USA 1
+  size  37  diam  41  [. . . x .]  2016-2016; Nicaragua 33, Honduras 2, USA 1
+  size  37  diam  76  [. . . . x]  2016-2016; Singapore 37
+  size  37  diam  31  [. . x . .]  2016-2016; Singapore 37
+  size  36  diam  37  [. . x . .]  2016-2016; Nicaragua 33, Honduras 2, USA 1
+  size  36  diam  41  [. . . x .]  2016-2016; Nicaragua 32, Honduras 2, USA 1
+  size  35  diam  64  [x . . . .]  2015-2017; Puerto Rico 14, Cuba 4, Cape Verde 3
+  size  35  diam  49  [x x x x x]  2014-2016; Colombia 30, Haiti 3, Venezuela 2
+  size  35  diam  37  [x x x x x]  2016-2016; Nicaragua 32, Honduras 2, USA 1
+  size  35  diam  31  [. . . x .]  2016-2016; Singapore 35
+  size  35  diam  76  [. . . . x]  2016-2016; Singapore 35
+  size  34  diam  64  [. x x x x]  2015-2017; Puerto Rico 14, Cuba 4, Cape Verde 3
+  size  34  diam  37  [x x x x .]  2016-2016; Nicaragua 31, Honduras 2, USA 1
+  size  34  diam  31  [. . . x .]  2016-2016; Singapore 34
+  size  33  diam  37  [. . x . .]  2016-2016; Nicaragua 30, Honduras 2, USA 1
+  size  32  diam  75  [. x . . .]  2015-2021; Mexico 27, Honduras 3, Nicaragua 1
+  size  32  diam  29  [. x x x x]  2016-2016; Nicaragua 26, Honduras 4, Puerto Rico 1
+  size  31  diam  37  [. . . x .]  2016-2016; USA 25, Dominican Republic 3, Japan 2
+  size  31  diam  41  [x x . x .]  2014-2016; Colombia 29, Haiti 2
+  size  31  diam  29  [x . . . .]  2016-2016; Nicaragua 25, Honduras 4, Puerto Rico 1
+  size  31  diam  29  [. x x x x]  2016-2016; Nicaragua 25, Honduras 4, Puerto Rico 1
+  size  31  diam  31  [. . x . .]  2016-2016; Singapore 31
+  size  30  diam  13  [x x x x x]  2014-2016; Colombia 29, Haiti 1
+  size  30  diam  29  [x . . . .]  2016-2016; Nicaragua 24, Honduras 4, Puerto Rico 1
+  size  29  diam  75  [x . . . .]  2015-2021; Mexico 27, Nicaragua 1, USA 1
+  size  29  diam  32  [. . x . .]  2016-2016; USA 25, Dominican Republic 3, Japan 1
+  size  29  diam  13  [x . . . .]  2014-2016; Colombia 28, Haiti 1
+  size  29  diam  13  [. x . . .]  2014-2016; Colombia 28, Haiti 1
+  size  29  diam  13  [. . x . x]  2014-2016; Colombia 28, Haiti 1
+  size  29  diam  29  [. x x x x]  2016-2016; Nicaragua 25, Honduras 2, Puerto Rico 1
+  size  29  diam  31  [. . . x .]  2016-2016; Singapore 29
+  size  29  diam  96  [. . x . .]  2016-2016; Singapore 29
+  size  29  diam  61  [. . . x .]  2016-2016; Singapore 29
+  size  28  diam  75  [x x x x x]  2015-2021; Mexico 27, USA 1
+  size  28  diam  13  [. . x . x]  2015-2016; Colombia 28
+  size  28  diam  13  [. x . . .]  2014-2016; Colombia 27, Haiti 1
+  size  28  diam  29  [x . . . .]  2016-2016; Nicaragua 24, Honduras 2, Puerto Rico 1
+  size  28  diam  29  [. x x x x]  2016-2016; Nicaragua 25, Honduras 1, Puerto Rico 1
+  size  28  diam  70  [x . . . .]  2016-2016; Singapore 28
+  size  27  diam  13  [. . . x .]  2014-2016; Colombia 26, Haiti 1
+  size  27  diam  13  [x . . . .]  2014-2016; Colombia 26, Haiti 1
+  size  27  diam  13  [. . x . .]  2015-2016; Colombia 27
+  size  27  diam  13  [. x . . .]  2015-2016; Colombia 27
+  size  27  diam  13  [. . . . x]  2015-2016; Colombia 27
+  size  27  diam  29  [x . . . .]  2016-2016; Nicaragua 24, Honduras 1, Puerto Rico 1
+  size  27  diam  70  [x . . . .]  2016-2016; Singapore 27
+  size  26  diam  35  [x x x x x]  2015-2017; Mexico 25, USA 1
+  size  26  diam  94  [. x . . .]  2014-2021; Brazil 17, Haiti 4, Italy 2
+  size  26  diam  32  [x x x x x]  2016-2016; USA 25, Dominican Republic 1
+  size  26  diam  13  [x . . . .]  2014-2016; Colombia 25, Haiti 1
+  size  26  diam  13  [. . . x .]  2014-2016; Colombia 25, Haiti 1
+  size  26  diam  13  [. . . . x]  2015-2016; Colombia 26
+  size  26  diam  13  [. x . . .]  2015-2016; Colombia 26
+  size  26  diam  23  [. x x x x]  2016-2016; Nicaragua 25, Honduras 1
+  size  26  diam  31  [x . . . .]  2016-2016; Singapore 26
+  size  26  diam  60  [. . x . .]  2016-2016; Singapore 26
+  size  25  diam  97  [x . . . .]  2014-2021; Brazil 12, Haiti 4, Trinidad and Tobago 3
+  size  25  diam  32  [. . x . .]  2016-2016; USA 25
+  size  25  diam  13  [x . . . .]  2014-2016; Colombia 24, Haiti 1
+  size  25  diam  13  [. . . . x]  2015-2016; Colombia 25
+  size  25  diam  23  [x . . . .]  2016-2016; Nicaragua 24, Honduras 1
+  size  25  diam  23  [. x x x x]  2016-2016; Nicaragua 25
+  size  25  diam  60  [. . x . .]  2016-2016; Singapore 25
+  size  24  diam  31  [. . . x x]  2015-2017; Mexico 23, USA 1
+  size  24  diam  13  [x . . . .]  2014-2016; Colombia 23, Haiti 1
+  size  24  diam  13  [. . x . .]  2015-2016; Colombia 24
+  size  24  diam  13  [. . . x .]  2014-2016; Colombia 23, Haiti 1
+  size  24  diam  13  [. . . . x]  2015-2016; Colombia 24
+  size  24  diam  13  [. x . . .]  2015-2016; Colombia 24
+  size  24  diam  20  [. x . . .]  2016-2016; Nicaragua 24
+  size  24  diam  23  [x . . . .]  2016-2016; Nicaragua 24
+  size  24  diam  31  [. . . . x]  2016-2016; Singapore 24
+  size  24  diam  60  [. . . . x]  2016-2016; Singapore 24
+  size  24  diam  60  [. . x . .]  2016-2016; Singapore 24
+  size  23  diam  64  [x x x x x]  2015-2017; Puerto Rico 14, Colombia 2, Suriname 2
+  size  23  diam  13  [. . x . .]  2015-2016; Colombia 23
+  size  23  diam  13  [. . . x .]  2014-2016; Colombia 22, Haiti 1
+  size  23  diam  13  [. . . . x]  2015-2016; Colombia 23
+  size  23  diam  12  [. x . . .]  2015-2016; Colombia 23
+  size  23  diam  20  [. x x x x]  2016-2016; Nicaragua 23
+  size  23  diam  31  [. . x . .]  2016-2016; Singapore 23
+  size  23  diam  60  [. . . . x]  2016-2016; Singapore 23
+  size  23  diam  19  [x . . . .]  2016-2016; Singapore 23
+  size  23  diam  10  [. x . . .]  2016-2016; Singapore 23
+  size  23  diam  60  [. . x . .]  2016-2016; Singapore 23
+  size  22  diam  55  [x x x x x]  2015-2017; Puerto Rico 14, Colombia 2, Suriname 2
+  size  22  diam  13  [. . x . .]  2015-2016; Colombia 22
+  size  22  diam  13  [. . . . x]  2015-2016; Colombia 22
+  size  22  diam  32  [. x . . .]  2016-2016; Nicaragua 19, Honduras 2, USA 1
+  size  22  diam  33  [x . . x .]  2016-2016; Nicaragua 20, USA 1, Honduras 1
+  size  22  diam  20  [x x x x x]  2016-2016; Nicaragua 22
+  size  22  diam  31  [. . x . .]  2016-2016; Singapore 22
+  size  22  diam  60  [. . . . x]  2016-2016; Singapore 22
+  size  22  diam  19  [x . . . .]  2016-2016; Singapore 22
+  size  22  diam  60  [. . x . .]  2016-2016; Singapore 22
+  size  21  diam  47  [. x . . .]  2016-2018; Dominican Republic 8, Guadeloupe 5, French Guiana 2
+  size  21  diam  13  [x . . . .]  2014-2016; Colombia 20, Haiti 1
+  size  21  diam  13  [. . x . .]  2015-2016; Colombia 21
+  size  21  diam  13  [. . . x .]  2014-2016; Colombia 20, Haiti 1
+  size  21  diam  13  [. . . . x]  2015-2016; Colombia 21
+  size  21  diam  12  [. x . . .]  2015-2016; Colombia 21
+  size  21  diam  55  [x x x x x]  2015-2017; Puerto Rico 14, Colombia 2, Suriname 2
+  size  21  diam  32  [. . . x .]  2016-2016; Nicaragua 19, USA 1, Honduras 1
+  size  21  diam  31  [. . . . x]  2016-2016; Singapore 21
+  size  21  diam  31  [. x . . .]  2016-2016; Singapore 21
+  size  21  diam  19  [x . . . .]  2016-2016; Singapore 21
+  size  21  diam  60  [. . . . x]  2016-2016; Singapore 21
+  size  21  diam  60  [. . x . .]  2016-2016; Singapore 21
+  size  20  diam 138  [x x x x x]  2017-2023; Thailand 20
+  size  20  diam  47  [x x x x x]  2015-2016; Colombia 12, Brazil 5, Ecuador 3
+  size  20  diam  94  [. . . x .]  2014-2021; Brazil 13, Haiti 4, USA_Haiti 1
+  size  20  diam  35  [x x . . .]  2015-2017; Mexico 19, USA 1
+  size  20  diam  13  [x . . . .]  2014-2016; Colombia 19, Haiti 1
+  size  20  diam  12  [. . x . .]  2015-2016; Colombia 20
+  size  20  diam  13  [. . . x .]  2014-2016; Colombia 19, Haiti 1
+  size  20  diam  13  [. . . . x]  2015-2016; Colombia 20
+  size  20  diam  12  [. x . . .]  2015-2016; Colombia 20
+  size  20  diam  31  [. x x x x]  2016-2016; Singapore 20
+  size  20  diam  19  [x . . . .]  2016-2016; Singapore 20
+  size  19  diam 138  [x x x x x]  2017-2023; Thailand 19
+  size  19  diam  58  [. . x . .]  2013-2016; China_American Samoa 7, French Polynesia 5, China 5
+  size  19  diam  47  [x . x . x]  2016-2018; Dominican Republic 6, Guadeloupe 5, French Guiana 2
+  size  19  diam  94  [. x . . x]  2014-2021; Brazil 12, Haiti 4, USA_Haiti 1
+  size  19  diam  13  [x . . . .]  2014-2016; Colombia 18, Haiti 1
+  size  19  diam  12  [. x . . .]  2015-2016; Colombia 19
+  size  19  diam  31  [. . x . .]  2016-2016; Singapore 19
+  size  19  diam  31  [x . . . .]  2016-2016; Singapore 19
+  size  19  diam  19  [x . . . .]  2016-2016; Singapore 19
+  size  19  diam  19  [. . x . .]  2016-2016; Singapore 19
+  size  18  diam 135  [x x x x x]  2016-2024; Thailand 11, Bangladesh 5, Cambodia 2
+  size  18  diam 138  [x x x x x]  2017-2023; Thailand 18
+  size  18  diam  48  [x . . . x]  2015-2016; Brazil 18
+  size  18  diam  13  [x . . . .]  2014-2016; Colombia 17, Haiti 1
+  size  18  diam  10  [. . x . .]  2015-2016; Colombia 18
+  size  18  diam  13  [. . . x .]  2014-2016; Colombia 17, Haiti 1
+  size  18  diam  12  [. x . . .]  2015-2016; Colombia 18
+  size  18  diam  30  [. x . . x]  2016-2016; Nicaragua 17, Honduras 1
+  size  18  diam  36  [x x x x x]  2016-2016; Nicaragua 18
+  size  18  diam  31  [x . x . .]  2016-2016; Nicaragua 18
+  size  18  diam  19  [x . . . .]  2016-2016; Singapore 18
+  size  18  diam  61  [. . . x .]  2016-2016; Singapore 18
+  size  18  diam  19  [. . x . .]  2016-2016; Singapore 18
+  size  17  diam  58  [. . x . .]  2013-2016; China_American Samoa 7, China 5, French Polynesia 3
+  size  17  diam  55  [. . x . .]  2015-2017; Brazil 14, Italy 2, Singapore 1
+  size  17  diam 135  [x x x x x]  2016-2024; Thailand 10, Bangladesh 5, Cambodia 2
+  size  17  diam   9  [. . x . .]  2015-2016; Colombia 17
+  size  17  diam  13  [. . . x .]  2014-2016; Colombia 16, Haiti 1
+  size  17  diam  13  [. . . . x]  2015-2016; Colombia 17
+  size  17  diam  13  [x . . . .]  2014-2016; Colombia 16, Haiti 1
+  size  17  diam  47  [x x x x x]  2015-2016; Puerto Rico 14, Colombia 2, USA_Puerto Rico 1
+  size  17  diam  45  [. x . x .]  2016-2018; Dominican Republic 6, Guadeloupe 4, French Guiana 2
+  size  17  diam  33  [. . . . x]  2016-2016; Nicaragua 15, USA 1, Honduras 1
+  size  17  diam  36  [x x x x x]  2016-2016; Nicaragua 17
+  size  17  diam  31  [. . x . .]  2016-2016; Nicaragua 17
+  size  17  diam  31  [. . x . .]  2016-2016; Singapore 17
+  size  17  diam  19  [. . x . .]  2016-2016; Singapore 17
+  size  17  diam  60  [. x . . .]  2016-2016; Singapore 17
+  size  16  diam  27  [. . x . .]  2015-2017; Mexico 15, USA 1
+  size  16  diam  31  [. . . . x]  2015-2017; Mexico 15, USA 1
+  size  16  diam  20  [x x x x x]  2016-2016; Brazil 16
+  size  16  diam  13  [. . . x .]  2014-2016; Colombia 15, Haiti 1
+  size  16  diam  13  [. . . . x]  2015-2016; Colombia 16
+  size  16  diam  13  [x . . . .]  2014-2016; Colombia 15, Haiti 1
+  size  16  diam  33  [. . . . x]  2016-2016; Nicaragua 14, USA 1, Honduras 1
+  size  16  diam  36  [. . . . x]  2016-2016; Nicaragua 16
+  size  16  diam  31  [. . x . .]  2016-2016; Nicaragua 16
+  size  16  diam   9  [. x . . .]  2016-2016; Singapore 16
+  size  16  diam  61  [. . . x .]  2016-2016; Singapore 16
+  size  16  diam  19  [. . x . .]  2016-2016; Singapore 16
+  size  15  diam  21  [x x x x x]  2016-2016; Colombia 12, Ecuador 3
+  size  15  diam  33  [x x x x x]  2015-2016; Colombia 9, Peru 2, Mexico 2
+  size  15  diam  47  [x . . . .]  2016-2018; Dominican Republic 5, Guadeloupe 5, French Guiana 2
+  size  15  diam 131  [x x x x x]  2016-2024; Thailand 8, Bangladesh 5, Cambodia 2
+  size  15  diam  13  [x x x x x]  2016-2016; USA 15
+  size  15  diam  13  [. . . x .]  2014-2016; Colombia 14, Haiti 1
+  size  15  diam  13  [x . . . .]  2014-2016; Colombia 14, Haiti 1
+  size  15  diam  12  [. . . . x]  2015-2016; Colombia 15
+  size  15  diam  10  [. x . . .]  2015-2016; Colombia 15
+  size  15  diam  47  [. . . x .]  2015-2016; Puerto Rico 12, Colombia 2, USA_Puerto Rico 1
+  size  15  diam  31  [. . x . .]  2016-2016; Nicaragua 12, Honduras 2, USA 1
+  size  15  diam  33  [x x x x x]  2016-2016; Nicaragua 15
+  size  15  diam  31  [. . x . .]  2016-2016; Nicaragua 15
+  size  15  diam   9  [. x . . .]  2016-2016; Singapore 15
+  size  15  diam  60  [. . . x .]  2016-2016; Singapore 15
+  size  15  diam  60  [. x . . .]  2016-2016; Singapore 15
+  size  14  diam 148  [x x x x x]  2016-2023; Thailand 8, China 3, Vietnam 3
+  size  14  diam  27  [. . . x .]  2015-2017; Mexico 14
+  size  14  diam  58  [x . . . .]  2015-2017; Brazil 7, Trinidad and Tobago 3, Italy 2
+  size  14  diam   9  [. . x . .]  2015-2016; Colombia 14
+  size  14  diam  13  [. . . x .]  2014-2016; Colombia 13, Haiti 1
+  size  14  diam  13  [x . . . .]  2014-2016; Colombia 13, Haiti 1
+  size  14  diam  12  [. . . . x]  2015-2016; Colombia 14
+  size  14  diam  10  [. x . . .]  2015-2016; Colombia 14
+  size  14  diam  58  [x x x x x]  2016-2016; China_American Samoa 7, China 5, Japan_Fiji 1
+  size  14  diam  33  [x x x x x]  2016-2016; Nicaragua 14
+  size  14  diam  31  [. . x . .]  2016-2016; Nicaragua 14
+  size  14  diam   9  [. x . . .]  2016-2016; Singapore 14
+  size  14  diam  60  [. . . x .]  2016-2016; Singapore 14
+  size  14  diam  60  [. x . . .]  2016-2016; Singapore 14
+  size  13  diam  21  [x x x x x]  2016-2016; Colombia 10, Ecuador 3
+  size  13  diam  28  [x x x x x]  2015-2016; Colombia 7, Peru 2, Mexico 2
+  size  13  diam 138  [x x x x x]  2017-2023; Thailand 13
+  size  13  diam   9  [. . x . .]  2015-2016; Colombia 13
+  size  13  diam  13  [x . . . .]  2014-2016; Colombia 12, Haiti 1
+  size  13  diam  12  [. . . . x]  2015-2016; Colombia 13
+  size  13  diam  10  [. x . . .]  2015-2016; Colombia 13
+  size  13  diam  38  [x . . . x]  2015-2016; Puerto Rico 10, Colombia 2, USA_Puerto Rico 1
+  size  13  diam  45  [x x x x x]  2016-2018; Dominican Republic 5, Guadeloupe 4, French Guiana 2
+  size  13  diam  31  [. . x x .]  2016-2016; Nicaragua 13
+  size  13  diam  16  [x . . . .]  2016-2016; Singapore 13
+  size  13  diam   9  [. . . x .]  2016-2016; Singapore 13
+  size  13  diam   9  [. x . . .]  2016-2016; Singapore 13
+  size  12  diam  21  [. x x . .]  2016-2016; Colombia 9, Ecuador 3
+  size  12  diam  21  [x . . . x]  2016-2016; Colombia 9, Ecuador 3
+  size  12  diam  90  [. x . x x]  2014-2021; Brazil 6, Haiti 4, USA_Haiti 1
+  size  12  diam  39  [x . . . .]  2015-2016; Cape Verde 3, Cuba 3, China_Venezuela 2
+  size  12  diam  20  [x x x x x]  2016-2016; Brazil 12
+  size  12  diam   9  [. . x . .]  2015-2016; Colombia 12
+  size  12  diam  13  [x . . . .]  2014-2015; Colombia 11, Haiti 1
+  size  12  diam  45  [x x x x x]  2016-2018; Dominican Republic 5, Guadeloupe 4, French Guiana 2
+  size  12  diam  30  [x x x x x]  2016-2016; Nicaragua 11, Honduras 1
+  size  12  diam  17  [x x x x x]  2014-2016; Haiti 10, Guadeloupe 2
+  size  12  diam  13  [x x x x x]  2016-2016; Nicaragua 12
+  size  12  diam  33  [x . . . .]  2016-2016; Nicaragua 12
+  size  12  diam  31  [x x x x x]  2016-2016; Nicaragua 12
+  size  12  diam  31  [. . . x .]  2016-2016; Singapore 12
+  size  12  diam  16  [x . . . .]  2016-2016; Singapore 12
+  size  12  diam   9  [. . . x .]  2016-2016; Singapore 12
+  size  12  diam   9  [. x . . .]  2016-2016; Singapore 12
+  size  12  diam  16  [. x . . .]  2016-2016; Singapore 12
+  size  12  diam  55  [. . . . x]  2016-2016; Singapore 12
+  size  12  diam  12  [x x x x x]  2016-2016; China_American Samoa 7, China 5
+  size  11  diam  18  [. . . x .]  2016-2016; Colombia 8, Ecuador 3
+  size  11  diam  21  [x . . . .]  2016-2016; Colombia 8, Ecuador 3
+  size  11  diam  21  [. . . . x]  2016-2016; Colombia 8, Ecuador 3
+  size  11  diam 107  [x x x x x]  2019-2023; Thailand 8, China 3
+  size  11  diam 108  [x x x x x]  2017-2023; Thailand 11
+  size  11  diam  24  [x x . x x]  2016-2016; USA 10, Dominican Republic 1
+  size  11  diam  49  [. . x . .]  2015-2016; Brazil 10, Singapore 1
+  size  11  diam  90  [x . . . .]  2014-2021; Brazil 5, Haiti 4, USA_Haiti 1
+  size  11  diam  20  [x x x x x]  2016-2016; Brazil 11
+  size  11  diam   9  [. . x . .]  2015-2016; Colombia 11
+  size  11  diam  13  [. . . x .]  2014-2016; Colombia 10, Haiti 1
+  size  11  diam  12  [. . . . x]  2015-2016; Colombia 11
+  size  11  diam   8  [. x . . .]  2015-2016; Colombia 11
+  size  11  diam  31  [x x x x x]  2015-2016; Puerto Rico 8, Colombia 2, USA_Puerto Rico 1
+  size  11  diam  37  [. x x x x]  2015-2016; Cape Verde 3, Cuba 3, China_Venezuela 2
+  size  11  diam 160  [x x x x x]  2013-2018; Thailand 11
+  size  11  diam  31  [x . . . .]  2016-2016; Dominican Republic 5, Guadeloupe 4, French Guiana 2
+  size  11  diam  45  [. . x x .]  2016-2018; Dominican Republic 4, Guadeloupe 4, French Guiana 2
+  size  11  diam  17  [. x x x .]  2014-2016; Haiti 9, Guadeloupe 2
+  size  11  diam  13  [x x x x x]  2016-2016; Nicaragua 11
+  size  11  diam  31  [. . x . .]  2016-2016; Nicaragua 11
+  size  11  diam  28  [x x . x x]  2016-2016; Nicaragua 11
+  size  11  diam  31  [. . x . .]  2016-2016; Singapore 11
+  size  11  diam  31  [. . . . x]  2016-2016; Singapore 11
+  size  11  diam  31  [x . . . .]  2016-2016; Singapore 11
+  size  11  diam  58  [. . . . x]  2016-2016; Singapore 11
+  size  11  diam   9  [. . . x .]  2016-2016; Singapore 11
+  size  11  diam  16  [. x . . .]  2016-2016; Singapore 11
+  size  11  diam  55  [. . . . x]  2016-2016; Singapore 11
+  size  11  diam  58  [. x . . .]  2016-2016; Singapore 11
+  size  11  diam   5  [. . . x .]  2016-2016; Singapore 11
+  size  11  diam  12  [x x x x x]  2016-2016; China_American Samoa 6, China 5
+  size  10  diam  18  [. . . x .]  2016-2016; Colombia 7, Ecuador 3
+  size  10  diam  17  [. . x . .]  2016-2016; Colombia 7, Ecuador 3
+  size  10  diam  21  [x . . . .]  2016-2016; Colombia 7, Ecuador 3
+  size  10  diam 107  [x x x x x]  2019-2023; Thailand 8, China 2
+  size  10  diam  13  [x x x x x]  2016-2016; USA 10
+  size  10  diam  12  [x x x x x]  2016-2016; USA 10
+  size  10  diam  24  [x x x x x]  2015-2016; Mexico 9, USA 1
+  size  10  diam  33  [x x x . .]  2016-2017; Mexico 10
+  size  10  diam   4  [x . . . x]  2016-2016; Brazil 10
+  size  10  diam  20  [. x x x .]  2016-2016; Brazil 10
+  size  10  diam   9  [. . . x .]  2014-2016; Colombia 9, Haiti 1
+  size  10  diam  10  [. . . . x]  2015-2016; Colombia 10
+  size  10  diam   8  [. x . . .]  2015-2016; Colombia 10
+  size  10  diam  31  [x x x x x]  2015-2016; Puerto Rico 7, Colombia 2, USA_Puerto Rico 1
+  size  10  diam  45  [. x . . .]  2016-2018; Dominican Republic 5, French Guiana 2, Guadeloupe 2
+  size  10  diam  45  [. . . . x]  2016-2018; Dominican Republic 5, Guadeloupe 4, Cuba 1
+  size  10  diam  17  [. x . . .]  2014-2016; Haiti 8, Guadeloupe 2
+  size  10  diam  17  [. . x . .]  2014-2016; Haiti 8, Guadeloupe 2
+  size  10  diam  12  [x x x x x]  2016-2016; Nicaragua 10
+  size  10  diam  33  [. x x x x]  2016-2016; Nicaragua 10
+  size  10  diam  31  [. . x . .]  2016-2016; Nicaragua 10
+  size  10  diam  28  [. x . x x]  2016-2016; Nicaragua 10
+  size  10  diam  12  [x x x x x]  2016-2016; Nicaragua 10
+  size  10  diam  26  [. . . x .]  2016-2016; Nicaragua 10
+  size  10  diam  23  [x . . . .]  2016-2016; Nicaragua 10
+  size  10  diam  18  [. x . x .]  2016-2016; Singapore 10
+  size  10  diam  31  [. . x . .]  2016-2016; Singapore 10
+  size  10  diam   7  [. . x . .]  2016-2016; Singapore 10
+  size  10  diam  16  [x . . . .]  2016-2016; Singapore 10
+  size  10  diam   9  [. . . x .]  2016-2016; Singapore 10
+  size  10  diam  16  [. x . . .]  2016-2016; Singapore 10
+  size  10  diam  29  [. x . . .]  2016-2016; Singapore 10
+  size  10  diam   5  [. . . x .]  2016-2016; Singapore 10
+  size  10  diam  29  [x . . . .]  2016-2016; Singapore 10
+  size  10  diam   8  [x x x x x]  2016-2016; China_American Samoa 5, China 5
+  (columns: fast_orig, search1, search2, search3, search4)

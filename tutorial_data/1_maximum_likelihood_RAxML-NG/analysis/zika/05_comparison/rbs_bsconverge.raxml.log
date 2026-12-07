@@ -1,0 +1,46 @@
+
+RAxML-NG v. 2.0.4 released on 28.10.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Core(TM) Ultra 9 285H, 16 cores, 30 GB RAM (allocated: 8 physical cores)
+
+RAxML-NG was called at 05-Dec-2026 19:45:05 as follows:
+
+raxml-ng/bin/raxml-ng --bsconverge --bs-trees analysis/zika/03_bootstrap_rbs/rbs_downsampled.raxml.bootstraps --prefix analysis/zika/05_comparison/rbs_bsconverge --seed 0 --threads 4 --redo
+
+Analysis options:
+  run mode: A posteriori bootstrap convergence test
+  start tree(s): 
+  random seed: 0
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+WARNING: Running in REDO mode: existing checkpoints are ignored, and all result files will be overwritten!
+
+Reading bootstrap trees from file: analysis/zika/03_bootstrap_rbs/rbs_downsampled.raxml.bootstraps
+Loaded 400 trees with 150 taxa.
+
+Performing bootstrap convergence assessment using autoMRE stop_criterion
+
+ # trees        avg WRF       avg WRF in %       # perms: wrf <= 3.00 %     converged?  
+      50        369.386              5.026                            0        NO
+     100        664.443              4.520                           19        NO
+     150        722.829              3.278                          352        NO
+     200        891.260              3.031                          450        NO
+     250        890.155              2.422                          895        NO
+     300       1025.736              2.326                          947        NO
+     350       1101.102              2.140                          987        NO
+     400       1162.246              1.977                          998        YES
+Bootstopping test converged after 400 trees
+
+
+Execution log saved to: /home/togkousa/pasteur/workshop/tutorial/analysis/zika/05_comparison/rbs_bsconverge.raxml.log
+
+Analysis started: 05-Dec-2026 19:45:05 / finished: 05-Dec-2026 19:45:12
+
+Elapsed time: 6.768 seconds
+

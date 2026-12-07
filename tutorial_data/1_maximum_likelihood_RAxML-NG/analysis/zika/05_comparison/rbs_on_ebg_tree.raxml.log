@@ -1,0 +1,37 @@
+
+RAxML-NG v. 2.0.4 released on 28.10.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Core(TM) Ultra 9 285H, 16 cores, 30 GB RAM (allocated: 8 physical cores)
+
+RAxML-NG was called at 05-Dec-2026 19:46:19 as follows:
+
+raxml-ng/bin/raxml-ng --support --tree analysis/zika/02_ml_search/inference_default_downsampled.raxml.bestTree --bs-trees analysis/zika/03_bootstrap_rbs/rbs_downsampled.raxml.bootstraps --prefix analysis/zika/05_comparison/rbs_on_ebg_tree --threads 4 --redo
+
+Analysis options:
+  run mode: Compute bipartition support (Felsenstein Bootstrap)
+  start tree(s): user
+  random seed: 1796496379
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+WARNING: Running in REDO mode: existing checkpoints are ignored, and all result files will be overwritten!
+
+Reading reference tree from file: analysis/zika/02_ml_search/inference_default_downsampled.raxml.bestTree
+Reference tree size: 150
+
+Reading bootstrap trees from file: analysis/zika/03_bootstrap_rbs/rbs_downsampled.raxml.bootstraps
+Loaded 400 trees with 150 taxa.
+
+Best ML tree with Felsenstein bootstrap (FBP) support values saved to: /home/togkousa/pasteur/workshop/tutorial/analysis/zika/05_comparison/rbs_on_ebg_tree.raxml.support
+
+Execution log saved to: /home/togkousa/pasteur/workshop/tutorial/analysis/zika/05_comparison/rbs_on_ebg_tree.raxml.log
+
+Analysis started: 05-Dec-2026 19:46:19 / finished: 05-Dec-2026 19:46:19
+
+Elapsed time: 0.043 seconds
+

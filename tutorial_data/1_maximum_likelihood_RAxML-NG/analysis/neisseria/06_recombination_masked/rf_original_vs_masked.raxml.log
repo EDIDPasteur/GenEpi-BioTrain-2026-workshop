@@ -1,0 +1,36 @@
+
+RAxML-NG v. 2.0.4 released on 28.10.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Core(TM) Ultra 9 285H, 16 cores, 30 GB RAM (allocated: 8 physical cores)
+
+RAxML-NG was called at 04-Dec-2026 16:40:04 as follows:
+
+raxml-ng --rfdist --tree original_vs_masked.collapsed.nw --prefix rf_original_vs_masked
+
+Analysis options:
+  run mode: RF distance computation
+  start tree(s): user
+  random seed: 1796398804
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (auto)
+
+Reading input trees from file: original_vs_masked.collapsed.nw
+Loaded 2 trees with 53 taxa.
+
+Average absolute RF distance in this tree set: 89.000000
+Average relative RF distance in this tree set: 0.890000
+Number of unique topologies in this tree set: 2
+
+Pairwise RF distances saved to: /tmp/claude-1000/s/956820811962/scratchpad/verify/analysis/neisseria/06_recombination_masked/rf_original_vs_masked.raxml.rfDistances
+
+Execution log saved to: /tmp/claude-1000/s/956820811962/scratchpad/verify/analysis/neisseria/06_recombination_masked/rf_original_vs_masked.raxml.log
+
+Analysis started: 04-Dec-2026 16:40:04 / finished: 04-Dec-2026 16:40:04
+
+Elapsed time: 0.001 seconds
+

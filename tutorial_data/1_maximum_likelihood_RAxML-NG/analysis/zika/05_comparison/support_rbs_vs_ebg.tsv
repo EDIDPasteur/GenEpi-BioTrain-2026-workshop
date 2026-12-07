@@ -1,0 +1,14 @@
+branches_compared	147
+pearson_r	0.898
+mean_abs_diff	7.57
+mean_RBS	75.0
+mean_EBG	71.7
+median_RBS	89.0
+median_EBG	79.0
+n_RBS>=50	121
+n_EBG>=50	115
+n_RBS>=70	94
+n_EBG>=70	86
+n_RBS>=95	68
+n_EBG>=95	60
+spearman_brlen_vs_RBS	0.823

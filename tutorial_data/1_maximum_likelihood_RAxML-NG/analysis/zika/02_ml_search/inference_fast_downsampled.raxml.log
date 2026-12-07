@@ -1,0 +1,107 @@
+
+RAxML-NG v. 2.0.4 released on 28.10.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Core(TM) Ultra 9 285H, 16 cores, 30 GB RAM (allocated: 8 physical cores)
+
+RAxML-NG was called at 05-Dec-2026 18:36:10 as follows:
+
+./raxml-ng/bin/raxml-ng --fast --threads 4 --msa ZIKA/alignment_downsampled.fasta --model GTR+G+I --seed 0 --prefix zika_results/inference_fast_downsampled --extra seq-dup-regraft
+
+Analysis options:
+  run mode: ML tree search (simplified)
+  start tree(s): parsimony+SPR+BRLEN (1)
+  random seed: 0
+  tip-inner: OFF
+  pattern compression: ON
+  per-rate scalers: OFF
+  site repeats: ON
+  logLH epsilon: general: 10.000000, brlen-triplet: 1000.000000
+  stopping rule: KH - multiple testing correction
+  fast spr radius: AUTO
+  spr subtree cutoff: 1.000000
+  fast CLV updates: ON
+  branch lengths: proportional (ML estimate, algorithm: NR-FAST)
+  FreeRate optimization method: weights: Expectation-Maximization, rates: Brent
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+[00:00:00] Reading alignment from file: ZIKA/alignment_downsampled.fasta
+[00:00:00] Loaded alignment with 150 taxa and 10820 sites
+
+WARNING: Fully undetermined columns found: 5
+
+WARNING: Sequences SG_032 and SG_040 are exactly identical!
+WARNING: Sequences Haiti/0029/2014 and Haiti/0033/2014 are exactly identical!
+WARNING: Sequences COL/FLR_00019/2015 and COL/FLR_00020/2015 are exactly identical!
+WARNING: Sequences BRA/2016/ZKV17Auri_2016_04_26 and BRA/2016/ZKV17Bsem_2016_05_03 are exactly identical!
+WARNING: Sequences Homo_Sapiens/NIC/5604_CZB227/2016 and Homo_Sapiens/NIC/9261_CZB214/2016 are exactly identical!
+WARNING: Duplicate sequences found: 5
+
+NOTE: Duplicate sequences were removed, but will be regrafted into the final tree.
+
+NOTE: Reduced alignment (with duplicates and gap-only sites/taxa removed) 
+NOTE: was saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/inference_fast_downsampled.raxml.reduced.phy
+
+Alignment comprises 1 partitions and 2195 patterns
+
+Partition 0: noname
+Model: GTR+FO+I+G4m
+Alignment sites / patterns: 10815 / 2195
+Gaps: 1.03 %
+Invariant sites: 74.75 %
+
+
+NOTE: Binary MSA file created: zika_results/inference_fast_downsampled.raxml.rba
+
+[00:00:00] Generating 1 parsimony starting tree(s) with 145 taxa
+Parallelization scheme: 1 worker(s) x 4 thread(s)
+
+Parallel reduction/worker buffer size: 1 KB  / 0 KB
+
+[00:00:00] Data distribution: max. partitions/sites/weight per thread: 1 / 549 / 8784
+[00:00:00] Data distribution: max. searches per worker: 1
+
+Starting ML tree search with 1 distinct starting trees
+
+[00:00:00 -55522.462377] Heuristic: simplified, stopping rule: KH - multiple testing correction
+[00:00:00 -55522.462377] Initial branch length optimization
+[00:00:00 -52474.769256] Model parameter optimization (eps = 10.000000)
+[00:00:00 -48655.464683] FAST spr round 1 (radius: 10)
+[00:00:01 -48655.460466] Model parameter optimization (eps = 3.000000)
+[00:00:01 -48655.384180] SLOW spr round 1 (radius: 10)
+[00:00:04 -48654.857559] Model parameter optimization (eps = 0.100000)
+
+[00:00:04] ML tree search #1, logLikelihood: -48654.803463
+
+
+Optimized model parameters:
+
+   Partition 0: noname
+   Rate heterogeneity: GAMMA (4 cats, mean),  alpha: 0.829291 (ML),  weights&rates: (0.250000,0.101775) (0.250000,0.418665) (0.250000,0.964752) (0.250000,2.514809) 
+   P-inv (ML): 0.382829
+   Base frequencies (ML): 0.270300 0.225773 0.295684 0.208243 
+   Substitution rates (ML): 1.188249 9.559647 1.578196 0.433854 30.494798 1.000000 
+
+
+Final LogLikelihood: -48654.803463
+
+AIC score: 97903.606925 / AICc score: 97920.437961 / BIC score: 100068.347659
+Free parameters (model + branch lengths): 297
+
+WARNING: Best ML tree contains 34 near-zero branches!
+
+Best ML tree with collapsed near-zero branches saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/inference_fast_downsampled.raxml.bestTreeCollapsed
+Best ML tree saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/inference_fast_downsampled.raxml.bestTree
+Optimized model saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/inference_fast_downsampled.raxml.bestModel
+
+Execution log saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/inference_fast_downsampled.raxml.log
+
+Analysis started: 05-Dec-2026 18:36:10 / finished: 05-Dec-2026 18:36:14
+
+Elapsed time: 4.111 seconds
+

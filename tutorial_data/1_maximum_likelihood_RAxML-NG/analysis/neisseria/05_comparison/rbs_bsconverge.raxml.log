@@ -1,0 +1,56 @@
+
+RAxML-NG v. 2.0.4 released on 28.10.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Core(TM) Ultra 9 285H, 16 cores, 30 GB RAM (allocated: 8 physical cores)
+
+RAxML-NG was called at 03-Dec-2026 17:13:05 as follows:
+
+../../../raxml-ng/bin/raxml-ng --bsconverge --bs-trees ../03_bootstrap_rbs/rbs.raxml.bootstraps --prefix rbs_bsconverge --seed 0 --threads 4
+
+Analysis options:
+  run mode: A posteriori bootstrap convergence test
+  start tree(s): 
+  random seed: 0
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+Reading bootstrap trees from file: ../03_bootstrap_rbs/rbs.raxml.bootstraps
+Loaded 1000 trees with 53 taxa.
+
+Performing bootstrap convergence assessment using autoMRE stop_criterion
+
+ # trees        avg WRF       avg WRF in %       # perms: wrf <= 3.00 %     converged?  
+      50        204.737              8.539                            0        NO
+     100        291.240              5.918                            0        NO
+     150        376.629              5.082                            2        NO
+     200        440.549              4.461                           17        NO
+     250        480.071              3.867                           62        NO
+     300        550.593              3.705                          112        NO
+     350        595.174              3.436                          221        NO
+     400        678.322              3.429                          217        NO
+     450        701.779              3.141                          392        NO
+     500        666.144              2.665                          728        NO
+     550        683.107              2.485                          805        NO
+     600        725.238              2.418                          838        NO
+     650        709.330              2.184                          912        NO
+     700        775.188              2.215                          922        NO
+     750        913.580              2.437                          867        NO
+     800        871.168              2.178                          929        NO
+     850        950.397              2.236                          940        NO
+     900        919.590              2.044                          955        NO
+     950        885.370              1.864                          977        NO
+    1000        934.424              1.869                          993        YES
+Bootstopping test converged after 1000 trees
+
+
+Execution log saved to: /home/togkousa/pasteur/workshop/tutorial/analysis/neisseria/05_comparison/rbs_bsconverge.raxml.log
+
+Analysis started: 03-Dec-2026 17:13:05 / finished: 03-Dec-2026 17:14:10
+
+Elapsed time: 64.881 seconds
+

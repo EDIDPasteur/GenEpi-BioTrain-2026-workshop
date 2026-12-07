@@ -1,0 +1,35 @@
+
+RAxML-NG v. 2.0.4 released on 28.10.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Core(TM) Ultra 9 285H, 16 cores, 30 GB RAM (allocated: 8 physical cores)
+
+RAxML-NG was called at 03-Dec-2026 16:57:16 as follows:
+
+/home/togkousa/pasteur/workshop/tutorial/raxml-ng/bin/raxml-ng --support --tree ../02_default_search/test.raxml.bestTree --bs-trees ../03_bootstrap_rbs/rbs.raxml.bootstraps --prefix default_tree_rbs
+
+Analysis options:
+  run mode: Compute bipartition support (Felsenstein Bootstrap)
+  start tree(s): user
+  random seed: 1796313436
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (auto)
+
+Reading reference tree from file: ../02_default_search/test.raxml.bestTree
+Reference tree size: 53
+
+Reading bootstrap trees from file: ../03_bootstrap_rbs/rbs.raxml.bootstraps
+Loaded 1000 trees with 53 taxa.
+
+Best ML tree with Felsenstein bootstrap (FBP) support values saved to: /home/togkousa/pasteur/workshop/tutorial/analysis/neisseria/05_comparison/default_tree_rbs.raxml.support
+
+Execution log saved to: /home/togkousa/pasteur/workshop/tutorial/analysis/neisseria/05_comparison/default_tree_rbs.raxml.log
+
+Analysis started: 03-Dec-2026 16:57:16 / finished: 03-Dec-2026 16:57:17
+
+Elapsed time: 0.036 seconds
+

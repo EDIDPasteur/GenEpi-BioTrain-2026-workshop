@@ -1,0 +1,66 @@
+Taxa compared: 150 (outgroup for clade definition: p6740)
+
+Number of clades (non-trivial splits) per tree, after restriction:
+  default_ds                   113
+  fast_ds                      113
+  fast_orig                    110
+
+Pairwise RF distance (absolute / relative to the max = 2*(n-3)):
+  default_ds                   vs fast_ds                         0  0.00
+  default_ds                   vs fast_orig                      23  0.08
+  fast_ds                      vs fast_orig                      23  0.08
+
+Clades per size class: number in each tree (% of them present in ALL trees)
+clade size |         default_ds |            fast_ds |          fast_orig | in all trees
+----------------------------------------------------------------------------------------
+         2 |        39 ( 87.2%) |        39 ( 87.2%) |        38 ( 89.5%) | 34
+       3-5 |        30 ( 86.7%) |        30 ( 86.7%) |        28 ( 92.9%) | 26
+      6-10 |        18 (100.0%) |        18 (100.0%) |        18 (100.0%) | 18
+     11-30 |        13 ( 76.9%) |        13 ( 76.9%) |        13 ( 76.9%) | 10
+       >30 |        13 ( 92.3%) |        13 ( 92.3%) |        13 ( 92.3%) | 12
+     total |       113 ( 88.5%) |       113 ( 88.5%) |       110 ( 90.9%) | 100
+
+Clades per diameter class (largest SNP distance inside the clade): number in each tree (% present in ALL trees)
+  diameter |         default_ds |            fast_ds |          fast_orig | in all trees
+----------------------------------------------------------------------------------------
+  0-5 SNPs |         3 (100.0%) |         3 (100.0%) |         4 ( 75.0%) | 3
+ 6-10 SNPs |         0 (  nan%) |         0 (  nan%) |         0 (  nan%) | 0
+11-20 SNPs |         0 (  nan%) |         0 (  nan%) |         0 (  nan%) | 0
+21-50 SNPs |        38 ( 86.8%) |        38 ( 86.8%) |        36 ( 91.7%) | 33
+51-100 SNPs |        35 ( 80.0%) |        35 ( 80.0%) |        33 ( 84.8%) | 28
+ >100 SNPs |        37 ( 97.3%) |        37 ( 97.3%) |        37 ( 97.3%) | 36
+
+Clades with >= 10 taxa (from any tree): presence in each tree
+  size 147  diam 310  [x x x]  2006-2024; Thailand 47, Brazil 25, Nicaragua 11
+  size 143  diam 310  [x x x]  2013-2024; Thailand 44, Brazil 25, Nicaragua 11
+  size 134  diam 310  [x x x]  2013-2024; Thailand 35, Brazil 25, Nicaragua 11
+  size 133  diam 310  [x x x]  2013-2024; Thailand 35, Brazil 25, Nicaragua 11
+  size 132  diam 310  [x x x]  2013-2024; Thailand 34, Brazil 25, Nicaragua 11
+  size 127  diam 239  [x x x]  2013-2024; Thailand 34, Brazil 25, Nicaragua 11
+  size 126  diam 239  [x x x]  2013-2024; Thailand 33, Brazil 25, Nicaragua 11
+  size  90  diam 177  [x x x]  2013-2023; Brazil 25, Nicaragua 11, Thailand 7
+  size  77  diam 129  [x x x]  2013-2021; Brazil 25, Nicaragua 11, Mexico 5
+  size  74  diam 129  [x x x]  2014-2021; Brazil 25, Nicaragua 11, Mexico 5
+  size  42  diam 101  [. . x]  2015-2021; Nicaragua 11, Brazil 10, Mexico 5
+  size  41  diam 101  [x x .]  2015-2021; Nicaragua 11, Brazil 9, Mexico 5
+  size  36  diam 188  [x x x]  2016-2024; Thailand 26, Singapore 5, Bangladesh 4
+  size  31  diam 188  [x x x]  2016-2024; Thailand 22, Bangladesh 4, Singapore 4
+  size  25  diam 188  [x x x]  2016-2024; Thailand 20, Bangladesh 4, Cambodia 1
+  size  24  diam 188  [x x x]  2016-2024; Thailand 19, Bangladesh 4, Cambodia 1
+  size  24  diam  89  [x x x]  2016-2021; Nicaragua 11, Mexico 5, Cuba 3
+  size  22  diam  89  [x x x]  2016-2021; Nicaragua 11, Mexico 5, Cuba 3
+  size  18  diam  69  [. . x]  2015-2017; Brazil 8, Puerto Rico 3, Cape Verde 1
+  size  17  diam  69  [x x .]  2015-2017; Brazil 7, Puerto Rico 3, Cape Verde 1
+  size  13  diam 148  [x x x]  2016-2023; Thailand 7, China 3, Vietnam 3
+  size  13  diam  61  [x x x]  2014-2018; Brazil 6, Haiti 2, Japan 1
+  size  13  diam  64  [. . x]  2015-2017; Brazil 4, Puerto Rico 3, Cape Verde 1
+  size  12  diam 135  [x x x]  2017-2023; Thailand 12
+  size  12  diam  64  [. . x]  2015-2017; Brazil 3, Puerto Rico 3, Cape Verde 1
+  size  12  diam  64  [x x .]  2015-2017; Brazil 3, Puerto Rico 3, Cape Verde 1
+  size  11  diam 134  [x x x]  2016-2024; Thailand 6, Bangladesh 4, Cambodia 1
+  size  11  diam  61  [x x x]  2014-2018; Brazil 5, Haiti 2, Japan 1
+  size  11  diam 135  [x x x]  2017-2023; Thailand 11
+  size  11  diam  64  [x x .]  2015-2017; Puerto Rico 3, Brazil 2, Cape Verde 1
+  size  10  diam 107  [x x x]  2019-2023; Thailand 7, China 3
+  size  10  diam 134  [x x x]  2016-2024; Thailand 5, Bangladesh 4, Cambodia 1
+  (columns: default_ds, fast_ds, fast_orig)
