@@ -88,7 +88,7 @@ Tutorials are in bold.
 | 09h15-09h50 | 13. Discrete and continuous phylogeography | Anastasios Togkousidis |
 | 09h50-10h30 | 14. Structured models | Julia Kende, Jordi Sevilla-Fortuny |
 | 10h30-10h45 | Coffee break | |
-| 10h45-12h15 | **Tutorial 6**: [phylogeography in BEAST2](tutorial_data/6_phylogeography_in_beast/) | Sebastian Duchene, Etienne Simon-Loriere |
+| 10h45-12h15 | **Tutorial 6**: [phylogeography in BEAST2](tutorial_data/6_phylogeography_in_beast/) ([slides](tutorial_data/6_phylogeography_in_beast/phyloworkshop_tutorial_6.html)) | Sebastian Duchene, Etienne Simon-Loriere |
 | 12h15-13h00 | Lunch | |
 | 13h00-14h00 | Epipulse data sharing | Priyanka Nannapaneni |
 | 14h00-15h30 | **Tutorial 7**: [recombination removal with Gubbins](tutorial_data/7_recomb_gubbins/) | Jordi Sevilla-Fortuny |
