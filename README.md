@@ -40,8 +40,8 @@ Lecturers: Sebastian Duchene, Etienne Simon-Loriere, Julia Kende, John H Tay, Jo
 
 | Path | Contents |
 |---|---|
-| [`tutorial_data/`](tutorial_data/) | Data and pre-cooked BEAST2 runs for Tutorials [2](tutorial_data/2_a_tour_of_beast/), [3](tutorial_data/3_setting_up_a_molecular_clock_in_beast/), [4](tutorial_data/4_comparing_coal_bd/),  [6](tutorial_data/6_phylogeography_in_beast/) and [7](tutorial_data/7_recomb_gubbins/) |
-| [`lectures/`](lectures/) | Lecture slides as self-contained HTML (download and open in a browser): Lectures [1](lectures/phyloworkshop_lecture_1.html), [3](lectures/phyloworkshop_lecture_3_JSF.html), [4](lectures/phyloworkshop_lecture_4.html) and [11](lectures/phyloworkshop_lecture_11.html) |
+| [`tutorial_data/`](tutorial_data/) | Data and pre-cooked BEAST2 runs for Tutorials [1](tutorial_data/1_maximum_likelihood_RAxML-NG/), [2](tutorial_data/2_a_tour_of_beast/), [3](tutorial_data/3_setting_up_a_molecular_clock_in_beast/), [4](tutorial_data/4_comparing_coal_bd/), [5](tutorial_data/5_agentic_beast/),  [6](tutorial_data/6_phylogeography_in_beast/) and [7](tutorial_data/7_recomb_gubbins/) |
+| [`lectures/`](lectures/) | Lecture slides as self-contained HTML (download and open in a browser): Lectures [1](lectures/phyloworkshop_lecture_1.html), [3](lectures/phyloworkshop_lecture_3_JSF.html), [4](lectures/phyloworkshop_lecture_4.html), [7](lectures/phyloworkshop_lecture_7_Bayesian_paradigm.pdf), [9](lectures/phyloworkshop_lecture_9_Epidemiological_Models.pdf) and [11](lectures/phyloworkshop_lecture_11.html) |
 | [`workshop_docker.zip`](workshop_docker.zip) | Dockerfile and start-up scripts for the course software environment |
 
 ### Detailed program overview
@@ -61,9 +61,9 @@ Tutorials are in bold.
 | 11h35-12h00 | 5. Software overview | John H Tay |
 | 12h00-13h00 | Lunch | |
 | 13h00-13h35 | 6. Maximum likelihood and substitution models | Anastasios Togkousidis |
-| 13h35-15h05 | **Tutorial 1**: estimating a tree with RAxML-NG | Anastasios Togkousidis |
+| 13h35-15h05 | **Tutorial 1**: [estimating a tree with RAxML-NG](tutorial_data/1_maximum_likelihood_RAxML-NG/) | Anastasios Togkousidis |
 | 15h05-15h20 | Coffee break | |
-| 15h20-16h00 | 7. The Bayesian paradigm | Julia Kende |
+| 15h20-16h00 | 7. [The Bayesian paradigm](lectures/phyloworkshop_lecture_7_Bayesian_paradigm.pdf) | Julia Kende |
 | 16h00-17h00 | **Tutorial 2**: [a tour of BEAST2](tutorial_data/2_a_tour_of_beast/) | Julia Kende, Sebastian Duchene |
 
 #### Tuesday 8 December
@@ -73,12 +73,12 @@ Tutorials are in bold.
 | 09h00-09h45 | 8. The molecular clock, including temporal signal, ESS and diagnosing the MCMC | Sebastian Duchene |
 | 09h45-10h00 | Coffee break | |
 | 10h00-11h30 | **Tutorial 3**: [setting up a molecular clock in BEAST2](tutorial_data/3_setting_up_a_molecular_clock_in_beast/) | Sebastian Duchene, Etienne Simon-Loriere |
-| 11h30-12h05 | 9. Epidemiological models | Jordi Sevilla-Fortuny |
+| 11h30-12h05 | 9. [Epidemiological models](lectures/phyloworkshop_lecture_9_Epidemiological_Models.pdf) | Julia Kende |
 | 12h05-13h00 | Lunch | |
 | 13h00-14h30 | **Tutorial 4**: [comparing coalescent and birth-death tree priors in BEAST2](tutorial_data/4_comparing_coal_bd/) | Jordi Sevilla-Fortuny, Julia Kende |
 | 14h30-14h45 | Coffee break | |
 | 14h45-15h15 | 10. Agentic tools (lecture and demo) | John H Tay |
-| 15h15-16h15 | **Tutorial 5**: setting up the CLI for agentic tools, and setting up a BEAST2 XML | John H Tay |
+| 15h15-16h15 | **Tutorial 5**: [setting up the CLI for agentic tools, and setting up a BEAST2 XML](tutorial_data/5_agentic_beast/) | John H Tay |
 
 #### Wednesday 9 December
 
