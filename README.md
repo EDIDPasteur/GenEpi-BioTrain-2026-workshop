@@ -41,7 +41,7 @@ Lecturers: Sebastian Duchene, Etienne Simon-Loriere, Julia Kende, John H Tay, Jo
 | Path | Contents |
 |---|---|
 | [`tutorial_data/`](tutorial_data/) | Data and pre-cooked BEAST2 runs for Tutorials [2](tutorial_data/2_a_tour_of_beast/), [3](tutorial_data/3_setting_up_a_molecular_clock_in_beast/), [4](tutorial_data/4_comparing_coal_bd/),  [6](tutorial_data/6_phylogeography_in_beast/) and [7](tutorial_data/7_recomb_gubbins/) |
-| [`lectures/`](lectures/) | Lecture slides as self-contained HTML (download and open in a browser): Lectures [1](lectures/phyloworkshop_lecture_1.html), [3](lectures/phyloworkshop_lecture_3_JSF.html), [4](lectures/phyloworkshop_lecture_4.html) and [12](lectures/phyloworkshop_lecture_12.html) |
+| [`lectures/`](lectures/) | Lecture slides as self-contained HTML (download and open in a browser): Lectures [1](lectures/phyloworkshop_lecture_1.html), [3](lectures/phyloworkshop_lecture_3_JSF.html), [4](lectures/phyloworkshop_lecture_4.html) and [11](lectures/phyloworkshop_lecture_11.html) |
 | [`workshop_docker.zip`](workshop_docker.zip) | Dockerfile and start-up scripts for the course software environment |
 
 ### Detailed program overview
@@ -77,21 +77,21 @@ Tutorials are in bold.
 | 12h05-13h00 | Lunch | |
 | 13h00-14h30 | **Tutorial 4**: [comparing coalescent and birth-death tree priors in BEAST2](tutorial_data/4_comparing_coal_bd/) | Jordi Sevilla-Fortuny, Julia Kende |
 | 14h30-14h45 | Coffee break | |
-| 14h45-15h15 | 11. Agentic tools (lecture and demo) | John H Tay |
+| 14h45-15h15 | 10. Agentic tools (lecture and demo) | John H Tay |
 | 15h15-16h15 | **Tutorial 5**: setting up the CLI for agentic tools, and setting up a BEAST2 XML | John H Tay |
 
 #### Wednesday 9 December
 
 | Time | Activity | Lecturer |
 |---|---|---|
-| 09h00-09h15 | 12. [Scalability (short lecture)](lectures/phyloworkshop_lecture_12.html) | Sebastian Duchene |
-| 09h15-09h50 | 13. Discrete and continuous phylogeography | Anastasios Togkousidis |
-| 09h50-10h30 | 14. Structured models | Julia Kende, Jordi Sevilla-Fortuny |
+| 09h00-09h15 | 11. [Scalability (short lecture)](lectures/phyloworkshop_lecture_11.html) | Sebastian Duchene |
+| 09h15-09h50 | 12. Discrete and continuous phylogeography | Anastasios Togkousidis |
+| 09h50-10h30 | 13. Structured models | Julia Kende, Jordi Sevilla-Fortuny |
 | 10h30-10h45 | Coffee break | |
 | 10h45-12h15 | **Tutorial 6**: [phylogeography in BEAST2](tutorial_data/6_phylogeography_in_beast/) ([slides](tutorial_data/6_phylogeography_in_beast/phyloworkshop_tutorial_6.html)) | Sebastian Duchene, Etienne Simon-Loriere |
 | 12h15-13h00 | Lunch | |
 | 13h00-13h40 | Epipulse data sharing | Priyanka Nannapaneni |
-| 13h40-14h15 | 10. Recombination and extrachromosomal elements | Sebastian Duchene, Jordi Sevilla-Fortuny |
+| 13h40-14h15 | 14. Recombination and extrachromosomal elements | Sebastian Duchene, Jordi Sevilla-Fortuny |
 | 14h15-14h30 | Coffee break | |
 | 14h30-15h50 | **Tutorial 7**: [recombination removal with Gubbins](tutorial_data/7_recomb_gubbins/) | Jordi Sevilla-Fortuny |
 | 15h50-16h15 | 15. Public health interpretations: virus analyses | Etienne Simon-Loriere |
