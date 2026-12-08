@@ -18,7 +18,7 @@ Topics:
 - Epidemiological, phylogeographic and structured models
 - Recombination and extrachromosomal elements: to remove or to model?
 - Using agentic AI tools from the command line to set up phylodynamic models
-- Interpreting results for public health, for viral and for bacterial analyses
+- Interpreting results for public health in viral analyses
 
 Software:
 
@@ -77,9 +77,8 @@ Tutorials are in bold.
 | 12h05-13h00 | Lunch | |
 | 13h00-14h30 | **Tutorial 4**: [comparing coalescent and birth-death tree priors in BEAST2](tutorial_data/4_comparing_coal_bd/) | Jordi Sevilla-Fortuny, Julia Kende |
 | 14h30-14h45 | Coffee break | |
-| 14h45-15h20 | 10. Recombination and extrachromosomal elements | Sebastian Duchene, Jordi Sevilla-Fortuny |
-| 15h20-15h50 | 11. Agentic tools (lecture and demo) | John H Tay |
-| 15h50-16h50 | **Tutorial 5**: setting up the CLI for agentic tools, and setting up a BEAST2 XML | John H Tay |
+| 14h45-15h15 | 11. Agentic tools (lecture and demo) | John H Tay |
+| 15h15-16h15 | **Tutorial 5**: setting up the CLI for agentic tools, and setting up a BEAST2 XML | John H Tay |
 
 #### Wednesday 9 December
 
@@ -91,9 +90,9 @@ Tutorials are in bold.
 | 10h30-10h45 | Coffee break | |
 | 10h45-12h15 | **Tutorial 6**: [phylogeography in BEAST2](tutorial_data/6_phylogeography_in_beast/) ([slides](tutorial_data/6_phylogeography_in_beast/phyloworkshop_tutorial_6.html)) | Sebastian Duchene, Etienne Simon-Loriere |
 | 12h15-13h00 | Lunch | |
-| 13h00-14h00 | Epipulse data sharing | Priyanka Nannapaneni |
-| 14h00-15h30 | **Tutorial 7**: [recombination removal with Gubbins](tutorial_data/7_recomb_gubbins/) | Jordi Sevilla-Fortuny |
-| 15h30-15h45 | Coffee break | |
-| 15h45-16h10 | 15. Public health interpretations: virus analyses | Etienne Simon-Loriere |
-| 16h10-16h35 | 16. Public health interpretations: bacterial analyses | Sebastian Duchene |
-| 16h35-17h00 | Wrap-up, evaluation and Q&A | All |
+| 13h00-13h40 | Epipulse data sharing | Priyanka Nannapaneni |
+| 13h40-14h15 | 10. Recombination and extrachromosomal elements | Sebastian Duchene, Jordi Sevilla-Fortuny |
+| 14h15-14h30 | Coffee break | |
+| 14h30-16h00 | **Tutorial 7**: [recombination removal with Gubbins](tutorial_data/7_recomb_gubbins/) | Jordi Sevilla-Fortuny |
+| 16h00-16h25 | 15. Public health interpretations: virus analyses | Etienne Simon-Loriere |
+| 16h25-16h50 | Wrap-up, evaluation and Q&A | All |
