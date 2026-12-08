@@ -1,0 +1,35 @@
+
+RAxML-NG v. 2.0.4 released on 28.10.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Core(TM) Ultra 9 285H, 16 cores, 30 GB RAM (allocated: 8 physical cores)
+
+RAxML-NG was called at 05-Dec-2026 19:27:43 as follows:
+
+./raxml-ng/bin/raxml-ng --support --threads 4 --tree zika_results/inference_fast_downsampled.raxml.bestTree --seed 0 --prefix zika_results/rbs_support --bs-trees zika_results/rbs_downsampled.raxml.bootstraps
+
+Analysis options:
+  run mode: Compute bipartition support (Felsenstein Bootstrap)
+  start tree(s): user
+  random seed: 0
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+Reading reference tree from file: zika_results/inference_fast_downsampled.raxml.bestTree
+Reference tree size: 150
+
+Reading bootstrap trees from file: zika_results/rbs_downsampled.raxml.bootstraps
+Loaded 400 trees with 150 taxa.
+
+Best ML tree with Felsenstein bootstrap (FBP) support values saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/rbs_support.raxml.support
+
+Execution log saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/rbs_support.raxml.log
+
+Analysis started: 05-Dec-2026 19:27:43 / finished: 05-Dec-2026 19:27:43
+
+Elapsed time: 0.060 seconds
+

@@ -1,0 +1,198 @@
+
+RAxML-NG v. 2.0.4 released on 28.10.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Core(TM) Ultra 9 285H, 16 cores, 30 GB RAM (allocated: 8 physical cores)
+
+RAxML-NG was called at 05-Dec-2026 18:32:28 as follows:
+
+./raxml-ng/bin/raxml-ng --threads 4 --msa ZIKA/alignment_downsampled.fasta --model GTR+G+I --seed 0 --prefix zika_results/inference_default_downsampled --extra seq-dup-regraft
+
+Analysis options:
+  run mode: ML tree search (adaptive)
+  start tree(s): adaptive
+  random seed: 0
+  tip-inner: OFF
+  pattern compression: ON
+  per-rate scalers: OFF
+  site repeats: ON
+  logLH epsilon: general: 10.000000, brlen-triplet: 1000.000000
+  stopping rule: OFF
+  fast spr radius: AUTO
+  spr subtree cutoff: 1.000000
+  fast CLV updates: ON
+  branch lengths: proportional (ML estimate, algorithm: NR-FAST)
+  FreeRate optimization method: AUTO
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+[00:00:00] Reading alignment from file: ZIKA/alignment_downsampled.fasta
+[00:00:00] Loaded alignment with 150 taxa and 10820 sites
+
+WARNING: Fully undetermined columns found: 5
+
+WARNING: Sequences SG_032 and SG_040 are exactly identical!
+WARNING: Sequences Haiti/0029/2014 and Haiti/0033/2014 are exactly identical!
+WARNING: Sequences COL/FLR_00019/2015 and COL/FLR_00020/2015 are exactly identical!
+WARNING: Sequences BRA/2016/ZKV17Auri_2016_04_26 and BRA/2016/ZKV17Bsem_2016_05_03 are exactly identical!
+WARNING: Sequences Homo_Sapiens/NIC/5604_CZB227/2016 and Homo_Sapiens/NIC/9261_CZB214/2016 are exactly identical!
+WARNING: Duplicate sequences found: 5
+
+NOTE: Duplicate sequences were removed, but will be regrafted into the final tree.
+
+NOTE: Reduced alignment (with duplicates and gap-only sites/taxa removed) 
+NOTE: was saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/inference_default_downsampled.raxml.reduced.phy
+
+Alignment comprises 1 partitions and 2195 patterns
+
+Partition 0: noname
+Model: GTR+FO+I+G4m
+Alignment sites / patterns: 10815 / 2195
+Gaps: 1.03 %
+Invariant sites: 74.75 %
+
+
+[00:00:00] Adaptive mode: Predicting difficulty of the MSA ...
+[00:00:00] Parallel parsimony: 24 trees with 4 threads
+[00:00:00] Predicted difficulty: 0.38
+
+NOTE: Binary MSA file created: zika_results/inference_default_downsampled.raxml.rba
+
+[00:00:00] Generating 4 random starting tree(s) with 145 taxa
+[00:00:00] Generating 9 parsimony starting tree(s) with 145 taxa
+Parallelization scheme: 2 worker(s) x 2 thread(s)
+
+Parallel reduction/worker buffer size: 1 KB  / 0 KB
+
+[00:00:00] Data distribution: max. partitions/sites/weight per thread: 1 / 1098 / 17568
+[00:00:00] Data distribution: max. searches per worker: 7
+
+Starting ML tree search with 13 distinct starting trees
+
+[00:00:00 -92073.948290] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:00:00 -92073.948290] Initial branch length optimization
+[00:00:00 -76645.699482] Model parameter optimization (eps = 10.000000)
+[00:00:01 -65692.306550] FAST spr round 1 (radius: 25)
+[00:00:08 -51880.114157] FAST spr round 2 (radius: 25)
+[00:00:11 -49761.826754] FAST spr round 3 (radius: 25)
+[00:00:13 -49641.400679] FAST spr round 4 (radius: 25)
+[00:00:13 -49641.396986] Model parameter optimization (eps = 3.000000)
+[00:00:14 -48681.226816] SLOW spr round 1 (radius: 7)
+[00:00:21 -48659.697883] SLOW spr round 2 (radius: 7)
+[00:00:26 -48659.697711] SLOW spr round 3 (radius: 14)
+[00:00:28 -48659.697711] Model parameter optimization (eps = 0.100000)
+[00:00:28] [worker #1] ML tree search #2, logLikelihood: -48655.052939
+
+[00:00:29] [worker #0] ML tree search #1, logLikelihood: -48655.076939
+
+[00:00:29 -91671.229257] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:00:29 -91671.229257] Initial branch length optimization
+[00:00:29 -75916.130004] Model parameter optimization (eps = 10.000000)
+[00:00:30 -65665.423828] FAST spr round 1 (radius: 25)
+[00:00:39 -51810.448876] FAST spr round 2 (radius: 25)
+[00:00:42 -49601.815154] FAST spr round 3 (radius: 25)
+[00:00:44 -49495.400409] FAST spr round 4 (radius: 25)
+[00:00:45 -49487.618170] Model parameter optimization (eps = 3.000000)
+[00:00:46 -48661.329775] SLOW spr round 1 (radius: 7)
+[00:00:53 -48659.342990] SLOW spr round 2 (radius: 14)
+[00:00:58] [worker #1] ML tree search #4, logLikelihood: -48655.076836
+[00:00:59 -48659.342905] Model parameter optimization (eps = 0.100000)
+
+[00:01:00] [worker #0] ML tree search #3, logLikelihood: -48655.055263
+
+[00:01:00 -55568.039821] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:01:00 -55568.039821] Initial branch length optimization
+[00:01:00 -52509.121488] Model parameter optimization (eps = 10.000000)
+[00:01:00 -48709.505918] FAST spr round 1 (radius: 25)
+[00:01:05 -48658.212411] FAST spr round 2 (radius: 25)
+[00:01:07 -48655.582569] Model parameter optimization (eps = 3.000000)
+[00:01:08 -48655.225383] SLOW spr round 1 (radius: 7)
+[00:01:14 -48654.833677] SLOW spr round 2 (radius: 14)
+[00:01:18] [worker #1] ML tree search #6, logLikelihood: -48654.802230
+[00:01:19 -48654.833676] Model parameter optimization (eps = 0.100000)
+
+[00:01:20] [worker #0] ML tree search #5, logLikelihood: -48654.806061
+
+[00:01:20 -55557.909106] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:01:20 -55557.909106] Initial branch length optimization
+[00:01:20 -52499.351216] Model parameter optimization (eps = 10.000000)
+[00:01:20 -48679.363847] FAST spr round 1 (radius: 25)
+[00:01:26 -48655.376962] FAST spr round 2 (radius: 25)
+[00:01:28 -48655.375178] Model parameter optimization (eps = 3.000000)
+[00:01:28 -48655.221062] SLOW spr round 1 (radius: 7)
+[00:01:35 -48654.823144] SLOW spr round 2 (radius: 14)
+[00:01:38] [worker #1] ML tree search #8, logLikelihood: -48654.802338
+[00:01:40 -48654.823142] Model parameter optimization (eps = 0.100000)
+
+[00:01:40] [worker #0] ML tree search #7, logLikelihood: -48654.800813
+
+[00:01:40 -55553.096093] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:01:40 -55553.096093] Initial branch length optimization
+[00:01:40 -52495.838266] Model parameter optimization (eps = 10.000000)
+[00:01:41 -48690.866464] FAST spr round 1 (radius: 25)
+[00:01:46 -48659.137777] FAST spr round 2 (radius: 25)
+[00:01:49 -48656.501477] Model parameter optimization (eps = 3.000000)
+[00:01:49 -48656.226668] SLOW spr round 1 (radius: 7)
+[00:01:57 -48654.820305] SLOW spr round 2 (radius: 14)
+[00:02:01] [worker #1] ML tree search #10, logLikelihood: -48654.801113
+[00:02:04 -48654.820305] Model parameter optimization (eps = 0.100000)
+
+[00:02:04] [worker #0] ML tree search #9, logLikelihood: -48654.796334
+
+[00:02:04 -55561.104854] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:02:04 -55561.104854] Initial branch length optimization
+[00:02:04 -52513.327818] Model parameter optimization (eps = 10.000000)
+[00:02:05 -48695.603378] FAST spr round 1 (radius: 25)
+[00:02:12 -48656.067605] FAST spr round 2 (radius: 25)
+[00:02:16 -48656.067430] Model parameter optimization (eps = 3.000000)
+[00:02:16 -48655.897432] SLOW spr round 1 (radius: 7)
+[00:02:26 -48654.830492] SLOW spr round 2 (radius: 14)
+[00:02:31] [worker #1] ML tree search #12, logLikelihood: -48654.808053
+[00:02:33 -48654.830491] Model parameter optimization (eps = 0.100000)
+
+[00:02:34] [worker #0] ML tree search #11, logLikelihood: -48654.805282
+
+[00:02:34 -55577.886085] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:02:34 -55577.886085] Initial branch length optimization
+[00:02:34 -52521.016272] Model parameter optimization (eps = 10.000000)
+[00:02:35 -48713.997820] FAST spr round 1 (radius: 25)
+[00:02:42 -48660.564324] FAST spr round 2 (radius: 25)
+[00:02:45 -48656.314587] Model parameter optimization (eps = 3.000000)
+[00:02:46 -48656.030038] SLOW spr round 1 (radius: 7)
+[00:02:55 -48654.821485] SLOW spr round 2 (radius: 14)
+[00:03:03 -48654.821400] Model parameter optimization (eps = 0.100000)
+
+[00:03:03] [worker #0] ML tree search #13, logLikelihood: -48654.797569
+
+
+Optimized model parameters:
+
+   Partition 0: noname
+   Rate heterogeneity: GAMMA (4 cats, mean),  alpha: 0.831758 (ML),  weights&rates: (0.250000,0.102296) (0.250000,0.419612) (0.250000,0.965380) (0.250000,2.512711) 
+   P-inv (ML): 0.383530
+   Base frequencies (ML): 0.270313 0.225775 0.295675 0.208237 
+   Substitution rates (ML): 1.186790 9.546881 1.576207 0.433261 30.451844 1.000000 
+
+
+Final LogLikelihood: -48654.796334
+
+AIC score: 97903.592668 / AICc score: 97920.423704 / BIC score: 100068.333402
+Free parameters (model + branch lengths): 297
+
+WARNING: Best ML tree contains 34 near-zero branches!
+
+Best ML tree with collapsed near-zero branches saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/inference_default_downsampled.raxml.bestTreeCollapsed
+Best ML tree saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/inference_default_downsampled.raxml.bestTree
+All ML trees saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/inference_default_downsampled.raxml.mlTrees
+Optimized model saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/inference_default_downsampled.raxml.bestModel
+
+Execution log saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/inference_default_downsampled.raxml.log
+
+Analysis started: 05-Dec-2026 18:32:28 / finished: 05-Dec-2026 18:35:32
+
+Elapsed time: 183.366 seconds
+

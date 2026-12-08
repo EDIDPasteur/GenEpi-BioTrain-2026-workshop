@@ -1,0 +1,85 @@
+
+RAxML-NG v. 2.0.4 released on 28.10.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Core(TM) Ultra 9 285H, 16 cores, 30 GB RAM (allocated: 8 physical cores)
+
+RAxML-NG was called at 03-Dec-2026 16:57:00 as follows:
+
+/home/togkousa/pasteur/workshop/tutorial/raxml-ng/bin/raxml-ng --evaluate --msa ../01_parse/cluster_33_53.alignment.fasta.raxml.reduced.phy --model ../02_default_search/test.raxml.bestModel --opt-model off --tree ../04_allfast_ebg/test_fast.raxml.bestTree --threads 4 --seed 0 --prefix eval_allfast
+
+Analysis options:
+  run mode: Evaluate tree likelihood
+  start tree(s): user
+  random seed: 0
+  tip-inner: OFF
+  pattern compression: ON
+  per-rate scalers: OFF
+  site repeats: ON
+  logLH epsilon: general: 0.100000, brlen-triplet: 1000.000000
+  branch lengths: proportional (ML estimate, algorithm: NR-FAST)
+  FreeRate optimization method: AUTO
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+[00:00:00] Reading alignment from file: ../01_parse/cluster_33_53.alignment.fasta.raxml.reduced.phy
+[00:00:00] Loaded alignment with 53 taxa and 2077616 sites
+
+Alignment comprises 1 partitions and 45591 patterns
+
+Partition 0: noname
+Model: K81{1/3.23247/0.708266}+FU{0.234656/0.259359/0.265933/0.240052}+R2{0.010614/990.387}{0.999001/0.000999}
+Alignment sites / patterns: 2077616 / 45591
+Gaps: 1.19 %
+Invariant sites: 99.95 %
+
+
+NOTE: Binary MSA file created: eval_allfast.raxml.rba
+
+[00:00:01] Loading user starting tree(s) from: ../04_allfast_ebg/test_fast.raxml.bestTree
+Parallelization scheme: 1 worker(s) x 4 thread(s)
+
+Parallel reduction/worker buffer size: 1 KB  / 0 KB
+
+[00:00:01] Data distribution: max. partitions/sites/weight per thread: 1 / 11398 / 91184
+[00:00:01] Data distribution: max. searches per worker: 1
+
+Evaluating 1 trees
+
+[00:00:01] Tree #1, initial LogLikelihood: -2897754.466210
+
+[00:00:01 -2897754.466210] Initial branch length optimization
+[00:00:01 -2897752.833559] Model parameter optimization (eps = 0.100000)
+
+[00:00:01] Tree #1, final logLikelihood: -2897752.585101
+
+
+Optimized model parameters:
+
+   Partition 0: noname
+   Rate heterogeneity: FREE (2 cats, mean),  weights&rates: (0.999001,0.010614) (0.000999,990.386983) 
+   Base frequencies (user): 0.234656 0.259359 0.265933 0.240052 
+   Substitution rates (user): 1.000000 3.232468 0.708266 0.708266 3.232468 1.000000 
+
+
+Final LogLikelihood: -2897752.585101
+
+AIC score: 5795711.170201 / AICc score: 5795711.180514 / BIC score: 5797003.483560
+Free parameters (model + branch lengths): 103
+
+WARNING: Best ML tree contains 2 near-zero branches!
+
+Best ML tree with collapsed near-zero branches saved to: /home/togkousa/pasteur/workshop/tutorial/analysis/neisseria/05_comparison/eval_allfast.raxml.bestTreeCollapsed
+Best ML tree saved to: /home/togkousa/pasteur/workshop/tutorial/analysis/neisseria/05_comparison/eval_allfast.raxml.bestTree
+Optimized model saved to: /home/togkousa/pasteur/workshop/tutorial/analysis/neisseria/05_comparison/eval_allfast.raxml.bestModel
+
+Execution log saved to: /home/togkousa/pasteur/workshop/tutorial/analysis/neisseria/05_comparison/eval_allfast.raxml.log
+
+Analysis started: 03-Dec-2026 16:57:00 / finished: 03-Dec-2026 16:57:02
+
+Elapsed time: 2.000 seconds
+

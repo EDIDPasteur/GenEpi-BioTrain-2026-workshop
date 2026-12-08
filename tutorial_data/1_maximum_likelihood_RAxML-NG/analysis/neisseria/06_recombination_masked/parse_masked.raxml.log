@@ -1,0 +1,73 @@
+
+RAxML-NG v. 2.0.3 released on 03.09.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Core(TM) Ultra 9 285H, 16 cores, 30 GB RAM (allocated: 8 physical cores)
+
+RAxML-NG was called at 04-Dec-2026 16:14:00 as follows:
+
+raxml-ng --parse --msa Neisseria_dataset/gubbins_tutorial_materials/alignments/cluster_33_53.gubbins_masked.fasta --model DNA --threads 4 --seed 40 --prefix post-analysis/parse_masked --redo
+
+Analysis options:
+  run mode: Model selection + Alignment parsing and compression
+  start tree(s): 
+  random seed: 40
+  tip-inner: OFF
+  pattern compression: ON
+  per-rate scalers: OFF
+  site repeats: ON
+  logLH epsilon: general: 0.100000, brlen-triplet: 1000.000000
+  branch lengths: proportional (ML estimate, algorithm: NR-FAST)
+  FreeRate optimization method: AUTO
+  model selection information criterion: BIC
+  model selection heuristics: RHAS(ic-delta=10.000000, mode=all significant) FreeRate 
+  model selection RHAS: R I+R E I G I+G  (FreeRate categories: 2-10)
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+WARNING: Running in REDO mode: existing checkpoints are ignored, and all result files will be overwritten!
+
+[00:00:00] Reading alignment from file: Neisseria_dataset/gubbins_tutorial_materials/alignments/cluster_33_53.gubbins_masked.fasta
+[00:00:00] Loaded alignment with 53 taxa and 2232025 sites
+
+WARNING: Fully undetermined columns found: 155213
+
+NOTE: Reduced alignment (with duplicates and gap-only sites/taxa removed) 
+NOTE: was saved to: /home/togkousa/pasteur/workshop/tutorial/post-analysis/parse_masked.raxml.reduced.phy
+
+Alignment comprises 1 partitions and 46185 patterns
+
+Partition 0: noname
+Model: GTR+FO+G4m
+Alignment sites / patterns: 2076812 / 46185
+Gaps: 1.28 %
+Invariant sites: 99.98 %
+
+
+[00:00:01] Adaptive mode: Predicting difficulty of the MSA ...
+[00:00:01] Parallel parsimony: 24 trees with 4 threads
+[00:00:02] Predicted difficulty: 0.42
+
+NOTE: Binary MSA file updated: post-analysis/parse_masked.raxml.rba
+
+
+* Estimated memory requirements                : 587 MB
+
+* Recommended number of threads / MPI processes: 18
+
+Please note that numbers given above are rough estimates only. 
+Actual memory consumption and parallel performance on your system may differ!
+
+Alignment can be successfully read by RAxML-NG.
+
+
+Execution log saved to: /home/togkousa/pasteur/workshop/tutorial/post-analysis/parse_masked.raxml.log
+
+Analysis started: 04-Dec-2026 16:14:00 / finished: 04-Dec-2026 16:14:03
+
+Elapsed time: 2.234 seconds
+

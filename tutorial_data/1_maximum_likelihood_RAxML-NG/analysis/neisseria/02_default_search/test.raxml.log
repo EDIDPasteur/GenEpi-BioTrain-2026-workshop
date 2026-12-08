@@ -1,0 +1,312 @@
+
+RAxML-NG v. 2.0.4 released on 28.10.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Core(TM) Ultra 9 285H, 16 cores, 30 GB RAM (allocated: 8 physical cores)
+
+RAxML-NG was called at 03-Dec-2026 11:03:25 as follows:
+
+./raxml-ng/bin/raxml-ng --threads 4 --msa cluster_33_53.alignment.fasta.raxml.reduced.phy --model DNA --seed 0 --prefix test --redo
+
+Analysis options:
+  run mode: Model selection + ML tree search (adaptive)
+  start tree(s): adaptive
+  random seed: 0
+  tip-inner: OFF
+  pattern compression: ON
+  per-rate scalers: OFF
+  site repeats: ON
+  logLH epsilon: general: 10.000000, brlen-triplet: 1000.000000
+  stopping rule: OFF
+  fast spr radius: AUTO
+  spr subtree cutoff: 1.000000
+  fast CLV updates: ON
+  branch lengths: proportional (ML estimate, algorithm: NR-FAST)
+  FreeRate optimization method: AUTO
+  model selection information criterion: BIC
+  model selection heuristics: RHAS(ic-delta=10.000000, mode=all significant) FreeRate 
+  model selection RHAS: R I+R E I G I+G  (FreeRate categories: 2-10)
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+WARNING: Running in REDO mode: existing checkpoints are ignored, and all result files will be overwritten!
+
+[00:00:00] Reading alignment from file: cluster_33_53.alignment.fasta.raxml.reduced.phy
+[00:00:00] Loaded alignment with 53 taxa and 2077616 sites
+
+Alignment comprises 1 partitions and 45591 patterns
+
+Partition 0: noname
+Model: GTR+FO+G4m
+Alignment sites / patterns: 2077616 / 45591
+Gaps: 1.19 %
+Invariant sites: 99.95 %
+
+
+[00:00:01] Adaptive mode: Predicting difficulty of the MSA ...
+[00:00:01] Parallel parsimony: 24 trees with 4 threads
+[00:00:02] Predicted difficulty: 0.48
+
+NOTE: Binary MSA file updated: test.raxml.rba
+
+[00:00:02] Generating 4 random starting tree(s) with 53 taxa
+[00:00:02] Generating 9 parsimony starting tree(s) with 53 taxa
+
+Starting model selection with parsimony starting tree using 4 threads
+
+[00:00:44] [  4T] Evaluated model (  1/484) GTR+FO+R2     LogLH = -2897955.892619  BIC = 5797555.565913
+[00:01:09] [  4T] Evaluated model (  2/484) GTR+FO+R3     LogLH = -2897955.893432  BIC = 5797584.661004
+[00:01:12] [  4T] Evaluated model (  3/483) GTR+FO+I+R2   LogLH = -2897954.440728  BIC = 5797567.208864
+[00:01:15] [  4T] Evaluated model (  4/483) GTR+FO+I+R3   LogLH = -2897954.508274  BIC = 5797596.437419
+[00:01:15] [  4T] Evaluated model (  5/482) GTR+FO        LogLH = -2907553.108813  BIC = 5816720.904839
+[00:01:16] [  4T] Evaluated model (  6/482) GTR+FO+I      LogLH = -2901510.310290  BIC = 5804649.854524
+[00:01:18] [  4T] Evaluated model (  7/482) GTR+FO+G4     LogLH = -2905688.637898  BIC = 5813006.509739
+[00:01:20] [  4T] Evaluated model (  8/482) GTR+FO+I+G4   LogLH = -2899511.426066  BIC = 5800666.632807
+[00:01:21] [  4T] Evaluated model (  9/470) GTR+FE+R2     LogLH = -2900766.001619  BIC = 5803132.143718
+[00:01:22] [  4T] Evaluated model ( 10/461) F81+FO+R2     LogLH = -2898435.007087  BIC = 5798441.061191
+[00:01:23] [  4T] Evaluated model ( 11/452) F81+FE+R2     LogLH = -2901245.908568  BIC = 5804019.223959
+[00:01:24] [  4T] Evaluated model ( 12/443) HKY+FO+R2     LogLH = -2897972.840454  BIC = 5797531.274657
+[00:01:25] [  4T] Evaluated model ( 13/434) HKY+FE+R2     LogLH = -2900787.271592  BIC = 5803116.496738
+[00:01:26] [  4T] Evaluated model ( 14/425) TN93+FO+R2    LogLH = -2897972.840468  BIC = 5797545.821416
+[00:01:27] [  4T] Evaluated model ( 15/416) TN93+FE+R2    LogLH = -2900787.269955  BIC = 5803131.040195
+[00:01:28] [  4T] Evaluated model ( 16/407) TPM1+FO+R2    LogLH = -2897961.400483  BIC = 5797522.941447
+[00:01:29] [  4T] Evaluated model ( 17/398) TPM1+FE+R2    LogLH = -2900776.384088  BIC = 5803109.268462
+[00:01:30] [  4T] Evaluated model ( 18/389) TPM2+FO+R2    LogLH = -2897972.206659  BIC = 5797544.553798
+[00:01:31] [  4T] Evaluated model ( 19/380) TPM2+FE+R2    LogLH = -2900784.342384  BIC = 5803125.185053
+[00:01:32] [  4T] Evaluated model ( 20/371) TPM3+FO+R2    LogLH = -2897970.198587  BIC = 5797540.537654
+[00:01:33] [  4T] Evaluated model ( 21/362) TPM3+FE+R2    LogLH = -2900782.526112  BIC = 5803121.552509
+[00:01:34] [  4T] Evaluated model ( 22/353) TIM1+FO+R2    LogLH = -2897961.400426  BIC = 5797537.488064
+[00:01:35] [  4T] Evaluated model ( 23/344) TIM1+FE+R2    LogLH = -2900776.382239  BIC = 5803123.811495
+[00:01:36] [  4T] Evaluated model ( 24/335) TIM2+FO+R2    LogLH = -2897972.206632  BIC = 5797559.100476
+[00:01:37] [  4T] Evaluated model ( 25/326) TIM2+FE+R2    LogLH = -2900784.341490  BIC = 5803139.729997
+[00:01:39] [  4T] Evaluated model ( 26/317) TIM3+FO+R2    LogLH = -2897970.199498  BIC = 5797555.086209
+[00:01:40] [  4T] Evaluated model ( 27/308) TIM3+FE+R2    LogLH = -2900782.524100  BIC = 5803136.095217
+[00:01:41] [  4T] Evaluated model ( 28/299) TVM+FO+R2     LogLH = -2897955.887580  BIC = 5797541.009103
+[00:01:42] [  4T] Evaluated model ( 29/290) TVM+FE+R2     LogLH = -2900766.002395  BIC = 5803117.598540
+
+Best model(s):
+Partition #0: K81+FO+R2 (LogLH = -2897961.400483  BIC = 5797522.941447)
+
+Model selection time: 102.910 seconds
+
+NOTE: Binary MSA file updated: test.raxml.rba
+
+Parallelization scheme: 1 worker(s) x 4 thread(s)
+
+Parallel reduction/worker buffer size: 1 KB  / 0 KB
+
+[00:01:42] Data distribution: max. partitions/sites/weight per thread: 1 / 11398 / 91184
+[00:01:42] Data distribution: max. searches per worker: 13
+
+Starting ML tree search with 13 distinct starting trees
+
+[00:01:42 -10808281.129563] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:01:42 -10808281.129563] Initial branch length optimization
+[00:01:43 -2917241.613329] Model parameter optimization (eps = 10.000000)
+[00:01:45 -2899787.039437] FAST spr round 1 (radius: 25)
+[00:01:54 -2898064.009756] FAST spr round 2 (radius: 25)
+[00:01:58 -2897863.343536] FAST spr round 3 (radius: 25)
+[00:02:01 -2897819.223786] FAST spr round 4 (radius: 25)
+[00:02:03 -2897809.872202] Model parameter optimization (eps = 3.000000)
+[00:02:03 -2897788.013306] SLOW spr round 1 (radius: 7)
+[00:02:17 -2897787.790162] SLOW spr round 2 (radius: 14)
+[00:02:21 -2897787.790002] Model parameter optimization (eps = 0.100000)
+
+[00:02:21] ML tree search #1, logLikelihood: -2897787.789950
+
+[00:02:21 -10809222.511503] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:02:21 -10809222.511503] Initial branch length optimization
+[00:02:21 -2917486.168491] Model parameter optimization (eps = 10.000000)
+[00:02:24 -2899815.401201] FAST spr round 1 (radius: 25)
+[00:02:33 -2898046.093040] FAST spr round 2 (radius: 25)
+[00:02:37 -2897929.890218] FAST spr round 3 (radius: 25)
+[00:02:39 -2897861.237078] FAST spr round 4 (radius: 25)
+[00:02:42 -2897848.851278] FAST spr round 5 (radius: 25)
+[00:02:44 -2897846.575094] Model parameter optimization (eps = 3.000000)
+[00:02:44 -2897833.721073] SLOW spr round 1 (radius: 7)
+[00:02:57 -2897829.236543] SLOW spr round 2 (radius: 14)
+[00:03:01 -2897826.452456] Model parameter optimization (eps = 0.100000)
+
+[00:03:01] ML tree search #2, logLikelihood: -2897826.408929
+
+[00:03:01 -10807863.189781] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:03:01 -10807863.189781] Initial branch length optimization
+[00:03:02 -2917773.681459] Model parameter optimization (eps = 10.000000)
+[00:03:04 -2899795.836908] FAST spr round 1 (radius: 25)
+[00:03:13 -2898054.458968] FAST spr round 2 (radius: 25)
+[00:03:17 -2897861.654836] FAST spr round 3 (radius: 25)
+[00:03:19 -2897843.578074] FAST spr round 4 (radius: 25)
+[00:03:21 -2897840.551298] Model parameter optimization (eps = 3.000000)
+[00:03:22 -2897831.956435] SLOW spr round 1 (radius: 7)
+[00:03:34 -2897829.795087] SLOW spr round 2 (radius: 14)
+[00:03:38 -2897823.971966] Model parameter optimization (eps = 0.100000)
+
+[00:03:38] ML tree search #3, logLikelihood: -2897823.899793
+
+[00:03:38 -10808510.174918] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:03:38 -10808510.174918] Initial branch length optimization
+[00:03:38 -2917805.193909] Model parameter optimization (eps = 10.000000)
+[00:03:41 -2899887.454995] FAST spr round 1 (radius: 25)
+[00:03:49 -2898103.967441] FAST spr round 2 (radius: 25)
+[00:03:53 -2897804.522415] FAST spr round 3 (radius: 25)
+[00:03:56 -2897778.218264] FAST spr round 4 (radius: 25)
+[00:03:57 -2897771.415200] Model parameter optimization (eps = 3.000000)
+[00:03:58 -2897756.523322] SLOW spr round 1 (radius: 7)
+[00:04:11 -2897749.437300] SLOW spr round 2 (radius: 14)
+[00:04:16 -2897749.437016] Model parameter optimization (eps = 0.100000)
+
+[00:04:16] ML tree search #4, logLikelihood: -2897749.381389
+
+[00:04:16 -2948978.365541] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:04:16 -2948978.365541] Initial branch length optimization
+[00:04:16 -2910188.289955] Model parameter optimization (eps = 10.000000)
+[00:04:18 -2898917.493988] FAST spr round 1 (radius: 25)
+[00:04:25 -2898688.302292] FAST spr round 2 (radius: 25)
+[00:04:30 -2898666.059046] FAST spr round 3 (radius: 25)
+[00:04:33 -2898648.879399] FAST spr round 4 (radius: 25)
+[00:04:36 -2898648.877604] Model parameter optimization (eps = 3.000000)
+[00:04:36 -2898648.705774] SLOW spr round 1 (radius: 7)
+[00:04:50 -2898648.566834] SLOW spr round 2 (radius: 14)
+[00:04:54 -2898646.570954] Model parameter optimization (eps = 0.100000)
+
+[00:04:54] ML tree search #5, logLikelihood: -2898646.523356
+
+[00:04:54 -2948820.868132] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:04:54 -2948820.868132] Initial branch length optimization
+[00:04:55 -2910065.928059] Model parameter optimization (eps = 10.000000)
+[00:04:56 -2898882.234372] FAST spr round 1 (radius: 25)
+[00:05:04 -2898731.183207] FAST spr round 2 (radius: 25)
+[00:05:09 -2898719.029165] FAST spr round 3 (radius: 25)
+[00:05:12 -2898718.241767] Model parameter optimization (eps = 3.000000)
+[00:05:12 -2898718.106805] SLOW spr round 1 (radius: 7)
+[00:05:25 -2898712.537077] SLOW spr round 2 (radius: 14)
+[00:05:29 -2898712.537077] Model parameter optimization (eps = 0.100000)
+
+[00:05:29] ML tree search #6, logLikelihood: -2898712.512688
+
+[00:05:29 -2949013.825825] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:05:29 -2949013.825825] Initial branch length optimization
+[00:05:29 -2910305.883474] Model parameter optimization (eps = 10.000000)
+[00:05:31 -2898889.680813] FAST spr round 1 (radius: 25)
+[00:05:39 -2898620.727508] FAST spr round 2 (radius: 25)
+[00:05:43 -2898600.306715] FAST spr round 3 (radius: 25)
+[00:05:46 -2898599.270009] Model parameter optimization (eps = 3.000000)
+[00:05:47 -2898599.103230] SLOW spr round 1 (radius: 7)
+[00:06:00 -2898599.092595] SLOW spr round 2 (radius: 14)
+[00:06:05 -2898599.092321] Model parameter optimization (eps = 0.100000)
+
+[00:06:05] ML tree search #7, logLikelihood: -2898599.091991
+
+[00:06:05 -2948919.567971] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:06:05 -2948919.567971] Initial branch length optimization
+[00:06:05 -2910146.349645] Model parameter optimization (eps = 10.000000)
+[00:06:07 -2898876.026125] FAST spr round 1 (radius: 25)
+[00:06:15 -2898726.077975] FAST spr round 2 (radius: 25)
+[00:06:20 -2898714.594498] FAST spr round 3 (radius: 25)
+[00:06:23 -2898698.473951] FAST spr round 4 (radius: 25)
+[00:06:25 -2898682.409458] FAST spr round 5 (radius: 25)
+[00:06:27 -2898673.511443] Model parameter optimization (eps = 3.000000)
+[00:06:27 -2898673.451677] SLOW spr round 1 (radius: 7)
+[00:06:40 -2898667.417331] SLOW spr round 2 (radius: 14)
+[00:06:44 -2898665.177897] Model parameter optimization (eps = 0.100000)
+
+[00:06:45] ML tree search #8, logLikelihood: -2898665.105954
+
+[00:06:45 -2948788.732227] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:06:45 -2948788.732227] Initial branch length optimization
+[00:06:45 -2909998.671395] Model parameter optimization (eps = 10.000000)
+[00:06:47 -2898784.629061] FAST spr round 1 (radius: 25)
+[00:06:54 -2898706.417369] FAST spr round 2 (radius: 25)
+[00:06:59 -2898675.361629] FAST spr round 3 (radius: 25)
+[00:07:02 -2898619.021252] FAST spr round 4 (radius: 25)
+[00:07:05 -2898597.103295] FAST spr round 5 (radius: 25)
+[00:07:07 -2898596.791976] Model parameter optimization (eps = 3.000000)
+[00:07:07 -2898596.694022] SLOW spr round 1 (radius: 7)
+[00:07:21 -2898596.625007] SLOW spr round 2 (radius: 14)
+[00:07:26 -2898594.655719] Model parameter optimization (eps = 0.100000)
+
+[00:07:26] ML tree search #9, logLikelihood: -2898594.609084
+
+[00:07:26 -2948838.601312] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:07:26 -2948838.601312] Initial branch length optimization
+[00:07:26 -2910003.952326] Model parameter optimization (eps = 10.000000)
+[00:07:28 -2898869.789154] FAST spr round 1 (radius: 25)
+[00:07:35 -2898721.700113] FAST spr round 2 (radius: 25)
+[00:07:40 -2898701.489180] FAST spr round 3 (radius: 25)
+[00:07:43 -2898698.645100] Model parameter optimization (eps = 3.000000)
+[00:07:43 -2898698.333923] SLOW spr round 1 (radius: 7)
+[00:07:57 -2898696.828123] SLOW spr round 2 (radius: 14)
+[00:08:02 -2898696.828123] Model parameter optimization (eps = 0.100000)
+
+[00:08:02] ML tree search #10, logLikelihood: -2898696.827341
+
+[00:08:02 -2948972.514708] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:08:02 -2948972.514708] Initial branch length optimization
+[00:08:02 -2910268.397978] Model parameter optimization (eps = 10.000000)
+[00:08:04 -2898952.279380] FAST spr round 1 (radius: 25)
+[00:08:12 -2898703.956009] FAST spr round 2 (radius: 25)
+[00:08:16 -2898689.657958] FAST spr round 3 (radius: 25)
+[00:08:19 -2898676.409890] FAST spr round 4 (radius: 25)
+[00:08:22 -2898675.837691] Model parameter optimization (eps = 3.000000)
+[00:08:22 -2898675.765110] SLOW spr round 1 (radius: 7)
+[00:08:34 -2898675.765110] SLOW spr round 2 (radius: 14)
+[00:08:38 -2898675.765110] Model parameter optimization (eps = 0.100000)
+
+[00:08:39] ML tree search #11, logLikelihood: -2898675.763914
+
+[00:08:39 -2948882.315642] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:08:39 -2948882.315642] Initial branch length optimization
+[00:08:39 -2910109.400639] Model parameter optimization (eps = 10.000000)
+[00:08:40 -2898930.587096] FAST spr round 1 (radius: 25)
+[00:08:48 -2898756.154591] FAST spr round 2 (radius: 25)
+[00:08:53 -2898697.830828] FAST spr round 3 (radius: 25)
+[00:08:56 -2898697.405754] Model parameter optimization (eps = 3.000000)
+[00:08:56 -2898697.403332] SLOW spr round 1 (radius: 7)
+[00:09:10 -2898692.167545] SLOW spr round 2 (radius: 14)
+[00:09:15 -2898692.167545] Model parameter optimization (eps = 0.100000)
+
+[00:09:15] ML tree search #12, logLikelihood: -2898692.138947
+
+[00:09:15 -2949004.772759] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:09:15 -2949004.772759] Initial branch length optimization
+[00:09:15 -2910253.551308] Model parameter optimization (eps = 10.000000)
+[00:09:17 -2898864.948128] FAST spr round 1 (radius: 25)
+[00:09:24 -2898649.882966] FAST spr round 2 (radius: 25)
+[00:09:29 -2898642.161075] Model parameter optimization (eps = 3.000000)
+[00:09:29 -2898641.967451] SLOW spr round 1 (radius: 7)
+[00:09:43 -2898635.885191] SLOW spr round 2 (radius: 14)
+[00:09:47 -2898635.885191] Model parameter optimization (eps = 0.100000)
+
+[00:09:47] ML tree search #13, logLikelihood: -2898635.864505
+
+
+Optimized model parameters:
+
+   Partition 0: noname
+   Rate heterogeneity: FREE (2 cats, mean),  weights&rates: (0.999001,0.010614) (0.000999,990.386285) 
+   Base frequencies (ML): 0.234656 0.259359 0.265933 0.240052 
+   Substitution rates (ML): 1.000000 3.232468 0.708266 0.708266 3.232468 1.000000 
+
+
+Final LogLikelihood: -2897749.381389
+
+AIC score: 5795718.762778 / AICc score: 5795718.774532 / BIC score: 5797098.903258
+Free parameters (model + branch lengths): 110
+
+WARNING: Best ML tree contains 1 near-zero branches!
+
+Best ML tree with collapsed near-zero branches saved to: /home/togkousa/pasteur/workshop/tutorial/test.raxml.bestTreeCollapsed
+Best ML tree saved to: /home/togkousa/pasteur/workshop/tutorial/test.raxml.bestTree
+All ML trees saved to: /home/togkousa/pasteur/workshop/tutorial/test.raxml.mlTrees
+Optimized model saved to: /home/togkousa/pasteur/workshop/tutorial/test.raxml.bestModel
+
+Execution log saved to: /home/togkousa/pasteur/workshop/tutorial/test.raxml.log
+
+Analysis started: 03-Dec-2026 11:03:25 / finished: 03-Dec-2026 11:13:13
+
+Elapsed time: 587.512 seconds
+

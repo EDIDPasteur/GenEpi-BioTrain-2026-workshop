@@ -1,0 +1,138 @@
+
+RAxML-NG v. 2.0.4 released on 28.10.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Core(TM) Ultra 9 285H, 16 cores, 30 GB RAM (allocated: 8 physical cores)
+
+RAxML-NG was called at 03-Dec-2026 16:01:36 as follows:
+
+./raxml-ng/bin/raxml-ng --threads 4 --allfast --msa cluster_33_53.alignment.fasta.raxml.reduced.phy --model DNA --seed 0 --prefix test_fast --redo
+
+Analysis options:
+  run mode: Model selection + Tree with branch support (simplified) (Educated Bootstrap Guesser)
+  start tree(s): parsimony+SPR+BRLEN (1)
+  random seed: 0
+  tip-inner: OFF
+  pattern compression: ON
+  per-rate scalers: OFF
+  site repeats: ON
+  logLH epsilon: general: 10.000000, brlen-triplet: 1000.000000
+  stopping rule: KH - multiple testing correction
+  fast spr radius: AUTO
+  spr subtree cutoff: 1.000000
+  fast CLV updates: ON
+  branch lengths: proportional (ML estimate, algorithm: NR-FAST)
+  FreeRate optimization method: weights: Expectation-Maximization, rates: Brent
+  model selection information criterion: BIC
+  model selection heuristics: RHAS(ic-delta=0.000000, mode=only optimal) FreeRate 
+  model selection RHAS: I+R E I I+G  (FreeRate categories: 2-10)
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+WARNING: Running in REDO mode: existing checkpoints are ignored, and all result files will be overwritten!
+
+[00:00:00] Reading alignment from file: cluster_33_53.alignment.fasta.raxml.reduced.phy
+[00:00:00] Loaded alignment with 53 taxa and 2077616 sites
+
+Alignment comprises 1 partitions and 45591 patterns
+
+Partition 0: noname
+Model: GTR+FO+G4m
+Alignment sites / patterns: 2077616 / 45591
+Gaps: 1.19 %
+Invariant sites: 99.95 %
+
+
+NOTE: Binary MSA file updated: test_fast.raxml.rba
+
+[00:00:01] Generating 1 parsimony starting tree(s) with 53 taxa
+[00:00:01] Parallel parsimony: 1000 trees with 4 threads
+[00:00:13] Parallel parsimony: 200 trees with 4 threads
+
+Starting model selection with parsimony starting tree using 4 threads
+
+[00:00:19] [  4T] Evaluated model (  1/264) GTR+FO+I+R2   LogLH = -2897807.998710  BIC = 5797274.324827
+[00:00:21] [  4T] Evaluated model (  2/264) GTR+FO+I+R3   LogLH = -2897808.153147  BIC = 5797303.727164
+[00:00:22] [  4T] Evaluated model (  3/263) GTR+FO        LogLH = -2907004.643068  BIC = 5815623.973347
+[00:00:22] [  4T] Evaluated model (  4/263) GTR+FO+I      LogLH = -2901193.923158  BIC = 5804017.080259
+[00:00:24] [  4T] Evaluated model (  5/263) GTR+FO+I+G4   LogLH = -2899283.059237  BIC = 5800209.899150
+[00:00:25] [  4T] Evaluated model (  6/257) GTR+FE+I+R2   LogLH = -2900617.178716  BIC = 5802849.044644
+[00:00:25] [  4T] Evaluated model (  7/252) F81+FO+I+R2   LogLH = -2898291.577113  BIC = 5798168.747976
+[00:00:26] [  4T] Evaluated model (  8/247) F81+FE+I+R2   LogLH = -2901101.115820  BIC = 5803744.185194
+[00:00:26] [  4T] Evaluated model (  9/242) HKY+FO+I+R2   LogLH = -2897821.315792  BIC = 5797242.772065
+[00:00:27] [  4T] Evaluated model ( 10/237) HKY+FE+I+R2   LogLH = -2900634.374694  BIC = 5802825.249674
+[00:00:27] [  4T] Evaluated model ( 11/232) TN93+FO+I+R2  LogLH = -2897821.312002  BIC = 5797257.311215
+[00:00:28] [  4T] Evaluated model ( 12/227) TN93+FE+I+R2  LogLH = -2900634.361567  BIC = 5802839.770152
+[00:00:29] [  4T] Evaluated model ( 13/222) TPM1+FO+I+R2  LogLH = -2897811.898609  BIC = 5797238.484430
+[00:00:29] [  4T] Evaluated model ( 14/217) TPM1+FE+I+R2  LogLH = -2900625.471234  BIC = 5802821.989485
+[00:00:30] [  4T] Evaluated model ( 15/212) TPM2+FO+I+R2  LogLH = -2897820.127759  BIC = 5797254.942730
+[00:00:31] [  4T] Evaluated model ( 16/207) TPM2+FE+I+R2  LogLH = -2900630.555361  BIC = 5802832.157740
+[00:00:32] [  4T] Evaluated model ( 17/202) TPM3+FO+I+R2  LogLH = -2897820.224985  BIC = 5797255.137182
+[00:00:32] [  4T] Evaluated model ( 18/197) TPM3+FE+I+R2  LogLH = -2900631.929703  BIC = 5802834.906424
+[00:00:33] [  4T] Evaluated model ( 19/192) TIM1+FO+I+R2  LogLH = -2897811.894626  BIC = 5797253.023197
+[00:00:34] [  4T] Evaluated model ( 20/187) TIM1+FE+I+R2  LogLH = -2900625.458117  BIC = 5802836.509982
+[00:00:34] [  4T] Evaluated model ( 21/182) TIM2+FO+I+R2  LogLH = -2897820.123645  BIC = 5797269.481233
+[00:00:35] [  4T] Evaluated model ( 22/177) TIM2+FE+I+R2  LogLH = -2900630.542834  BIC = 5802846.679416
+[00:00:36] [  4T] Evaluated model ( 23/172) TIM3+FO+I+R2  LogLH = -2897820.221175  BIC = 5797269.676294
+[00:00:37] [  4T] Evaluated model ( 24/167) TIM3+FE+I+R2  LogLH = -2900631.915337  BIC = 5802849.424423
+[00:00:38] [  4T] Evaluated model ( 25/162) TVM+FO+I+R2   LogLH = -2897808.005652  BIC = 5797259.791980
+[00:00:38] [  4T] Evaluated model ( 26/157) TVM+FE+I+R2   LogLH = -2900617.191513  BIC = 5802834.523506
+
+Best model(s):
+Partition #0: K81+FO+I+R2 (LogLH = -2897811.898609  BIC = 5797238.484430)
+
+Model selection time: 38.845 seconds
+
+NOTE: Binary MSA file updated: test_fast.raxml.rba
+
+Parallelization scheme: 1 worker(s) x 4 thread(s)
+
+Parallel reduction/worker buffer size: 1 KB  / 0 KB
+
+[00:00:38] Data distribution: max. partitions/sites/weight per thread: 1 / 11398 / 91184
+[00:00:38] Data distribution: max. searches per worker: 1
+
+Starting ML tree search with 1 distinct starting trees
+
+[00:00:38 -2946655.170825] Heuristic: simplified, stopping rule: KH - multiple testing correction
+[00:00:38 -2946655.170825] Initial branch length optimization
+[00:00:39 -2908774.998218] Model parameter optimization (eps = 10.000000)
+[00:00:39 -2897811.916333] FAST spr round 1 (radius: 10)
+[00:00:44 -2897778.848759] Model parameter optimization (eps = 3.000000)
+[00:00:44 -2897778.828770] SLOW spr round 1 (radius: 10)
+[00:01:01 -2897749.694102] Model parameter optimization (eps = 0.100000)
+
+[00:01:01] ML tree search #1, logLikelihood: -2897749.676259
+
+
+Optimized model parameters:
+
+   Partition 0: noname
+   Rate heterogeneity: FREE (2 cats, mean),  weights&rates: (0.912895,0.000513) (0.087105,11.475080) 
+   P-inv (ML): 0.988524
+   Base frequencies (ML): 0.234655 0.259357 0.265926 0.240062 
+   Substitution rates (ML): 1.000000 3.244117 0.714165 0.714165 3.244117 1.000000 
+
+
+Final LogLikelihood: -2897749.676259
+
+AIC score: 5795721.352517 / AICc score: 5795721.364485 / BIC score: 5797114.039729
+Free parameters (model + branch lengths): 111
+
+WARNING: Best ML tree contains 2 near-zero branches!
+
+Best ML tree with collapsed near-zero branches saved to: /home/togkousa/pasteur/workshop/tutorial/test_fast.raxml.bestTreeCollapsed
+Best ML tree saved to: /home/togkousa/pasteur/workshop/tutorial/test_fast.raxml.bestTree
+Best ML tree with  support values saved to: /home/togkousa/pasteur/workshop/tutorial/test_fast.raxml.supportEBG
+Optimized model saved to: /home/togkousa/pasteur/workshop/tutorial/test_fast.raxml.bestModel
+
+Execution log saved to: /home/togkousa/pasteur/workshop/tutorial/test_fast.raxml.log
+
+Analysis started: 03-Dec-2026 16:01:36 / finished: 03-Dec-2026 16:02:38
+
+Elapsed time: 61.520 seconds
+

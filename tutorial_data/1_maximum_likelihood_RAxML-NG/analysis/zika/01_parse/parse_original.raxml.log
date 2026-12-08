@@ -1,0 +1,126 @@
+
+RAxML-NG v. 2.0.4 released on 28.10.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Core(TM) Ultra 9 285H, 16 cores, 30 GB RAM (allocated: 8 physical cores)
+
+RAxML-NG was called at 05-Dec-2026 18:23:28 as follows:
+
+./raxml-ng/bin/raxml-ng --threads 4 --parse --msa ZIKA/alignment.fasta --model GTR+G+I --seed 0 --prefix zika_results/parse_original
+
+Analysis options:
+  run mode: Alignment parsing and compression
+  start tree(s): 
+  random seed: 0
+  tip-inner: OFF
+  pattern compression: ON
+  per-rate scalers: OFF
+  site repeats: ON
+  logLH epsilon: general: 0.100000, brlen-triplet: 1000.000000
+  branch lengths: proportional (ML estimate, algorithm: NR-FAST)
+  FreeRate optimization method: AUTO
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+[00:00:00] Reading alignment from file: ZIKA/alignment.fasta
+[00:00:00] Loaded alignment with 704 taxa and 10820 sites
+
+WARNING: Fully undetermined columns found: 1
+
+WARNING: Sequences NatalRGN and Natal_RGN are exactly identical!
+WARNING: Sequences SG_007 and SG_014 are exactly identical!
+WARNING: Sequences SG_023 and SG_104 are exactly identical!
+WARNING: Sequences SG_029 and SG_032 are exactly identical!
+WARNING: Sequences SG_029 and SG_035 are exactly identical!
+WARNING: Sequences SG_029 and SG_040 are exactly identical!
+WARNING: Sequences SG_029 and SG_045 are exactly identical!
+WARNING: Sequences SG_029 and SG_048 are exactly identical!
+WARNING: Sequences SG_029 and SG_053 are exactly identical!
+WARNING: Sequences SG_029 and SG_054 are exactly identical!
+WARNING: Sequences SG_029 and SG_062 are exactly identical!
+WARNING: Sequences SG_029 and SG_065 are exactly identical!
+WARNING: Sequences SG_029 and SG_067 are exactly identical!
+WARNING: Sequences SG_031 and SG_072 are exactly identical!
+WARNING: Sequences SG_031 and SG_073 are exactly identical!
+WARNING: Sequences SG_031 and SG_075 are exactly identical!
+WARNING: Sequences SG_031 and SG_076 are exactly identical!
+WARNING: Sequences SG_031 and SG_077 are exactly identical!
+WARNING: Sequences SG_031 and SG_082 are exactly identical!
+WARNING: Sequences SG_031 and SG_083 are exactly identical!
+WARNING: Sequences SG_033 and SG_085 are exactly identical!
+WARNING: Sequences SG_033 and SG_116 are exactly identical!
+WARNING: Sequences SG_038 and SG_039 are exactly identical!
+WARNING: Sequences SG_038 and SG_090 are exactly identical!
+WARNING: Sequences SG_038 and SG_091 are exactly identical!
+WARNING: Sequences SG_038 and SG_101 are exactly identical!
+WARNING: Sequences SG_038 and SG_114 are exactly identical!
+WARNING: Sequences SG_041 and SG_069 are exactly identical!
+WARNING: Sequences SG_041 and SG_093 are exactly identical!
+WARNING: Sequences SG_058 and SG_061 are exactly identical!
+WARNING: Sequences SG_087 and SG_092 are exactly identical!
+WARNING: Sequences SG_087 and SG_094 are exactly identical!
+WARNING: Sequences SG_087 and SG_095 are exactly identical!
+WARNING: Sequences SG_087 and SG_098 are exactly identical!
+WARNING: Sequences SG_087 and SG_100 are exactly identical!
+WARNING: Sequences SG_087 and SG_102 are exactly identical!
+WARNING: Sequences SG_089 and SG_105 are exactly identical!
+WARNING: Sequences Haiti/0029/2014 and Haiti/0033/2014 are exactly identical!
+WARNING: Sequences Haiti/0029/2014 and Haiti/0036/2014 are exactly identical!
+WARNING: Sequences Haiti/0074/2014 and Haiti/0097/2014 are exactly identical!
+WARNING: Sequences SY01_2016 and CCMU01/2016 are exactly identical!
+WARNING: Sequences COL/FLR_00017/2015 and COL/FLR_00041/2015 are exactly identical!
+WARNING: Sequences COL/FLR_00019/2015 and COL/FLR_00020/2015 are exactly identical!
+WARNING: Sequences COL/FLR_00042/2015 and COL/FLR_00034/2015 are exactly identical!
+WARNING: Sequences COL/FLR_00042/2015 and COL/FLR_00036/2015 are exactly identical!
+WARNING: Sequences COL/FLR_00042/2015 and COL/FLR_00035/2015 are exactly identical!
+WARNING: Sequences BRA/2016/ZKV17Auri_2016_04_26 and BRA/2016/ZKV17Bsem_2016_05_03 are exactly identical!
+WARNING: Sequences BRA/2016/ZKV19Csem_2016_05_19 and BRA/2016/ZKV19Dsem_2016_05_24 are exactly identical!
+WARNING: Sequences Haiti/0011/2016 and Haiti/0375/2016 are exactly identical!
+WARNING: Sequences Haiti/0011/2016 and Haiti/0165/2016 are exactly identical!
+WARNING: Sequences Haiti/0011/2016 and Haiti/0866/2016 are exactly identical!
+WARNING: Sequences Homo_Sapiens/NIC/5604_CZB227/2016 and Homo_Sapiens/NIC/9261_CZB214/2016 are exactly identical!
+WARNING: Sequences V3 and V4 are exactly identical!
+WARNING: Sequences 13734_P and 13738_O are exactly identical!
+WARNING: Duplicate sequences found: 54
+
+NOTE: Duplicate sequences were removed, but will be regrafted into the final tree.
+
+NOTE: Reduced alignment (with duplicates and gap-only sites/taxa removed) 
+NOTE: was saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/parse_original.raxml.reduced.phy
+
+Alignment comprises 1 partitions and 3219 patterns
+
+Partition 0: noname
+Model: GTR+FO+I+G4m
+Alignment sites / patterns: 10819 / 3219
+Gaps: 1.07 %
+Invariant sites: 68.96 %
+
+
+[00:00:00] Adaptive mode: Predicting difficulty of the MSA ...
+[00:00:00] Parallel parsimony: 24 trees with 4 threads
+[00:00:00] Predicted difficulty: 0.60
+
+NOTE: Binary MSA file created: zika_results/parse_original.raxml.rba
+
+
+* Estimated memory requirements                : 511 MB
+
+* Recommended number of threads / MPI processes: 8
+
+Please note that numbers given above are rough estimates only. 
+Actual memory consumption and parallel performance on your system may differ!
+
+Alignment can be successfully read by RAxML-NG.
+
+
+Execution log saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/parse_original.raxml.log
+
+Analysis started: 05-Dec-2026 18:23:28 / finished: 05-Dec-2026 18:23:29
+
+Elapsed time: 0.865 seconds
+

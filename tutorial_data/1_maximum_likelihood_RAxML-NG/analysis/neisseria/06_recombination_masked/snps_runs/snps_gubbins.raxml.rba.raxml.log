@@ -1,0 +1,44 @@
+
+RAxML-NG v. 2.0.4 released on 28.10.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Core(TM) Ultra 9 285H, 16 cores, 30 GB RAM (allocated: 8 physical cores)
+
+RAxML-NG was called at 04-Dec-2026 16:21:36 as follows:
+
+/home/togkousa/pasteur/workshop/tutorial/raxml-ng/bin/raxml-ng --pythia --msa /home/togkousa/pasteur/workshop/tutorial/post-analysis/snps_gubbins.raxml.rba --seed 1 --redo
+
+Analysis options:
+  run mode: Phylogenetic difficulty prediction
+  start tree(s): 
+  random seed: 1
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (auto)
+
+WARNING: Running in REDO mode: existing checkpoints are ignored, and all result files will be overwritten!
+
+[00:00:00] Loading binary alignment from file: /home/togkousa/pasteur/workshop/tutorial/post-analysis/snps_gubbins.raxml.rba
+[00:00:00] Alignment comprises 53 taxa, 1 partitions and 461 patterns
+
+Partition 0: noname
+Model: GTR+FO+G4m
+Alignment sites / patterns: 499 / 461
+Gaps: 24.67 %
+Invariant sites: 0.00 %
+
+
+[00:00:00] Predicted difficulty: 0.65
+
+Pythia difficulty score: -1.00
+
+
+Execution log saved to: /home/togkousa/pasteur/workshop/tutorial/post-analysis/snps_gubbins.raxml.rba.raxml.log
+
+Analysis started: 04-Dec-2026 16:21:36 / finished: 04-Dec-2026 16:21:36
+
+Elapsed time: 0.001 seconds
+

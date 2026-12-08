@@ -1,0 +1,74 @@
+
+RAxML-NG v. 2.0.4 released on 28.10.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Core(TM) Ultra 9 285H, 16 cores, 30 GB RAM (allocated: 8 physical cores)
+
+RAxML-NG was called at 05-Dec-2026 18:06:20 as follows:
+
+../raxml-ng/bin/raxml-ng --parse --msa /tmp/claude-1000/s/956820811962/scratchpad/zika/rand3.fasta --model GTR+G --prefix /tmp/claude-1000/s/956820811962/scratchpad/zika/rand3 --seed 1 --threads 4
+
+Analysis options:
+  run mode: Alignment parsing and compression
+  start tree(s): 
+  random seed: 1
+  tip-inner: OFF
+  pattern compression: ON
+  per-rate scalers: OFF
+  site repeats: ON
+  logLH epsilon: general: 0.100000, brlen-triplet: 1000.000000
+  branch lengths: proportional (ML estimate, algorithm: NR-FAST)
+  FreeRate optimization method: AUTO
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+[00:00:00] Reading alignment from file: /tmp/claude-1000/s/956820811962/scratchpad/zika/rand3.fasta
+[00:00:00] Loaded alignment with 150 taxa and 10820 sites
+
+WARNING: Fully undetermined columns found: 11
+
+WARNING: Sequences SG_065 and SG_032 are exactly identical!
+WARNING: Sequences 13738_O and 13734_P are exactly identical!
+WARNING: Duplicate sequences found: 2
+
+NOTE: Duplicate sequences were removed, but will be regrafted into the final tree.
+
+NOTE: Reduced alignment (with duplicates and gap-only sites/taxa removed) 
+NOTE: was saved to: /tmp/claude-1000/s/956820811962/scratchpad/zika/rand3.raxml.reduced.phy
+
+Alignment comprises 1 partitions and 1329 patterns
+
+Partition 0: noname
+Model: GTR+FO+G4m
+Alignment sites / patterns: 10809 / 1329
+Gaps: 1.02 %
+Invariant sites: 83.23 %
+
+
+[00:00:00] Adaptive mode: Predicting difficulty of the MSA ...
+[00:00:00] Parallel parsimony: 24 trees with 4 threads
+[00:00:00] Predicted difficulty: 0.63
+
+NOTE: Binary MSA file created: /tmp/claude-1000/s/956820811962/scratchpad/zika/rand3.raxml.rba
+
+
+* Estimated memory requirements                : 48 MB
+
+* Recommended number of threads / MPI processes: 5
+
+Please note that numbers given above are rough estimates only. 
+Actual memory consumption and parallel performance on your system may differ!
+
+Alignment can be successfully read by RAxML-NG.
+
+
+Execution log saved to: /tmp/claude-1000/s/956820811962/scratchpad/zika/rand3.raxml.log
+
+Analysis started: 05-Dec-2026 18:06:20 / finished: 05-Dec-2026 18:06:20
+
+Elapsed time: 0.039 seconds
+

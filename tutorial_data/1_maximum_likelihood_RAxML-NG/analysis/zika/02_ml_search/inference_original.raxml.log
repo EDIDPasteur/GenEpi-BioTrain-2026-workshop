@@ -1,0 +1,328 @@
+
+RAxML-NG v. 2.0.4 released on 28.10.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Core(TM) Ultra 9 285H, 16 cores, 30 GB RAM (allocated: 8 physical cores)
+
+RAxML-NG was called at 05-Dec-2026 18:34:26 as follows:
+
+./raxml-ng/bin/raxml-ng --threads 4 --msa ZIKA/alignment.fasta --model GTR+G+I --seed 0 --prefix zika_results/inference_original --extra seq-dup-regraft
+
+Analysis options:
+  run mode: ML tree search (adaptive)
+  start tree(s): adaptive
+  random seed: 0
+  tip-inner: OFF
+  pattern compression: ON
+  per-rate scalers: OFF
+  site repeats: ON
+  logLH epsilon: general: 10.000000, brlen-triplet: 1000.000000
+  stopping rule: OFF
+  fast spr radius: AUTO
+  spr subtree cutoff: 1.000000
+  fast CLV updates: ON
+  branch lengths: proportional (ML estimate, algorithm: NR-FAST)
+  FreeRate optimization method: AUTO
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+[00:00:00] Reading alignment from file: ZIKA/alignment.fasta
+[00:00:00] Loaded alignment with 704 taxa and 10820 sites
+
+WARNING: Fully undetermined columns found: 1
+
+WARNING: Sequences NatalRGN and Natal_RGN are exactly identical!
+WARNING: Sequences SG_007 and SG_014 are exactly identical!
+WARNING: Sequences SG_023 and SG_104 are exactly identical!
+WARNING: Sequences SG_029 and SG_032 are exactly identical!
+WARNING: Sequences SG_029 and SG_035 are exactly identical!
+WARNING: Sequences SG_029 and SG_040 are exactly identical!
+WARNING: Sequences SG_029 and SG_045 are exactly identical!
+WARNING: Sequences SG_029 and SG_048 are exactly identical!
+WARNING: Sequences SG_029 and SG_053 are exactly identical!
+WARNING: Sequences SG_029 and SG_054 are exactly identical!
+WARNING: Sequences SG_029 and SG_062 are exactly identical!
+WARNING: Sequences SG_029 and SG_065 are exactly identical!
+WARNING: Sequences SG_029 and SG_067 are exactly identical!
+WARNING: Sequences SG_031 and SG_072 are exactly identical!
+WARNING: Sequences SG_031 and SG_073 are exactly identical!
+WARNING: Sequences SG_031 and SG_075 are exactly identical!
+WARNING: Sequences SG_031 and SG_076 are exactly identical!
+WARNING: Sequences SG_031 and SG_077 are exactly identical!
+WARNING: Sequences SG_031 and SG_082 are exactly identical!
+WARNING: Sequences SG_031 and SG_083 are exactly identical!
+WARNING: Sequences SG_033 and SG_085 are exactly identical!
+WARNING: Sequences SG_033 and SG_116 are exactly identical!
+WARNING: Sequences SG_038 and SG_039 are exactly identical!
+WARNING: Sequences SG_038 and SG_090 are exactly identical!
+WARNING: Sequences SG_038 and SG_091 are exactly identical!
+WARNING: Sequences SG_038 and SG_101 are exactly identical!
+WARNING: Sequences SG_038 and SG_114 are exactly identical!
+WARNING: Sequences SG_041 and SG_069 are exactly identical!
+WARNING: Sequences SG_041 and SG_093 are exactly identical!
+WARNING: Sequences SG_058 and SG_061 are exactly identical!
+WARNING: Sequences SG_087 and SG_092 are exactly identical!
+WARNING: Sequences SG_087 and SG_094 are exactly identical!
+WARNING: Sequences SG_087 and SG_095 are exactly identical!
+WARNING: Sequences SG_087 and SG_098 are exactly identical!
+WARNING: Sequences SG_087 and SG_100 are exactly identical!
+WARNING: Sequences SG_087 and SG_102 are exactly identical!
+WARNING: Sequences SG_089 and SG_105 are exactly identical!
+WARNING: Sequences Haiti/0029/2014 and Haiti/0033/2014 are exactly identical!
+WARNING: Sequences Haiti/0029/2014 and Haiti/0036/2014 are exactly identical!
+WARNING: Sequences Haiti/0074/2014 and Haiti/0097/2014 are exactly identical!
+WARNING: Sequences SY01_2016 and CCMU01/2016 are exactly identical!
+WARNING: Sequences COL/FLR_00017/2015 and COL/FLR_00041/2015 are exactly identical!
+WARNING: Sequences COL/FLR_00019/2015 and COL/FLR_00020/2015 are exactly identical!
+WARNING: Sequences COL/FLR_00042/2015 and COL/FLR_00034/2015 are exactly identical!
+WARNING: Sequences COL/FLR_00042/2015 and COL/FLR_00036/2015 are exactly identical!
+WARNING: Sequences COL/FLR_00042/2015 and COL/FLR_00035/2015 are exactly identical!
+WARNING: Sequences BRA/2016/ZKV17Auri_2016_04_26 and BRA/2016/ZKV17Bsem_2016_05_03 are exactly identical!
+WARNING: Sequences BRA/2016/ZKV19Csem_2016_05_19 and BRA/2016/ZKV19Dsem_2016_05_24 are exactly identical!
+WARNING: Sequences Haiti/0011/2016 and Haiti/0375/2016 are exactly identical!
+WARNING: Sequences Haiti/0011/2016 and Haiti/0165/2016 are exactly identical!
+WARNING: Sequences Haiti/0011/2016 and Haiti/0866/2016 are exactly identical!
+WARNING: Sequences Homo_Sapiens/NIC/5604_CZB227/2016 and Homo_Sapiens/NIC/9261_CZB214/2016 are exactly identical!
+WARNING: Sequences V3 and V4 are exactly identical!
+WARNING: Sequences 13734_P and 13738_O are exactly identical!
+WARNING: Duplicate sequences found: 54
+
+NOTE: Duplicate sequences were removed, but will be regrafted into the final tree.
+
+NOTE: Reduced alignment (with duplicates and gap-only sites/taxa removed) 
+NOTE: was saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/inference_original.raxml.reduced.phy
+
+Alignment comprises 1 partitions and 3219 patterns
+
+Partition 0: noname
+Model: GTR+FO+I+G4m
+Alignment sites / patterns: 10819 / 3219
+Gaps: 1.07 %
+Invariant sites: 68.96 %
+
+
+[00:00:00] Adaptive mode: Predicting difficulty of the MSA ...
+[00:00:00] Parallel parsimony: 24 trees with 4 threads
+[00:00:01] Predicted difficulty: 0.60
+
+NOTE: Binary MSA file created: zika_results/inference_original.raxml.rba
+
+[00:00:01] Generating 4 random starting tree(s) with 650 taxa
+[00:00:01] Generating 9 parsimony starting tree(s) with 650 taxa
+Parallelization scheme: 1 worker(s) x 4 thread(s)
+
+Parallel reduction/worker buffer size: 1 KB  / 0 KB
+
+[00:00:01] Data distribution: max. partitions/sites/weight per thread: 1 / 805 / 12880
+[00:00:01] Data distribution: max. searches per worker: 13
+
+Starting ML tree search with 13 distinct starting trees
+
+[00:00:01 -250311.219653] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:00:01 -250311.219653] Initial branch length optimization
+[00:00:01 -173724.506298] Model parameter optimization (eps = 10.000000)
+[00:00:05 -145704.785436] FAST spr round 1 (radius: 25)
+[00:01:16 -80384.052000] FAST spr round 2 (radius: 25)
+[00:01:41 -71302.677337] FAST spr round 3 (radius: 25)
+[00:01:54 -70129.402776] FAST spr round 4 (radius: 25)
+[00:02:02 -69553.142644] FAST spr round 5 (radius: 25)
+[00:02:09 -69525.086375] FAST spr round 6 (radius: 25)
+[00:02:14 -69517.867297] Model parameter optimization (eps = 3.000000)
+[00:02:18 -68089.358486] SLOW spr round 1 (radius: 7)
+[00:02:44 -68063.877648] SLOW spr round 2 (radius: 7)
+[00:03:03 -68061.031689] SLOW spr round 3 (radius: 14)
+[00:03:18 -68061.031560] Model parameter optimization (eps = 0.100000)
+
+[00:03:19] ML tree search #1, logLikelihood: -68056.910921
+
+[00:03:19 -249515.520847] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:03:19 -249515.520847] Initial branch length optimization
+[00:03:20 -173487.268379] Model parameter optimization (eps = 10.000000)
+[00:03:23 -145561.949594] FAST spr round 1 (radius: 25)
+[00:04:15 -85366.281761] FAST spr round 2 (radius: 25)
+[00:04:40 -71580.994004] FAST spr round 3 (radius: 25)
+[00:04:53 -70263.984644] FAST spr round 4 (radius: 25)
+[00:05:01 -69497.712142] FAST spr round 5 (radius: 25)
+[00:05:07 -69496.016167] Model parameter optimization (eps = 3.000000)
+[00:05:11 -68064.213414] SLOW spr round 1 (radius: 7)
+[00:05:37 -68055.701379] SLOW spr round 2 (radius: 14)
+[00:06:01 -68055.526659] Model parameter optimization (eps = 0.100000)
+
+[00:06:03] ML tree search #2, logLikelihood: -68051.469811
+
+[00:06:03 -249537.484262] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:06:03 -249537.484262] Initial branch length optimization
+[00:06:03 -173526.308102] Model parameter optimization (eps = 10.000000)
+[00:06:06 -145657.397481] FAST spr round 1 (radius: 25)
+[00:07:05 -84397.154013] FAST spr round 2 (radius: 25)
+[00:07:30 -72568.512934] FAST spr round 3 (radius: 25)
+[00:07:43 -69512.941561] FAST spr round 4 (radius: 25)
+[00:07:51 -69485.873084] FAST spr round 5 (radius: 25)
+[00:07:58 -69485.864581] Model parameter optimization (eps = 3.000000)
+[00:08:01 -68070.134314] SLOW spr round 1 (radius: 7)
+[00:08:28 -68051.567377] SLOW spr round 2 (radius: 7)
+[00:08:48 -68051.499906] SLOW spr round 3 (radius: 14)
+[00:09:03 -68048.779944] Model parameter optimization (eps = 0.100000)
+
+[00:09:05] ML tree search #3, logLikelihood: -68044.798969
+
+[00:09:05 -248676.760992] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:09:05 -248676.760992] Initial branch length optimization
+[00:09:05 -172938.189253] Model parameter optimization (eps = 10.000000)
+[00:09:08 -145436.815545] FAST spr round 1 (radius: 25)
+[00:10:08 -80380.782576] FAST spr round 2 (radius: 25)
+[00:10:32 -70471.680124] FAST spr round 3 (radius: 25)
+[00:10:45 -69496.524844] FAST spr round 4 (radius: 25)
+[00:10:53 -69466.470496] FAST spr round 5 (radius: 25)
+[00:10:59 -69460.358038] Model parameter optimization (eps = 3.000000)
+[00:11:03 -68059.065995] SLOW spr round 1 (radius: 7)
+[00:11:30 -68049.089614] SLOW spr round 2 (radius: 14)
+[00:11:55 -68049.089546] Model parameter optimization (eps = 0.100000)
+
+[00:11:57] ML tree search #4, logLikelihood: -68045.096151
+
+[00:11:57 -81491.463419] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:11:57 -81491.463419] Initial branch length optimization
+[00:11:57 -73294.586992] Model parameter optimization (eps = 10.000000)
+[00:11:59 -68172.134485] FAST spr round 1 (radius: 25)
+[00:12:47 -68061.928854] FAST spr round 2 (radius: 25)
+[00:13:22 -68055.198289] Model parameter optimization (eps = 3.000000)
+[00:13:22 -68054.541929] SLOW spr round 1 (radius: 7)
+[00:13:49 -68052.915843] SLOW spr round 2 (radius: 14)
+[00:14:15 -68052.490846] Model parameter optimization (eps = 0.100000)
+
+[00:14:15] ML tree search #5, logLikelihood: -68052.241947
+
+[00:14:15 -81566.739168] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:14:15 -81566.739168] Initial branch length optimization
+[00:14:16 -73351.258418] Model parameter optimization (eps = 10.000000)
+[00:14:19 -68234.641651] FAST spr round 1 (radius: 25)
+[00:15:09 -68068.123927] FAST spr round 2 (radius: 25)
+[00:15:42 -68058.738188] Model parameter optimization (eps = 3.000000)
+[00:15:43 -68057.950779] SLOW spr round 1 (radius: 7)
+[00:16:09 -68049.676125] SLOW spr round 2 (radius: 14)
+[00:16:35 -68048.617071] Model parameter optimization (eps = 0.100000)
+
+[00:16:36] ML tree search #6, logLikelihood: -68048.224678
+
+[00:16:36 -81552.309275] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:16:36 -81552.309275] Initial branch length optimization
+[00:16:36 -73345.891099] Model parameter optimization (eps = 10.000000)
+[00:16:39 -68223.870511] FAST spr round 1 (radius: 25)
+[00:17:27 -68066.152019] FAST spr round 2 (radius: 25)
+[00:17:57 -68055.343876] FAST spr round 3 (radius: 25)
+[00:18:14 -68053.722182] Model parameter optimization (eps = 3.000000)
+[00:18:15 -68053.042631] SLOW spr round 1 (radius: 7)
+[00:18:41 -68050.641566] SLOW spr round 2 (radius: 14)
+[00:19:06 -68049.436255] Model parameter optimization (eps = 0.100000)
+
+[00:19:06] ML tree search #7, logLikelihood: -68049.174375
+
+[00:19:06 -81528.430535] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:19:06 -81528.430535] Initial branch length optimization
+[00:19:07 -73348.211880] Model parameter optimization (eps = 10.000000)
+[00:19:09 -68238.022890] FAST spr round 1 (radius: 25)
+[00:20:00 -68078.353955] FAST spr round 2 (radius: 25)
+[00:20:32 -68063.861754] FAST spr round 3 (radius: 25)
+[00:20:49 -68062.635196] Model parameter optimization (eps = 3.000000)
+[00:20:50 -68061.940560] SLOW spr round 1 (radius: 7)
+[00:21:17 -68057.595229] SLOW spr round 2 (radius: 14)
+[00:21:42 -68054.658235] Model parameter optimization (eps = 0.100000)
+
+[00:21:42] ML tree search #8, logLikelihood: -68054.361103
+
+[00:21:42 -81554.941185] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:21:42 -81554.941185] Initial branch length optimization
+[00:21:42 -73364.610067] Model parameter optimization (eps = 10.000000)
+[00:21:44 -68274.581259] FAST spr round 1 (radius: 25)
+[00:22:31 -68079.638689] FAST spr round 2 (radius: 25)
+[00:23:02 -68069.071414] FAST spr round 3 (radius: 25)
+[00:23:19 -68059.970473] Model parameter optimization (eps = 3.000000)
+[00:23:20 -68058.474579] SLOW spr round 1 (radius: 7)
+[00:23:46 -68049.484906] SLOW spr round 2 (radius: 14)
+[00:24:10 -68044.735214] Model parameter optimization (eps = 0.100000)
+
+[00:24:11] ML tree search #9, logLikelihood: -68044.369357
+
+[00:24:11 -81509.090501] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:24:11 -81509.090501] Initial branch length optimization
+[00:24:11 -73333.762867] Model parameter optimization (eps = 10.000000)
+[00:24:14 -68205.261141] FAST spr round 1 (radius: 25)
+[00:25:04 -68083.780711] FAST spr round 2 (radius: 25)
+[00:25:38 -68059.931689] FAST spr round 3 (radius: 25)
+[00:25:56 -68059.912714] Model parameter optimization (eps = 3.000000)
+[00:25:57 -68059.338609] SLOW spr round 1 (radius: 7)
+[00:26:24 -68051.841723] SLOW spr round 2 (radius: 14)
+[00:26:49 -68051.841333] Model parameter optimization (eps = 0.100000)
+
+[00:26:50] ML tree search #10, logLikelihood: -68051.454155
+
+[00:26:50 -81499.699950] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:26:50 -81499.699950] Initial branch length optimization
+[00:26:50 -73304.159762] Model parameter optimization (eps = 10.000000)
+[00:26:53 -68180.631167] FAST spr round 1 (radius: 25)
+[00:27:41 -68052.459573] FAST spr round 2 (radius: 25)
+[00:28:13 -68050.053958] Model parameter optimization (eps = 3.000000)
+[00:28:13 -68049.409143] SLOW spr round 1 (radius: 7)
+[00:28:40 -68046.004373] SLOW spr round 2 (radius: 14)
+[00:29:05 -68045.990278] Model parameter optimization (eps = 0.100000)
+
+[00:29:05] ML tree search #11, logLikelihood: -68045.646373
+
+[00:29:05 -81451.475515] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:29:05 -81451.475515] Initial branch length optimization
+[00:29:06 -73285.664167] Model parameter optimization (eps = 10.000000)
+[00:29:08 -68177.655078] FAST spr round 1 (radius: 25)
+[00:29:56 -68057.457164] FAST spr round 2 (radius: 25)
+[00:30:28 -68054.531876] Model parameter optimization (eps = 3.000000)
+[00:30:28 -68053.879512] SLOW spr round 1 (radius: 7)
+[00:30:55 -68044.633182] SLOW spr round 2 (radius: 14)
+[00:31:20 -68044.622278] Model parameter optimization (eps = 0.100000)
+
+[00:31:21] ML tree search #12, logLikelihood: -68044.221364
+
+[00:31:21 -81487.649845] Heuristic: adaptive, stopping rules: off, epsilon = 10.000000
+[00:31:21 -81487.649845] Initial branch length optimization
+[00:31:21 -73294.298533] Model parameter optimization (eps = 10.000000)
+[00:31:24 -68173.374940] FAST spr round 1 (radius: 25)
+[00:32:10 -68060.189938] FAST spr round 2 (radius: 25)
+[00:32:42 -68056.812677] Model parameter optimization (eps = 3.000000)
+[00:32:42 -68056.122250] SLOW spr round 1 (radius: 7)
+[00:33:08 -68045.501534] SLOW spr round 2 (radius: 7)
+[00:33:28 -68045.483807] SLOW spr round 3 (radius: 14)
+[00:33:43 -68045.472340] Model parameter optimization (eps = 0.100000)
+
+[00:33:43] ML tree search #13, logLikelihood: -68045.210455
+
+
+Optimized model parameters:
+
+   Partition 0: noname
+   Rate heterogeneity: GAMMA (4 cats, mean),  alpha: 0.826812 (ML),  weights&rates: (0.250000,0.101250) (0.250000,0.417709) (0.250000,0.964116) (0.250000,2.516925) 
+   P-inv (ML): 0.372472
+   Base frequencies (ML): 0.268415 0.229883 0.296117 0.205584 
+   Substitution rates (ML): 1.006349 7.512393 1.304227 0.405366 22.790295 1.000000 
+
+
+Final LogLikelihood: -68044.221364
+
+AIC score: 138702.442727 / AICc score: 139061.933002 / BIC score: 148229.243006
+Free parameters (model + branch lengths): 1307
+
+WARNING: Best ML tree contains 303 near-zero branches!
+
+Best ML tree with collapsed near-zero branches saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/inference_original.raxml.bestTreeCollapsed
+Best ML tree saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/inference_original.raxml.bestTree
+All ML trees saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/inference_original.raxml.mlTrees
+Optimized model saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/inference_original.raxml.bestModel
+
+Execution log saved to: /home/togkousa/pasteur/workshop/tutorial/zika_results/inference_original.raxml.log
+
+Analysis started: 05-Dec-2026 18:34:26 / finished: 05-Dec-2026 19:08:10
+
+Elapsed time: 2023.812 seconds
+
