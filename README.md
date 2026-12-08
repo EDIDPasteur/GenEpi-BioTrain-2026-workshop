@@ -93,6 +93,6 @@ Tutorials are in bold.
 | 13h00-13h40 | Epipulse data sharing | Priyanka Nannapaneni |
 | 13h40-14h15 | 10. Recombination and extrachromosomal elements | Sebastian Duchene, Jordi Sevilla-Fortuny |
 | 14h15-14h30 | Coffee break | |
-| 14h30-16h00 | **Tutorial 7**: [recombination removal with Gubbins](tutorial_data/7_recomb_gubbins/) | Jordi Sevilla-Fortuny |
-| 16h00-16h25 | 15. Public health interpretations: virus analyses | Etienne Simon-Loriere |
-| 16h25-16h50 | Wrap-up, evaluation and Q&A | All |
+| 14h30-15h50 | **Tutorial 7**: [recombination removal with Gubbins](tutorial_data/7_recomb_gubbins/) | Jordi Sevilla-Fortuny |
+| 15h50-16h15 | 15. Public health interpretations: virus analyses | Etienne Simon-Loriere |
+| 16h15-16h40 | Wrap-up, evaluation and Q&A | All |
