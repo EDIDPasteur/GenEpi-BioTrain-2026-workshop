@@ -91,9 +91,9 @@ Tutorials are in bold.
 | 10h30-10h55 | 13. [Structured models](lectures/phyloworkshop_lecture_13_JSF.html) | Jordi Sevilla-Fortuny |
 | 10h55-12h10 | **Tutorial 6**: [phylogeography in BEAST2](tutorial_data/6_phylogeography_in_beast/) ([slides](tutorial_data/6_phylogeography_in_beast/phyloworkshop_tutorial_6.html)) | Sebastian Duchene, Etienne Simon-Loriere |
 | 12h10-12h45 | 14. Recombination and extrachromosomal elements | Sebastian Duchene, Jordi Sevilla-Fortuny |
-| 12h45-13h30 | Lunch | |
-| 13h30-14h50 | **Tutorial 7**: [recombination removal with Gubbins](tutorial_data/7_recomb_gubbins/) | Jordi Sevilla-Fortuny |
-| 14h50-15h05 | Coffee break | |
-| 15h05-15h30 | 15. Public health interpretations: virus analyses | Etienne Simon-Loriere |
-| 15h30-15h50 | 16. Public health interpretations: bacterial analyses | Sebastian Duchene |
-| 15h50-16h15 | Wrap-up, evaluation and Q&A | All |
+| 12h45-13h50 | Lunch | |
+| 13h50-15h10 | **Tutorial 7**: [recombination removal with Gubbins](tutorial_data/7_recomb_gubbins/) | Jordi Sevilla-Fortuny |
+| 15h10-15h25 | Coffee break | |
+| 15h25-15h45 | 15. Public health interpretations: bacterial analyses | Sebastian Duchene |
+| 15h45-16h10 | 16. Public health interpretations: virus analyses | Etienne Simon-Loriere |
+| 16h10-16h35 | Wrap-up, evaluation and Q&A | All |
