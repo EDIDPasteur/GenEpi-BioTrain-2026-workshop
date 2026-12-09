@@ -18,7 +18,7 @@ Topics:
 - Epidemiological, phylogeographic and structured models
 - Recombination and extrachromosomal elements: to remove or to model?
 - Using agentic AI tools from the command line to set up phylodynamic models
-- Interpreting results for public health in viral analyses
+- Interpreting results for public health, for viral and for bacterial analyses
 
 Software:
 
@@ -41,7 +41,7 @@ Lecturers: Sebastian Duchene, Etienne Simon-Loriere, Julia Kende, John H Tay, Jo
 | Path | Contents |
 |---|---|
 | [`tutorial_data/`](tutorial_data/) | Data and pre-cooked BEAST2 runs for Tutorials [1](tutorial_data/1_maximum_likelihood_RAxML-NG/), [2](tutorial_data/2_a_tour_of_beast/), [3](tutorial_data/3_setting_up_a_molecular_clock_in_beast/), [4](tutorial_data/4_comparing_coal_bd/), [5](tutorial_data/5_agentic_beast/),  [6](tutorial_data/6_phylogeography_in_beast/) and [7](tutorial_data/7_recomb_gubbins/) |
-| [`lectures/`](lectures/) | Lecture slides as self-contained HTML (download and open in a browser): Lectures [1](lectures/phyloworkshop_lecture_1.html), [3](lectures/phyloworkshop_lecture_3_JSF.html), [4](lectures/phyloworkshop_lecture_4.html), [7](lectures/phyloworkshop_lecture_7_Bayesian_paradigm.pdf), [9](lectures/phyloworkshop_lecture_9_Epidemiological_Models.pdf) and [11](lectures/phyloworkshop_lecture_11.html) |
+| [`lectures/`](lectures/) | Lecture slides (HTML is self-contained: download and open in a browser): Lectures [1](lectures/phyloworkshop_lecture_1.html), [3](lectures/phyloworkshop_lecture_3_JSF.html), [4](lectures/phyloworkshop_lecture_4.html), [5](lectures/phyloworkshop_lecture_5_SoftwareOverview.pptx), [7](lectures/phyloworkshop_lecture_7_Bayesian_paradigm.pdf), [9](lectures/phyloworkshop_lecture_9_Epidemiological_Models.pdf), [10](lectures/phyloworkshop_lecture_10_AgenticCoding.pptx) and [11](lectures/phyloworkshop_lecture_11.html) |
 | [`workshop_docker.zip`](workshop_docker.zip) | Dockerfile and start-up scripts for the course software environment |
 
 ### Detailed program overview
@@ -58,7 +58,7 @@ Tutorials are in bold.
 | 10h20-10h50 | 3. [Sequence alignment and quality in bacteria](lectures/phyloworkshop_lecture_3_JSF.html) | Jordi Sevilla-Fortuny |
 | 10h50-11h05 | Coffee break | |
 | 11h05-11h35 | 4. [Metadata and other evolutionary processes](lectures/phyloworkshop_lecture_4.html) | Sebastian Duchene |
-| 11h35-12h00 | 5. Software overview | John H Tay |
+| 11h35-12h00 | 5. [Software overview](lectures/phyloworkshop_lecture_5_SoftwareOverview.pptx) | John H Tay |
 | 12h00-13h00 | Lunch | |
 | 13h00-13h35 | 6. Maximum likelihood and substitution models | Anastasios Togkousidis |
 | 13h35-15h05 | **Tutorial 1**: [estimating a tree with RAxML-NG](tutorial_data/1_maximum_likelihood_RAxML-NG/) | Anastasios Togkousidis |
@@ -77,22 +77,23 @@ Tutorials are in bold.
 | 12h05-13h00 | Lunch | |
 | 13h00-14h30 | **Tutorial 4**: [comparing coalescent and birth-death tree priors in BEAST2](tutorial_data/4_comparing_coal_bd/) | Jordi Sevilla-Fortuny, Julia Kende |
 | 14h30-14h45 | Coffee break | |
-| 14h45-15h15 | 10. Agentic tools (lecture and demo) | John H Tay |
+| 14h45-15h15 | 10. [Agentic tools (lecture and demo)](lectures/phyloworkshop_lecture_10_AgenticCoding.pptx) | John H Tay |
 | 15h15-16h15 | **Tutorial 5**: [setting up the CLI for agentic tools, and setting up a BEAST2 XML](tutorial_data/5_agentic_beast/) | John H Tay |
 
 #### Wednesday 9 December
 
 | Time | Activity | Lecturer |
 |---|---|---|
-| 09h00-09h15 | 11. [Scalability (short lecture)](lectures/phyloworkshop_lecture_11.html) | Sebastian Duchene |
-| 09h15-09h50 | 12. Discrete and continuous phylogeography | Anastasios Togkousidis |
-| 09h50-10h30 | 13. Structured models | Julia Kende, Jordi Sevilla-Fortuny |
-| 10h30-10h45 | Coffee break | |
-| 10h45-12h15 | **Tutorial 6**: [phylogeography in BEAST2](tutorial_data/6_phylogeography_in_beast/) ([slides](tutorial_data/6_phylogeography_in_beast/phyloworkshop_tutorial_6.html)) | Sebastian Duchene, Etienne Simon-Loriere |
-| 12h15-13h00 | Lunch | |
-| 13h00-13h40 | Epipulse data sharing | Priyanka Nannapaneni |
-| 13h40-14h15 | 14. Recombination and extrachromosomal elements | Sebastian Duchene, Jordi Sevilla-Fortuny |
-| 14h15-14h30 | Coffee break | |
-| 14h30-15h50 | **Tutorial 7**: [recombination removal with Gubbins](tutorial_data/7_recomb_gubbins/) | Jordi Sevilla-Fortuny |
-| 15h50-16h15 | 15. Public health interpretations: virus analyses | Etienne Simon-Loriere |
-| 16h15-16h40 | Wrap-up, evaluation and Q&A | All |
+| 08h30-09h10 | Epipulse data sharing | Priyanka Nannapaneni |
+| 09h10-09h25 | 11. [Scalability (short lecture)](lectures/phyloworkshop_lecture_11.html) | Sebastian Duchene |
+| 09h25-10h00 | 12. Discrete and continuous phylogeography | Anastasios Togkousidis |
+| 10h00-10h25 | 13. Structured models | Jordi Sevilla-Fortuny |
+| 10h25-10h40 | Coffee break | |
+| 10h40-12h10 | **Tutorial 6**: [phylogeography in BEAST2](tutorial_data/6_phylogeography_in_beast/) ([slides](tutorial_data/6_phylogeography_in_beast/phyloworkshop_tutorial_6.html)) | Sebastian Duchene, Etienne Simon-Loriere |
+| 12h10-12h45 | 14. Recombination and extrachromosomal elements | Sebastian Duchene, Jordi Sevilla-Fortuny |
+| 12h45-13h30 | Lunch | |
+| 13h30-14h50 | **Tutorial 7**: [recombination removal with Gubbins](tutorial_data/7_recomb_gubbins/) | Jordi Sevilla-Fortuny |
+| 14h50-15h05 | Coffee break | |
+| 15h05-15h30 | 15. Public health interpretations: virus analyses | Etienne Simon-Loriere |
+| 15h30-15h50 | 16. Public health interpretations: bacterial analyses | Sebastian Duchene |
+| 15h50-16h15 | Wrap-up, evaluation and Q&A | All |
