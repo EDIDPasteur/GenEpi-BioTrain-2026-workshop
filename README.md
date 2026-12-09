@@ -41,7 +41,7 @@ Lecturers: Sebastian Duchene, Etienne Simon-Loriere, Julia Kende, John H Tay, Jo
 | Path | Contents |
 |---|---|
 | [`tutorial_data/`](tutorial_data/) | Data and pre-cooked BEAST2 runs for Tutorials [1](tutorial_data/1_maximum_likelihood_RAxML-NG/), [2](tutorial_data/2_a_tour_of_beast/), [3](tutorial_data/3_setting_up_a_molecular_clock_in_beast/), [4](tutorial_data/4_comparing_coal_bd/), [5](tutorial_data/5_agentic_beast/),  [6](tutorial_data/6_phylogeography_in_beast/) and [7](tutorial_data/7_recomb_gubbins/) |
-| [`lectures/`](lectures/) | Lecture slides (HTML is self-contained: download and open in a browser): Lectures [1](lectures/phyloworkshop_lecture_1.html), [3](lectures/phyloworkshop_lecture_3_JSF.html), [4](lectures/phyloworkshop_lecture_4.html), [5](lectures/phyloworkshop_lecture_5_SoftwareOverview.pptx), [7](lectures/phyloworkshop_lecture_7_Bayesian_paradigm.pdf), [9](lectures/phyloworkshop_lecture_9_Epidemiological_Models.pdf), [10](lectures/phyloworkshop_lecture_10_AgenticCoding.pptx), [11](lectures/phyloworkshop_lecture_11.html) and [13](lectures/phyloworkshop_lecture_13_JSF.html) |
+| [`lectures/`](lectures/) | Lecture slides (HTML is self-contained: download and open in a browser): Lectures [1](lectures/phyloworkshop_lecture_1.html), [3](lectures/phyloworkshop_lecture_3_JSF.html), [4](lectures/phyloworkshop_lecture_4.html), [5](lectures/phyloworkshop_lecture_5_SoftwareOverview.pptx), [7](lectures/phyloworkshop_lecture_7_Bayesian_paradigm.pdf), [9](lectures/phyloworkshop_lecture_9_Epidemiological_Models.pdf), [10](lectures/phyloworkshop_lecture_10_AgenticCoding.pptx), [11](lectures/phyloworkshop_lecture_11.html), [13](lectures/phyloworkshop_lecture_13_JSF.html) and [14](lectures/phyloworkshop_lecture_14.html) |
 | [`workshop_docker.zip`](workshop_docker.zip) | Dockerfile and start-up scripts for the course software environment |
 
 ### Detailed program overview
@@ -90,7 +90,7 @@ Tutorials are in bold.
 | 10h00-10h30 | Coffee break | |
 | 10h30-10h55 | 13. [Structured models](lectures/phyloworkshop_lecture_13_JSF.html) | Jordi Sevilla-Fortuny |
 | 10h55-12h10 | **Tutorial 6**: [phylogeography in BEAST2](tutorial_data/6_phylogeography_in_beast/) ([slides](tutorial_data/6_phylogeography_in_beast/phyloworkshop_tutorial_6.html)) | Sebastian Duchene, Etienne Simon-Loriere |
-| 12h10-12h45 | 14. Recombination and extrachromosomal elements | Sebastian Duchene, Jordi Sevilla-Fortuny |
+| 12h10-12h45 | 14. [Recombination and extrachromosomal elements](lectures/phyloworkshop_lecture_14.html) | Sebastian Duchene, Jordi Sevilla-Fortuny |
 | 12h45-13h50 | Lunch | |
 | 13h50-15h10 | **Tutorial 7**: [recombination removal with Gubbins](tutorial_data/7_recomb_gubbins/) | Jordi Sevilla-Fortuny |
 | 15h10-15h25 | Coffee break | |
