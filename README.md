@@ -88,7 +88,7 @@ Tutorials are in bold.
 | 09h10-09h25 | 11. [Scalability (short lecture)](lectures/phyloworkshop_lecture_11.html) | Sebastian Duchene |
 | 09h25-10h00 | 12. Discrete and continuous phylogeography | Anastasios Togkousidis |
 | 10h00-10h30 | Coffee break | |
-| 10h30-10h55 | 13. Structured models | Jordi Sevilla-Fortuny |
+| 10h30-10h55 | 13. [Structured models](lectures/phyloworkshop_lecture_13_JSF.html) | Jordi Sevilla-Fortuny |
 | 10h55-12h10 | **Tutorial 6**: [phylogeography in BEAST2](tutorial_data/6_phylogeography_in_beast/) ([slides](tutorial_data/6_phylogeography_in_beast/phyloworkshop_tutorial_6.html)) | Sebastian Duchene, Etienne Simon-Loriere |
 | 12h10-12h45 | 14. Recombination and extrachromosomal elements | Sebastian Duchene, Jordi Sevilla-Fortuny |
 | 12h45-13h30 | Lunch | |
