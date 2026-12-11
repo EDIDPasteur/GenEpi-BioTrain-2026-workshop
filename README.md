@@ -54,13 +54,13 @@ Tutorials are in bold.
 |---|---|---|
 | 09h00-09h30 | Welcome by ECDC | Priyanka Nannapaneni |
 | 09h30-09h50 | 1. [Introduction: topics, tools to install, pathogens we will work on](lectures/phyloworkshop_lecture_1.html) | Sebastian Duchene |
-| 09h50-10h20 | 2. Sequence alignment and quality in viruses | Etienne Simon-Loriere |
+| 09h50-10h20 | 2. [Sequence alignment and quality in viruses](lectures/phyloworkshop_lecture_02_virus_databases_alignments.pdf) | Etienne Simon-Loriere |
 | 10h20-10h50 | 3. [Sequence alignment and quality in bacteria](lectures/phyloworkshop_lecture_3_JSF.html) | Jordi Sevilla-Fortuny |
 | 10h50-11h05 | Coffee break | |
 | 11h05-11h35 | 4. [Metadata and other evolutionary processes](lectures/phyloworkshop_lecture_4.html) | Sebastian Duchene |
 | 11h35-12h00 | 5. [Software overview](lectures/phyloworkshop_lecture_5_SoftwareOverview.pptx) | John H Tay |
 | 12h00-13h00 | Lunch | |
-| 13h00-13h35 | 6. Maximum likelihood and substitution models | Anastasios Togkousidis |
+| 13h00-13h35 | 6. [Maximum likelihood and substitution models](lectures/phyloworkshop_lecture_6_Anastasis_ML.pdf) | Anastasios Togkousidis |
 | 13h35-15h05 | **Tutorial 1**: [estimating a tree with RAxML-NG](tutorial_data/1_maximum_likelihood_RAxML-NG/) | Anastasios Togkousidis |
 | 15h05-15h20 | Coffee break | |
 | 15h20-16h00 | 7. [The Bayesian paradigm](lectures/phyloworkshop_lecture_7_Bayesian_paradigm.pdf) | Julia Kende |
@@ -70,7 +70,7 @@ Tutorials are in bold.
 
 | Time | Activity | Lecturer |
 |---|---|---|
-| 09h00-09h45 | 8. The molecular clock, including temporal signal, ESS and diagnosing the MCMC | Sebastian Duchene |
+| 09h00-09h45 | 8. [The molecular clock, including temporal signal, ESS and diagnosing the MCMC](lectures/phyloworkshop_lecture_8.html) | Sebastian Duchene |
 | 09h45-10h00 | Coffee break | |
 | 10h00-11h30 | **Tutorial 3**: [setting up a molecular clock in BEAST2](tutorial_data/3_setting_up_a_molecular_clock_in_beast/) | Sebastian Duchene, Etienne Simon-Loriere |
 | 11h30-12h05 | 9. [Epidemiological models](lectures/phyloworkshop_lecture_9_Epidemiological_Models.pdf) | Julia Kende |
@@ -86,7 +86,7 @@ Tutorials are in bold.
 |---|---|---|
 | 08h30-09h10 | Epipulse data sharing | Priyanka Nannapaneni |
 | 09h10-09h25 | 11. [Scalability (short lecture)](lectures/phyloworkshop_lecture_11.html) | Sebastian Duchene |
-| 09h25-10h00 | 12. Discrete and continuous phylogeography | Anastasios Togkousidis |
+| 09h25-10h00 | 12. [Discrete and continuous phylogeography](lectures/phyloworkshop_lecture_12_Anastasis_phylogeography.pdf) | Anastasios Togkousidis |
 | 10h00-10h30 | Coffee break | |
 | 10h30-10h55 | 13. [Structured models](lectures/phyloworkshop_lecture_13_JSF.html) | Jordi Sevilla-Fortuny |
 | 10h55-12h10 | **Tutorial 6**: [phylogeography in BEAST2](tutorial_data/6_phylogeography_in_beast/) ([slides](tutorial_data/6_phylogeography_in_beast/phyloworkshop_tutorial_6.html)) | Sebastian Duchene, Etienne Simon-Loriere |
@@ -95,5 +95,5 @@ Tutorials are in bold.
 | 13h50-15h10 | **Tutorial 7**: [recombination removal with Gubbins](tutorial_data/7_recomb_gubbins/) | Jordi Sevilla-Fortuny |
 | 15h10-15h25 | Coffee break | |
 | 15h25-15h45 | 15. Public health interpretations: bacterial analyses | Sebastian Duchene |
-| 15h45-16h10 | 16. Public health interpretations: virus analyses | Etienne Simon-Loriere |
+| 15h45-16h10 | 16. [Public health interpretations: virus analyses](lectures/phyloworkshop_lecture_16_caution_with_public_health_Interpretations_viruses.pdf) | Etienne Simon-Loriere |
 | 16h10-16h35 | Wrap-up, evaluation and Q&A | All |
